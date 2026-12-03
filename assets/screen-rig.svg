@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" role="img" aria-labelledby="title desc">
+  <title id="title">Lumen rig overview concept</title>
+  <desc id="desc">A dark interface concept showing a seven-block guitar signal chain, scene and tempo, and stereo output meters.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#11191a"/><stop offset="1" stop-color="#080b0c"/></linearGradient>
+    <linearGradient id="sel" x2="0" y2="1"><stop stop-color="#e4ff91"/><stop offset="1" stop-color="#c6f54b"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="960" height="500" fill="url(#bg)"/>
+  <path d="M0 85h960M0 395h960" stroke="#26312f"/>
+  <text x="38" y="42" fill="#d8e0d9" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3">LUMEN <tspan fill="#d7ff60" font-size="12">OS</tspan></text>
+  <text x="735" y="42" fill="#788680" font-family="monospace" font-size="12" letter-spacing="1.5">PLAY / RIG 014</text>
+  <circle cx="915" cy="37" r="5" fill="#d7ff60" filter="url(#glow)"/>
+  <text x="40" y="137" fill="#75827d" font-family="monospace" font-size="12" letter-spacing="2">CURRENT PRESET</text>
+  <text x="38" y="190" fill="#eff3ea" font-family="Arial,sans-serif" font-size="43" font-weight="600" letter-spacing="-1.6">NIGHT BLOOM</text>
+  <rect x="778" y="112" width="136" height="70" rx="4" fill="#121a19" stroke="#303d36"/>
+  <text x="800" y="137" fill="#73817a" font-family="monospace" font-size="10" letter-spacing="1.5">TEMPO</text>
+  <text x="801" y="165" fill="#d7ff60" font-family="monospace" font-size="23">124 <tspan fill="#819087" font-size="12">BPM</tspan></text>
+  <text x="40" y="237" fill="#718079" font-family="monospace" font-size="11" letter-spacing="2">SIGNAL PATH</text>
+  <path d="M96 318h765" stroke="#3b4b42" stroke-width="2"/>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <rect x="37" y="267" width="110" height="103" rx="5" fill="#141c1a" stroke="#35443a"/><text x="92" y="300" fill="#d9e1d7" font-size="13" font-weight="600">GATE</text><text x="92" y="335" fill="#84928a" font-family="monospace" font-size="10">THRESH</text>
+    <rect x="160" y="267" width="110" height="103" rx="5" fill="#141c1a" stroke="#35443a"/><text x="215" y="300" fill="#d9e1d7" font-size="13" font-weight="600">COLOR</text><text x="215" y="335" fill="#84928a" font-family="monospace" font-size="10">MOD 01</text>
+    <rect x="283" y="257" width="142" height="123" rx="5" fill="url(#sel)" stroke="#efffb8"/><text x="354" y="295" fill="#12180e" font-size="14" font-weight="700">LUMEN AMP</text><text x="354" y="328" fill="#384426" font-family="monospace" font-size="10">A2 / AIR</text><circle cx="354" cy="354" r="3" fill="#1f2b16"/>
+    <rect x="438" y="267" width="110" height="103" rx="5" fill="#141c1a" stroke="#35443a"/><text x="493" y="300" fill="#d9e1d7" font-size="13" font-weight="600">2×12</text><text x="493" y="335" fill="#84928a" font-family="monospace" font-size="10">CAB 02</text>
+    <rect x="561" y="267" width="110" height="103" rx="5" fill="#141c1a" stroke="#35443a"/><text x="616" y="300" fill="#d9e1d7" font-size="13" font-weight="600">CHORUS</text><text x="616" y="335" fill="#84928a" font-family="monospace" font-size="10">STEREO</text>
+    <rect x="684" y="267" width="110" height="103" rx="5" fill="#141c1a" stroke="#35443a"/><text x="739" y="300" fill="#d9e1d7" font-size="13" font-weight="600">PLATE</text><text x="739" y="335" fill="#84928a" font-family="monospace" font-size="10">REVERB</text>
+  </g>
+  <path d="M855 284h43M855 350h43" stroke="#596761" stroke-width="4" stroke-linecap="round"/>
+  <path d="M855 284h34M855 350h28" stroke="#d7ff60" stroke-width="4" stroke-linecap="round"/>
+  <text x="40" y="439" fill="#89958e" font-family="monospace" font-size="11" letter-spacing="1.4">SCENE 03 <tspan fill="#d7ff60">● CHORUS</tspan></text>
+  <text x="40" y="468" fill="#57635e" font-family="monospace" font-size="10" letter-spacing="1.4">TANK PRO EDITION / CONCEPT RENDER</text>
+  <text x="735" y="447" fill="#718078" font-family="monospace" font-size="10">OUT L</text><text x="735" y="473" fill="#718078" font-family="monospace" font-size="10">OUT R</text>
+  <rect x="786" y="438" width="128" height="7" rx="3" fill="#26312d"/><rect x="786" y="438" width="97" height="7" rx="3" fill="#d7ff60"/>
+  <rect x="786" y="464" width="128" height="7" rx="3" fill="#26312d"/><rect x="786" y="464" width="86" height="7" rx="3" fill="#91dfff"/>
+</svg>
+
