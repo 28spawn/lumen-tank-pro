@@ -21,14 +21,14 @@
         <p class="eyebrow"><span class="tiny-dot"></span> LUMEN OS FAMILY · APOLLO FIRMWARE</p>
         <h1>A new face for<br>your Tank Pro.</h1>
         <p class="hero-description">Lumen OS is growing beyond NanoCore. The Tank Pro edition brings a deeper signal rig, scene-based performance, amp and cabinet paths, looping, rhythm, and 48 kHz USB studio routing into the next member of the family.</p>
-        <div class="hero-tags"><span>Lumen OS · Tank Pro</span><span>14 rig positions</span><span>8 scenes per preset</span><span>48 kHz USB audio</span></div>
+        <div class="hero-tags"><span>Lumen OS · Tank Pro</span><span>12 rig positions</span><span>4 scenes per preset</span><span>48 kHz USB audio</span></div>
         <div class="hero-actions"><a class="button button-primary" href="#screens">Explore the Tank Pro screens ↓</a></div>
         <p class="preview-note"><span class="status-dot"></span> Development preview <span>·</span> Pedal qualification in progress</p>
       </div>
       <figure class="device" aria-labelledby="device-caption">
         <div class="device-visual">
           <img class="device-photo" src="assets/tank-pro.webp" alt="Silver M-VAVE Tank Pro pedal, photographed straight on">
-          <div class="device-screen crop-home" role="img" aria-label="Apollo Tank Pro home screen render shown on the pedal display"></div>
+          <img class="device-screen" src="assets/screens/01-clean-twin.png" alt="">
         </div>
         <figcaption id="device-caption">Tank Pro hardware with Apollo’s highlighted display preview.</figcaption>
       </figure>
@@ -43,15 +43,15 @@
     <section class="video-section screens-section" id="screens" aria-labelledby="screens-title">
       <p class="eyebrow">APOLLO FIRMWARE SCREENS</p>
       <h2 id="screens-title">Four views into the Apollo rig.</h2>
-      <p class="section-intro">A clean preset, EQ editing, a dual amp blend, and a two-cab IR route—shown in the Apollo screen style.</p>
-      <div class="screen-disclaimer">These marketing mockups illustrate plausible example configurations within Apollo’s current amp and cabinet limits. They are not captures from a running pedal or a factory preset pack.</div>
+      <p class="section-intro">Explore the factory Clean Twin and Dual NAM+SYN presets, EQ editing, and a valid two-cab parallel setup.</p>
+      <div class="screen-disclaimer">Native 320 × 240 captures from Apollo’s production LCD drawing code, rendered in the host-side Virtual Tank Pro emulator. Fonts, icons, layouts, and signal paths come from the firmware UI. CPU, battery, and meter readings are seeded display values; these are not photographs of a physical pedal.</div>
 
-      <div class="screen-group-heading"><h3>On the Tank Pro</h3><span>4 Apollo screen renders</span></div>
+      <div class="screen-group-heading"><h3>On the Tank Pro</h3><span>4 emulator captures · 320 × 240</span></div>
       <div class="grid screen-grid apollo-screen-grid">
-        <figure class="card shot"><div class="screen-crop crop-home" role="img" aria-label="Apollo Tank Pro Clean Twin preset with one NAM amp, one cabinet, and a simple effects chain"></div><figcaption><h3>Clean Twin preset</h3><p>One Clean Twin NAM amp into one Open-Back cabinet, with a single EQ and time effects.</p></figcaption></figure>
-        <figure class="card shot"><div class="screen-crop crop-eq" role="img" aria-label="Apollo Tank Pro five-band EQ selected in a single amp and cabinet signal chain"></div><figcaption><h3>EQ in context</h3><p>The same single amp and cab path, with one EQ block selected for adjustment.</p></figcaption></figure>
-        <figure class="card shot"><div class="screen-crop crop-parallel" role="img" aria-label="Apollo Tank Pro dual NAM amp and dual cabinet branches joined at a mix block"></div><figcaption><h3>Lumen Analog A/B blend</h3><p>Two NAM amp branches feed one cabinet each, then rejoin at the mix block.</p></figcaption></figure>
-        <figure class="card shot"><div class="screen-crop crop-cab-ir" role="img" aria-label="Apollo Tank Pro one NAM amp split into two cabinet IR branches and mixed at the output"></div><figcaption><h3>Dual CAB IR blend</h3><p>One NAM amp feeds two cabinet IRs, then blends their output.</p></figcaption></figure>
+        <figure class="card shot"><img class="screen-capture" src="assets/screens/01-clean-twin.png" alt="320 by 240 Apollo Tank Pro LCD capture of the factory Clean Twin preset in Play mode"><figcaption><h3>Factory preset · Clean Twin</h3><p>Gate → Clean Twin NAM amp → cabinet IR → EQ.</p></figcaption></figure>
+        <figure class="card shot"><img class="screen-capture" src="assets/screens/02-eq-editor.png" alt="320 by 240 Apollo Tank Pro LCD capture with the five-band EQ selected in the rig editor"><figcaption><h3>EQ editor · Clean Twin</h3><p>The selected five-band EQ follows the Clean Twin amp and cabinet; its model and frequency controls appear below the signal map.</p></figcaption></figure>
+        <figure class="card shot"><img class="screen-capture" src="assets/screens/03-dual-nam-synth.png" alt="320 by 240 Apollo Tank Pro LCD capture of the factory Dual NAM plus Synth preset and its split signal paths"><figcaption><h3>Factory preset · Dual NAM+SYN</h3><p>The A branch runs NAM amp into a cabinet IR. The B branch runs Lumen Synth. Both share the gate and post-mix EQ.</p></figcaption></figure>
+        <figure class="card shot"><img class="screen-capture" src="assets/screens/04-dual-cab-ir.png" alt="320 by 240 Apollo Tank Pro LCD capture of a valid split preset with one NAM amp before two parallel cabinet IRs"><figcaption><h3>Demo preset · Dual CAB IR</h3><p>A shared gate and NAM amp feed two parallel cabinet IRs; the paths mix before the EQ. This is a demo configuration rendered from valid rig state.</p></figcaption></figure>
       </div>
       <p class="guide-link"><a href="features.html">Read the complete Tank Pro feature guide ↗</a></p>
     </section>
@@ -60,8 +60,8 @@
       <p class="eyebrow">WHAT'S INSIDE</p>
       <h2 id="features-title">A deeper rig. A clearer way through.</h2>
       <div class="grid highlight-grid">
-        <article class="card highlight-card"><span class="highlight-number">01</span><h3>Shape the signal</h3><p>Fourteen rig positions, eight routing layouts, and up to twelve active processing blocks in the current software target.</p></article>
-        <article class="card highlight-card"><span class="highlight-number">02</span><h3>Play the arrangement</h3><p>Eight scenes per preset, setlist and section data, footswitch actions, MIDI mapping, and expression control.</p></article>
+        <article class="card highlight-card"><span class="highlight-number">01</span><h3>Shape the signal</h3><p>Twelve rig positions, eight routing layouts, and up to twelve active processing blocks in the current software target.</p></article>
+        <article class="card highlight-card"><span class="highlight-number">02</span><h3>Play the arrangement</h3><p>Four scenes per preset, setlist and section data, footswitch actions, MIDI mapping, and expression control.</p></article>
         <article class="card highlight-card"><span class="highlight-number">03</span><h3>Capture the source</h3><p>48 kHz, stereo 24-bit USB audio with DI and processed capture, playback monitoring, and re-amp routing.</p></article>
       </div>
 
@@ -69,7 +69,7 @@
         <p class="eyebrow">PERFORMANCE TOOLS</p>
         <h3>Ready for the next move.</h3>
         <table>
-          <tr><th>64 presets · 8 scenes</th><td>Keep a base rig and recall section snapshots without rebuilding its signal path.</td></tr>
+          <tr><th>64 presets · 4 scenes</th><td>Keep a base rig and recall section snapshots without rebuilding its signal path.</td></tr>
           <tr><th>Looper · 12 slots</th><td>Record, play, overdub, stop, undo, and sync loop transitions to the drum downbeat.</td></tr>
           <tr><th>Drum machine</th><td>Eleven grooves, one editable 16-step pattern, swing, and a one-bar fill.</td></tr>
           <tr><th>MIDI · expression</th><td>Assign footswitch and CC actions; shape four independent expression targets.</td></tr>

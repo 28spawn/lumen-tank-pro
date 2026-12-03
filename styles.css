@@ -49,12 +49,7 @@ h1, h2, h3 { letter-spacing: -.045em; }
 .device { position: relative; margin: 0; }
 .device-visual { position: relative; aspect-ratio: 2.2 / 1; overflow: hidden; background: var(--bg); }
 .device-photo { position: absolute; top: -93.5%; left: -4.6%; width: 150%; max-width: none; height: auto; mix-blend-mode: multiply; }
-.device-screen { position: absolute; top: 23.8%; left: 35%; width: 30%; height: 52.5%; border: 2px solid #3ce5d2; border-radius: 5px; outline: 2px solid rgba(14,143,143,.88); outline-offset: 3px; box-shadow: 0 0 0 6px rgba(14,143,143,.18), 0 0 22px rgba(14,143,143,.58); }
-.screen-crop, .device-screen { background-image: url('assets/apollo-firmware-screens.png'); background-repeat: no-repeat; background-size: 201.24% 201.65%; }
-.crop-home { background-position: left top; }
-.crop-eq { background-position: right top; }
-.crop-parallel { background-position: left bottom; }
-.crop-cab-ir { background-position: right bottom; }
+.device-screen { position: absolute; z-index: 1; top: 23.8%; left: 35%; width: 30%; height: 52.5%; max-width: none; border: 2px solid #3ce5d2; border-radius: 5px; outline: 2px solid rgba(14,143,143,.88); outline-offset: 3px; box-shadow: 0 0 0 6px rgba(14,143,143,.18), 0 0 22px rgba(14,143,143,.58); object-fit: fill; }
 .device figcaption { padding: .35rem .2rem 0; color: var(--muted); font-size: .72rem; text-align: center; }
 
 .family-strip { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.5rem; padding: 1.15rem 1.35rem; border: 1px solid var(--line); border-radius: 16px; background: rgba(255,253,247,.48); }
@@ -76,7 +71,7 @@ h1, h2, h3 { letter-spacing: -.045em; }
 .card { min-width: 0; border: 1px solid var(--line); border-radius: 17px; background: var(--card); }
 .shot { margin: 0; padding: .7rem; }
 .shot img { width: 100%; border-radius: 10px; background: #080b0f; }
-.shot .screen-crop { width: 100%; aspect-ratio: 644 / 484; border-radius: 10px; background-color: #080b0f; }
+.shot .screen-capture { width: 100%; aspect-ratio: 4 / 3; border-radius: 10px; background: #080b0f; object-fit: contain; }
 .shot figcaption { padding: .9rem .35rem .25rem; }
 .shot figcaption h3 { margin: 0 0 .34rem; font-size: 1rem; letter-spacing: -.025em; }
 .shot figcaption p { margin: 0; color: var(--muted); font-size: .86rem; line-height: 1.5; }
@@ -155,7 +150,7 @@ h1, h2, h3 { letter-spacing: -.045em; }
   .video-section, .features { padding-block: 3.7rem 4rem; }
   .grid { grid-template-columns: 1fr; }
   .screen-grid { gap: .8rem; }
-  .shot { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: center; gap: .65rem; }
+  .shot { display: block; }
   .shot figcaption { padding: .45rem; }
   .shot figcaption h3 { font-size: .92rem; }
   .shot figcaption p { font-size: .78rem; }
