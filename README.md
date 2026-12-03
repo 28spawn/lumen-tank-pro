@@ -4,7 +4,7 @@ Public-facing marketing material for the Lumen OS family as it expands from Nano
 
 **Website:** [28spawn.github.io/lumen-tank-pro](https://28spawn.github.io/lumen-tank-pro/)
 
-This repository is intentionally limited to the marketing site, feature guide, and original interface concept renders. It contains no firmware source, firmware binaries, model files, development tools, or installation packages. The screen art is illustrative and is not captured from a physical pedal.
+This repository is intentionally limited to the marketing site, feature guide, product photo, and Apollo firmware screen renders. It contains no firmware source, firmware binaries, model files, development tools, or installation packages. The interface renders are from Apollo's current Tank Pro mockup board, not photographs of a running pedal.
 
 The site is plain HTML and CSS. GitHub Actions publishes it to GitHub Pages when changes are pushed to `main`.
 
