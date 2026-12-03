@@ -46,15 +46,16 @@ h1, h2, h3 { letter-spacing: -.045em; }
 .preview-note .status-dot { background: #d69a16; }
 .preview-note > span:not(.status-dot) { padding-inline: .24rem; }
 
-.device { position: relative; aspect-ratio: 2.2 / 1; margin: 0; overflow: hidden; background: var(--bg); }
-.device-photo { position: absolute; top: -61.5%; left: 0; width: 100%; max-width: none; height: auto; mix-blend-mode: multiply; }
-.device-screen { position: absolute; top: 17.5%; left: 26.5%; width: 19.8%; height: 31.6%; border-radius: 5px; }
+.device { position: relative; margin: 0; }
+.device-visual { position: relative; aspect-ratio: 2.2 / 1; overflow: hidden; background: var(--bg); }
+.device-photo { position: absolute; top: -93.5%; left: -4.6%; width: 150%; max-width: none; height: auto; mix-blend-mode: multiply; }
+.device-screen { position: absolute; top: 23.8%; left: 35%; width: 30%; height: 52.5%; border: 2px solid #3ce5d2; border-radius: 5px; outline: 2px solid rgba(14,143,143,.88); outline-offset: 3px; box-shadow: 0 0 0 6px rgba(14,143,143,.18), 0 0 22px rgba(14,143,143,.58); }
 .screen-crop, .device-screen { background-image: url('assets/apollo-firmware-screens.png'); background-repeat: no-repeat; background-size: 201.24% 201.65%; }
 .crop-home { background-position: left top; }
 .crop-eq { background-position: right top; }
 .crop-parallel { background-position: left bottom; }
 .crop-cab-ir { background-position: right bottom; }
-.device figcaption { position: absolute; right: .2rem; bottom: .1rem; left: .2rem; color: var(--muted); font-size: .72rem; text-align: center; }
+.device figcaption { padding: .35rem .2rem 0; color: var(--muted); font-size: .72rem; text-align: center; }
 
 .family-strip { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.5rem; padding: 1.15rem 1.35rem; border: 1px solid var(--line); border-radius: 16px; background: rgba(255,253,247,.48); }
 .family-strip .eyebrow { margin: 0; }
@@ -148,9 +149,6 @@ h1, h2, h3 { letter-spacing: -.045em; }
   .hero { padding-block: 1.8rem 2.6rem; }
   .hero h1, .guide-hero h1 { font-size: clamp(2.75rem, 12vw, 4rem); }
   .hero-description { font-size: 1rem; }
-  .device { aspect-ratio: 2.02 / 1; }
-  .device-photo { top: -65%; }
-  .device-screen { top: 16%; left: 26.5%; width: 19.8%; height: 31%; }
   .device figcaption { font-size: .62rem; }
   .family-strip { gap: .45rem .8rem; padding: .9rem 1rem; }
   .family-description { flex-basis: 100%; font-size: .83rem; }
@@ -177,8 +175,5 @@ h1, h2, h3 { letter-spacing: -.045em; }
   .brand-light { display: none; }
   .shot { grid-template-columns: 1fr; }
   .shot figcaption { padding: .4rem .25rem .25rem; }
-  .device { aspect-ratio: 1.7 / 1; }
-  .device-photo { top: -73%; }
-  .device-screen { top: 13%; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
