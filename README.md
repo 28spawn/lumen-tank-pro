@@ -21,17 +21,17 @@
 
 - **[Installation & Usage Guide (PT / EN)](USER_GUIDE.md)** — Step-by-step instructions for backing up, flashing Lumen firmware, restoring stock v40, and using every feature in Lumen Companion.
 
-## Repository Scope
+## Public Alpha 0.1
 
-This repository contains the marketing site, feature guide, user guide, product video, overview GIF, and firmware/companion screen captures. It contains no firmware source, firmware binaries, model files, or installation packages. The 320 × 240 device captures are rendered from Lumen OS production LCD UI code in the host-side Virtual Tank Pro emulator; the Companion App screenshot is captured from the live desktop Companion interface in light mode.
+**Lumen OS Public Alpha 0.1** for the M-VAVE Tank Pro is now out! The 320 × 240 device captures are rendered from Lumen OS production LCD UI code in the host-side Virtual Tank Pro emulator; the Companion App screenshot is captured from the live desktop Companion interface in light mode.
 
 The site is plain HTML and CSS. GitHub Actions publishes it to GitHub Pages when changes are pushed to `main`.
 
 ## Disclaimer
 
-Lumen OS is an **experimental, independent custom firmware** for the M-VAVE Tank Pro and is not affiliated with or endorsed by M-VAVE. While it has been thoroughly tested, bugs, unexpected behavior, and areas for improvement may still exist.
+Lumen OS is an **experimental, independent custom firmware** for the M-VAVE Tank Pro and is not affiliated with or endorsed by M-VAVE. It is actively under development—we appreciate everyone's feedback and patience while we work through any unexpected bugs.
 
-Installing and using custom firmware is done **at your own risk**. Always back up your original firmware, presets, and settings before flashing (see the [Installation & Usage Guide](USER_GUIDE.md)), and keep a copy of your backups on your computer. As stated in the [License](LICENSE.md), the software is provided **"as is"**, without warranty of any kind.
+Flashing factory and/or custom firmware carries inherent risks—including device malfunction, data loss, or bricking—and may void your manufacturer warranty. Installing and using it is done **at your own risk**. Always back up your original firmware, presets, and settings before flashing (see the [Installation & Usage Guide](USER_GUIDE.md)), and keep a copy of your backups on your computer. As stated in the [License](LICENSE.md), the software is provided **"as is"**, without warranty of any kind.
 
 ## Reporting Bugs
 
