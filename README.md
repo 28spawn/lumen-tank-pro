@@ -4,6 +4,8 @@
 
 **Website:** [28spawn.github.io/lumen-tank-pro](https://28spawn.github.io/lumen-tank-pro/)
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N31KG5RV)
+
 ![Lumen OS Tank Pro Overview](assets/lumen-tank-pro-overview.gif)
 
 ## Highlights
