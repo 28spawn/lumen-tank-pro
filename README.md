@@ -15,8 +15,16 @@ Public-facing showcase and feature guide for **Lumen OS** on the **M-VAVE Tank P
 - **Dedicated Companion App** — Visual rig editor, interactive EQ graph, shared scenes, output profiles (Studio, Headphones, FRFR, Venue), live poly tuner, M-EFCS model & CAB import, full flash backup/recovery, and firmware upload.
 - **48 kHz 24-bit USB Audio & MIDI** — Simultaneous dry DI + processed capture, USB playback monitoring, re-amp routing, and USB MIDI.
 
+## Documentation
+
+- **[Installation & Usage Guide (PT / EN)](USER_GUIDE.md)** — Step-by-step instructions for backing up, flashing Lumen firmware, restoring stock v40, and using every feature in Lumen Companion.
+
 ## Repository Scope
 
-This repository contains the marketing site, feature guide, product video, overview GIF, and firmware/companion screen captures. It contains no firmware source, firmware binaries, model files, or installation packages. The 320 × 240 device captures are rendered from Lumen OS production LCD UI code in the host-side Virtual Tank Pro emulator; the Companion App screenshot is captured from the live desktop Companion interface in light mode.
+This repository contains the marketing site, feature guide, user guide, product video, overview GIF, and firmware/companion screen captures. It contains no firmware source, firmware binaries, model files, or installation packages. The 320 × 240 device captures are rendered from Lumen OS production LCD UI code in the host-side Virtual Tank Pro emulator; the Companion App screenshot is captured from the live desktop Companion interface in light mode.
 
 The site is plain HTML and CSS. GitHub Actions publishes it to GitHub Pages when changes are pushed to `main`.
+
+## License
+
+Lumen OS firmware and Lumen Companion are licensed under the **[PolyForm Strict License 1.0.0](LICENSE.md)** (`https://polyformproject.org/licenses/strict/1.0.0`). Noncommercial and personal use is permitted; redistribution, modification, and commercial use are not permitted without separate permission.
