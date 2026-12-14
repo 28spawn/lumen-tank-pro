@@ -2,7 +2,8 @@
 
 **Unlock your Tank Pro potential.** A new engine engineered to extract unparalleled performance and effect quality from the M-VAVE Tank Pro—with high-quality AM5 with full FIR, NAM A2-Lite, polyvoice synth, up to 4096-tap stereo cabs, dual parallel modes, and M-EFCS interoperability.
 
-**Website:** [28spawn.github.io/lumen-tank-pro](https://28spawn.github.io/lumen-tank-pro/)
+**Website:** [28spawn.github.io/lumen-tank-pro](https://28spawn.github.io/lumen-tank-pro/)  
+**Latest Release:** [Public Alpha 0.1 (v0.1)](https://github.com/28spawn/lumen-tank-pro/releases/tag/v0.1)
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N31KG5RV)
 
