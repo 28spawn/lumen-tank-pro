@@ -31,6 +31,16 @@ Lumen OS is an **experimental, independent custom firmware** for the M-VAVE Tank
 
 Installing and using custom firmware is done **at your own risk**. Always back up your original firmware, presets, and settings before flashing (see the [Installation & Usage Guide](USER_GUIDE.md)), and keep a copy of your backups on your computer. As stated in the [License](LICENSE.md), the software is provided **"as is"**, without warranty of any kind.
 
+## Reporting Bugs
+
+If you run into a bug or unexpected behavior, please open an issue on [GitHub Issues](https://github.com/28spawn/lumen-tank-pro/issues). To help us reproduce and fix it quickly, please include:
+
+- **What happened:** A clear description of the issue (what you expected vs. what actually happened).
+- **Circumstances / steps to reproduce:** What you were doing when it occurred (on the pedal or in Lumen Companion) and whether it happens every time or intermittently.
+- **Specific settings in use:** Any relevant settings such as routing layout, output profile, dual mode, scenes, footswitch/MIDI/expression assignments, or USB audio mode.
+- **Signal chain:** Which blocks were active and in what order (including any custom `.nam`, `.am5`, `.ofx`, or cabinet IR files if applicable).
+- **Diagnostics (if available):** Firmware/Companion version and any output from **Read diagnostics** or **Read crash log** in the **Pedal** tab.
+
 ## License
 
 Lumen OS firmware and Lumen Companion are licensed under the **[PolyForm Strict License 1.0.0](LICENSE.md)** (`https://polyformproject.org/licenses/strict/1.0.0`). Noncommercial and personal use is permitted; redistribution, modification, and commercial use are not permitted without separate permission.
