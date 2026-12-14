@@ -1,10 +1,22 @@
 # Lumen OS · Tank Pro Edition
 
-Public-facing marketing material for the Lumen OS family as it expands from NanoCore to the M-VAVE Tank Pro platform.
+Public-facing showcase and feature guide for **Lumen OS** on the **M-VAVE Tank Pro** platform.
 
 **Website:** [28spawn.github.io/lumen-tank-pro](https://28spawn.github.io/lumen-tank-pro/)
 
-This repository is intentionally limited to the marketing site, feature guide, product photo, and Apollo firmware screen captures and routing-layout GIF. It contains no firmware source, firmware binaries, model files, development tools, or installation packages. The 320 × 240 screen captures render Apollo's production LCD UI code with the host-side Virtual Tank Pro emulator; seeded status readings are illustrative, and the captures are not photographs of a physical pedal.
+![Lumen OS Tank Pro Overview](assets/lumen-tank-pro-overview.gif)
+
+## Highlights
+
+- **Studio-Grade Amp & Cab Engine** — High-quality **AM5 with full FIR**, **NAM A2-Lite**, **Dual GRU**, and **4096-tap stereo cabinet IRs** at 48 kHz.
+- **Dual Modes** — Run **NAM + Polyvoice Synth** or **Dual GRU + Dual CAB** in parallel across 12 rig positions and 8 routing layouts.
+- **M-EFCS Interoperability** — Import **NAM** files, **NAM A2-Lite** models, and **CAB IRs** directly into your Tank Pro.
+- **Performance & Rhythm** — 64 presets × 4 scenes, a **12-slot downbeat-synced stereo looper** (PCM & ADPCM), and a **16-step drum machine** with 11 grooves, 6 synthesized voices, swing, and 1-bar fill.
+- **Dedicated Companion App** — Visual rig editor, interactive EQ graph, shared scenes, output profiles (Studio, Headphones, FRFR, Venue), live poly tuner, M-EFCS model & CAB import, full flash backup/recovery, and firmware upload.
+- **48 kHz 24-bit USB Audio & MIDI** — Simultaneous dry DI + processed capture, USB playback monitoring, re-amp routing, and USB MIDI.
+
+## Repository Scope
+
+This repository contains the marketing site, feature guide, product video, overview GIF, and firmware/companion screen captures. It contains no firmware source, firmware binaries, model files, or installation packages. The 320 × 240 device captures are rendered from Lumen OS production LCD UI code in the host-side Virtual Tank Pro emulator; the Companion App screenshot is captured from the live desktop Companion interface in light mode.
 
 The site is plain HTML and CSS. GitHub Actions publishes it to GitHub Pages when changes are pushed to `main`.
-
