@@ -99,6 +99,12 @@ O aplicativo possui **7 abas principais** (**Rig**, **Shows**, **Tones**, **Drum
 2. Escolha o layout (**Serial**, splits **2-4-2**, **3-4-1**, **1-4-3**, **5-5-2**, ou saídas duplas **6‖6**, **2-5‖5**, **4-4‖4**).
 3. Em layouts divididos, ajuste **A/B mix** e **crossover**.
 
+### Controles na Tela da Cadeia de Sinal (No Pedal)
+- **Footswitches (FS1–FS4):** Na tela de configuração da cadeia de sinal, os footswitches trocam de **cena**.
+- **Toque curto no botão de efeito (não selecionado):** Move o cursor para aquele efeito.
+- **Toque curto no botão de efeito (já selecionado):** Alterna (gira) entre as **páginas de menu/parâmetros** do efeito.
+- **Pressionar e segurar o botão de efeito:** Abre o **menu de seleção** de modelos daquele efeito.
+
 ### Usar, capturar e gerenciar Cenas (Scenes)
 1. Na aba **Rig**, clique na cena desejada na barra superior (ou pressione **`Alt+1`–`Alt+8`**).
 2. Clique no menu **`⋯`** da cena para:
@@ -258,6 +264,12 @@ The app has **7 main tabs** (**Rig**, **Shows**, **Tones**, **Drums**, **Control
 1. On the **Rig** screen, click **Routing** above the signal chain.
 2. Choose a layout (**Serial**, splits **2-4-2**, **3-4-1**, **1-4-3**, **5-5-2**, or dual outputs **6‖6**, **2-5‖5**, **4-4‖4**).
 3. For split layouts, adjust **A/B mix** and **crossover**.
+
+### Signal Chain Screen Controls (On the Pedal)
+- **Footswitches (FS1–FS4):** While on the signal chain configuration screen, the footswitches switch **scenes**.
+- **Single press on an effect button (not selected):** Moves the cursor to that effect.
+- **Single press on an effect button (already selected):** Rotates through that effect's **menu/parameter pages**.
+- **Press and hold an effect button:** Opens the **model selection menu** for that effect.
 
 ### Use, capture, and manage Scenes
 1. On the **Rig** screen, click a scene in the top strip (or press **`Alt+1`–`Alt+8`**).
