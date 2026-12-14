@@ -1,6 +1,6 @@
 # Lumen OS · Tank Pro Edition
 
-Public-facing showcase and feature guide for **Lumen OS** on the **M-VAVE Tank Pro** platform.
+**Unlock your Tank Pro potential.** A new engine engineered to extract unparalleled performance and effect quality from the M-VAVE Tank Pro—with high-quality AM5 with full FIR, NAM A2-Lite, polyvoice synth, up to 4096-tap stereo cabs, dual parallel modes, and M-EFCS interoperability.
 
 **Website:** [28spawn.github.io/lumen-tank-pro](https://28spawn.github.io/lumen-tank-pro/)
 
@@ -8,7 +8,7 @@ Public-facing showcase and feature guide for **Lumen OS** on the **M-VAVE Tank P
 
 ## Highlights
 
-- **Studio-Grade Amp & Cab Engine** — High-quality **AM5 with full FIR**, **NAM A2-Lite**, **Dual GRU**, and **4096-tap stereo cabinet IRs** at 48 kHz.
+- **Studio-Grade Amp & Cab Engine** — High-quality **AM5 with full FIR**, **NAM A2-Lite**, **Dual GRU**, and **up to 4096-tap stereo cabinet IRs** at 48 kHz.
 - **Dual Modes** — Run **NAM + Polyvoice Synth** or **Dual GRU + Dual CAB** in parallel across 12 rig positions and 8 routing layouts.
 - **M-EFCS Interoperability** — Import **NAM** files, **NAM A2-Lite** models, and **CAB IRs** directly into your Tank Pro.
 - **Performance & Rhythm** — 64 presets × 4 scenes, a **12-slot downbeat-synced stereo looper** (PCM & ADPCM), and a **16-step drum machine** with 11 grooves, 6 synthesized voices, swing, and 1-bar fill.
