@@ -63,6 +63,12 @@ h1, h2, h3 { letter-spacing: -.045em; }
 .section-intro { max-width: 680px; margin-bottom: 1.2rem; color: var(--muted); }
 .screen-disclaimer { margin: 1.4rem 0 1.8rem; padding: .75rem 1rem; border-left: 3px solid var(--accent2); background: rgba(255,253,247,.54); color: #55544d; font-size: .86rem; }
 .routing-demo { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); align-items: center; gap: 1.1rem; max-width: 930px; margin: 0 0 2.4rem; padding: .7rem; overflow: hidden; }
+.video-showcase { display: block; max-width: 1080px; margin: 0 0 2.4rem; padding: .85rem; overflow: hidden; }
+.video-showcase video, .video-showcase img { width: 100%; height: auto; border-radius: 10px; background: #080b0f; display: block; }
+.video-showcase figcaption { padding: 1.1rem .5rem .35rem; }
+.video-showcase figcaption .eyebrow { margin-bottom: .45rem; }
+.video-showcase figcaption h3 { margin: 0 0 .45rem; font-size: 1.32rem; }
+.video-showcase figcaption p:last-child { margin: 0; color: var(--muted); font-size: .94rem; }
 .routing-demo img { width: 100%; aspect-ratio: 4 / 3; border-radius: 10px; background: #080b0f; }
 .routing-demo figcaption { padding: 1rem; }
 .routing-demo figcaption .eyebrow { margin-bottom: .45rem; }
