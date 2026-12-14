@@ -25,6 +25,12 @@ This repository contains the marketing site, feature guide, user guide, product 
 
 The site is plain HTML and CSS. GitHub Actions publishes it to GitHub Pages when changes are pushed to `main`.
 
+## Disclaimer
+
+Lumen OS is an **experimental, independent custom firmware** for the M-VAVE Tank Pro and is not affiliated with or endorsed by M-VAVE. While it has been thoroughly tested, bugs, unexpected behavior, and areas for improvement may still exist.
+
+Installing and using custom firmware is done **at your own risk**. Always back up your original firmware, presets, and settings before flashing (see the [Installation & Usage Guide](USER_GUIDE.md)), and keep a copy of your backups on your computer. As stated in the [License](LICENSE.md), the software is provided **"as is"**, without warranty of any kind.
+
 ## License
 
 Lumen OS firmware and Lumen Companion are licensed under the **[PolyForm Strict License 1.0.0](LICENSE.md)** (`https://polyformproject.org/licenses/strict/1.0.0`). Noncommercial and personal use is permitted; redistribution, modification, and commercial use are not permitted without separate permission.
