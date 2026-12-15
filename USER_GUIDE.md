@@ -50,6 +50,8 @@ Antes de instalar a firmware customizada, faça backup dos dados do pedal:
 ---
 
 ## 5. Como Restaurar a Firmware Original (Stock v40)
+> **Como entrar no Modo de Recuperação (WL83 UBOOT Recovery):** Com o pedal desligado, segure os botões **`HOME` + `SAVE`** ao ligar o Tank Pro (na inicialização) até ele entrar em modo **WL83 UBOOT Recovery**.
+
 1. Feche outros apps MIDI e conecte apenas um Tank Pro em modo **WL83 UBOOT Recovery**.
 2. Abra a aba **Pedal** → subaba **Firmware**.
 3. Na seção **Go back to original**, clique em **Restore stock v40** (pode exigir permissão de Administrador).
@@ -226,6 +228,8 @@ Before flashing custom firmware, back up your pedal:
 ---
 
 ## 5. Restoring Stock Firmware (v40)
+> **How to enter Recovery Mode (WL83 UBOOT Recovery):** With the pedal powered off, hold **`HOME` + `SAVE`** while powering on the Tank Pro (at startup) until it enters **WL83 UBOOT Recovery** mode.
+
 1. Close other MIDI apps and connect a single Tank Pro in **WL83 UBOOT Recovery** mode.
 2. Open the **Pedal** tab → **Firmware** sub-tab.
 3. Under **Go back to original**, click **Restore stock v40** (may require Administrator rights).
