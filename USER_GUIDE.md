@@ -34,6 +34,10 @@ Antes de instalar a firmware customizada, faça backup dos dados do pedal:
 ---
 
 ## 4. Instalação (Flash) da Firmware Customizada Lumen
+
+> [!CAUTION]
+> **NÃO formate nem modifique manualmente a partição/unidade WL83** durante o procedimento de gravação (mesmo que o Windows peça para formatar o disco). Formatar ou alterar a partição WL83 manualmente pode **inutilizar (brickar) o dispositivo**. Todas as modificações e gravações devem ser feitas **automaticamente pelo Lumen Companion**.
+
 1. Abra a aba **Pedal** → subaba **Firmware**.
 2. Na seção **Install firmware**, siga os 3 passos:
    - **1. Choose the image:** Selecione o arquivo de imagem PRCT pré-compilada (`.bin` ou `.prct`).
@@ -200,6 +204,10 @@ Before flashing custom firmware, back up your pedal:
 ---
 
 ## 4. Installing (Flashing) Custom Lumen Firmware
+
+> [!CAUTION]
+> **Do NOT format or manually modify the WL83 partition/drive** during the flash procedure (even if Windows prompts you to format the disk). Formatting or modifying the WL83 partition manually can **brick the device**. All modifications and flashing must be performed **automatically by the Lumen Companion**.
+
 1. Open the **Pedal** tab → **Firmware** sub-tab.
 2. Under **Install firmware**, follow the 3 steps:
    - **1. Choose the image:** Select the prebuilt PRCT firmware image (`.bin` or `.prct`).
