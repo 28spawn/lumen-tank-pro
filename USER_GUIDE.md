@@ -142,6 +142,12 @@ O aplicativo possui **7 abas principais** (**Rig**, **Shows**, **Tones**, **Drum
 2. Arraste os arquivos ou clique em **Browse** na área **Install to pedal**, confira a prévia e clique em **Install**.
 3. **Remover efeitos `.ofx`, amps e IRs:** Na lista de itens instalados no pedal, clique em **Delete** no item desejado (ou **Remove category** para remover todos os `.ofx` de uma categoria). *(Guarde os arquivos originais no computador caso queira reinstalá-los; presets que usam itens removidos terão esses blocos afetados.)*
 
+### Importar NAM, NAN e CABs pelo M-EFCS
+Você também pode importar modelos **`.nam`**, **`.nan`** e **CAB IRs** usando o aplicativo **M-EFCS**:
+1. Feche o Lumen Companion (para liberar a porta USB-MIDI) e conecte o Tank Pro ao **M-EFCS**.
+2. Vá em **Import** e selecione o arquivo desejado (`.nam`, `.nan` ou CAB IR).
+3. Salve no **primeiro slot** — a firmware Lumen direciona e grava automaticamente no **próximo slot livre** de amp/NAM ou CAB customizado, sem sobrescrever os slots já ocupados.
+
 ### Ativar/desativar Bypass Global de Gabinete, EQ na Gravação USB e Perfis de Saída
 1. Abra a aba **Output**.
 2. Selecione o perfil ativo: **Studio**, **Headphones**, **FRFR** ou **Venue** (aplicado a todos os presets).
@@ -311,6 +317,12 @@ The app has **7 main tabs** (**Rig**, **Shows**, **Tones**, **Drums**, **Control
 1. Open the **Tones** tab.
 2. Drag and drop files or click **Browse** under **Install to pedal**, review the preview, and click **Install**.
 3. **Remove `.ofx` effects, amps, and IRs:** In the installed items list, click **Delete** on the item you want to remove (or **Remove category** to remove all `.ofx` effects in a category). *(Keep the original files on your computer if you may want to reinstall them; presets referencing deleted items will be affected.)*
+
+### Import NAM, NAN & CABs via M-EFCS
+You can also import **`.nam`**, **`.nan`**, and **CAB IR** files directly through **M-EFCS**:
+1. Close Lumen Companion (so the USB-MIDI port is free) and connect your Tank Pro to **M-EFCS**.
+2. Go to **Import** and select your `.nam`, `.nan`, or CAB IR file.
+3. Save to the **first slot** — Lumen OS automatically routes and stores it into the **next free custom amp/NAM or CAB slot** without overwriting your existing custom slots.
 
 ### Enable/disable Global Cabinet Bypass, USB Recording EQ & Output Profiles
 1. Open the **Output** tab.
