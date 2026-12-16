@@ -1,4 +1,4 @@
-# Lumen OS · Tank Pro Edition
+# Lumen OS · Tank Pro Edition - Early access
 
 **Unlock your Tank Pro potential.** A new engine engineered to extract unparalleled performance and effect quality from the M-VAVE Tank Pro—with high-quality AM5 with full FIR, NAM A2-Lite, polyvoice synth, up to 4096-tap stereo cabs, dual parallel modes, and M-EFCS interoperability.
 
@@ -25,8 +25,6 @@
 
 **Lumen OS Public Alpha 0.1** for the M-VAVE Tank Pro is now out! The 320 × 240 device captures are rendered from Lumen OS production LCD UI code in the host-side Virtual Tank Pro emulator; the Companion App screenshot is captured from the live desktop Companion interface in light mode.
 
-The site is plain HTML and CSS. GitHub Actions publishes it to GitHub Pages when changes are pushed to `main`.
-
 ## Disclaimer
 
 Lumen OS is an **experimental, independent custom firmware** for the M-VAVE Tank Pro and is not affiliated with or endorsed by M-VAVE. It is actively under development—we appreciate everyone's feedback and patience while we work through any unexpected bugs.
@@ -38,7 +36,7 @@ Flashing factory and/or custom firmware carries inherent risks—including devic
 If you run into a bug or unexpected behavior, please open an issue on [GitHub Issues](https://github.com/28spawn/lumen-tank-pro/issues). To help us reproduce and fix it quickly, please include:
 
 - **What happened:** A clear description of the issue (what you expected vs. what actually happened).
-- **Circumstances / steps to reproduce:** What you were doing when it occurred (on the pedal or in Lumen Companion) and whether it happens every time or intermittently.
+- **Circumstances/steps to reproduce:** What you were doing when it occurred (on the pedal or in Lumen Companion) and whether it happens every time or intermittently.
 - **Specific settings in use:** Any relevant settings such as routing layout, output profile, dual mode, scenes, footswitch/MIDI/expression assignments, or USB audio mode.
 - **Signal chain:** Which blocks were active and in what order (including any custom `.nam`, `.am5`, `.ofx`, or cabinet IR files if applicable).
 - **Diagnostics (if available):** Firmware/Companion version and any output from **Read diagnostics** or **Read crash log** in the **Pedal** tab.
