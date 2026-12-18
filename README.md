@@ -6,6 +6,9 @@
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N31KG5RV)
 
+Right now I only have the Tank Pro, contribute if you can to bring Lumen OS to Mvave MK300 https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N31KG5RV
+Contribua para trazer o Lumen OS para MK300 (https://www.vakinha.com.br/vaquinha/lumen-os-no-mvave-mk300)
+
 ![Lumen OS Tank Pro Overview](assets/lumen-tank-pro-overview.gif)
 
 ## Highlights
