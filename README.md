@@ -11,7 +11,7 @@ Contribua para trazer o Lumen OS para MK300 (https://www.vakinha.com.br/vaquinha
 
 [GitHub releases](https://github.com/28spawn/lumen-tank-pro/releases) · [Watch the R11 tour](https://28spawn.github.io/lumen-tank-pro/#screens)
 
-![Lumen OS Studio R11 boot and controls walkthrough](assets/lumen-tank-pro-overview.gif)
+![Studio R11 boot, live parameter adjustments, drum sequencing and Companion 2.0](assets/lumen-tank-pro-overview.gif)
 
 ## Highlights
 
@@ -28,7 +28,7 @@ Contribua para trazer o Lumen OS para MK300 (https://www.vakinha.com.br/vaquinha
 
 ## Public Alpha
 
-**Lumen OS Public Alpha** for the M-VAVE Tank Pro is now out! The 320 × 240 device captures are rendered from Lumen OS production LCD UI code in the host-side Virtual Tank Pro emulator; the Companion App screenshot is captured from the live desktop Companion interface in light mode.
+**Lumen OS Public Alpha** for the M-VAVE Tank Pro is now out! The 320 × 240 device captures are rendered from Lumen OS production LCD UI code in the host-side Virtual Tank Pro emulator; the Companion App screenshot is captured from the Companion 2.0 offline demo.
 
 ## Disclaimer
 
