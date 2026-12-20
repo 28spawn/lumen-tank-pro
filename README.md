@@ -9,12 +9,14 @@
 Right now I only have the Tank Pro, contribute if you can to bring Lumen OS to Mvave MK300 https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N31KG5RV
 Contribua para trazer o Lumen OS para MK300 (https://www.vakinha.com.br/vaquinha/lumen-os-no-mvave-mk300)
 
-![Lumen OS Tank Pro Overview](assets/lumen-tank-pro-overview.gif)
+[GitHub releases](https://github.com/28spawn/lumen-tank-pro/releases) · [Watch the R11 tour](https://28spawn.github.io/lumen-tank-pro/#screens)
+
+![Lumen OS Studio R11 boot and controls walkthrough](assets/lumen-tank-pro-overview.gif)
 
 ## Highlights
 
 - **Studio-Grade Amp & Cab Engine** — High-quality **AM5 with full FIR**, **NAM A2-Lite**, **Dual GRU**, and **up to 4096-tap stereo cabinet IRs** at 48 kHz.
-- **Dual Modes** — Run **NAM + Polyvoice Synth** or **Dual GRU + Dual CAB** in parallel across 12 rig positions and 8 routing layouts.
+- **Dual Modes** — Run **NAM + Polyvoice Synth** or **Dual GRU + Dual CAB** in parallel across 12 rig positions and 10 routing layouts.
 - **M-EFCS Interoperability** — Import **NAM** files, **NAM A2-Lite** models, and **CAB IRs** directly into your Tank Pro.
 - **Performance & Rhythm** — 64 presets × 4 scenes, a **12-slot downbeat-synced stereo looper** (PCM & ADPCM), and a **16-step drum machine** with 11 grooves, 6 synthesized voices, swing, and 1-bar fill.
 - **Dedicated Companion App** — Visual rig editor, interactive EQ graph, shared scenes, output profiles (Studio, Headphones, FRFR, Venue), live poly tuner, M-EFCS model & CAB import, full flash backup/recovery, and firmware upload.
@@ -24,9 +26,9 @@ Contribua para trazer o Lumen OS para MK300 (https://www.vakinha.com.br/vaquinha
 
 - **[Installation & Usage Guide (PT / EN)](USER_GUIDE.md)** — Step-by-step instructions for backing up, flashing Lumen firmware, restoring stock v40, and using every feature in Lumen Companion.
 
-## Public Alpha 0.1
+## Public Alpha
 
-**Lumen OS Public Alpha 0.1** for the M-VAVE Tank Pro is now out! The 320 × 240 device captures are rendered from Lumen OS production LCD UI code in the host-side Virtual Tank Pro emulator; the Companion App screenshot is captured from the live desktop Companion interface in light mode.
+**Lumen OS Public Alpha** for the M-VAVE Tank Pro is now out! The 320 × 240 device captures are rendered from Lumen OS production LCD UI code in the host-side Virtual Tank Pro emulator; the Companion App screenshot is captured from the live desktop Companion interface in light mode.
 
 ## Disclaimer
 
