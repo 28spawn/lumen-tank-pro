@@ -530,9 +530,9 @@ Free
 Libre
 Livre
 
-Lumen 0.1.6b and stock v40, compared on a Tank Pro. Stock runs at 44.1 kHz and shows one CPU figure, so its loads are estimates for each core at Lumen’s 48 kHz. Lumen uses its own effects. Rigs with just one amp or drive still use more than stock. <a href="https://github.com/28spawn/lumen-tank-pro/issues/32">See every result</a>
-Lumen 0.1.6b y el firmware de fábrica v40, comparados en un Tank Pro. El de fábrica trabaja a 44,1 kHz y muestra un solo valor de CPU, así que sus cargas son estimaciones por núcleo a los 48 kHz de Lumen. Lumen usa sus propios efectos. Los rigs con un solo ampli o drive todavía usan más que el de fábrica. <a href="https://github.com/28spawn/lumen-tank-pro/issues/32">Ver todos los resultados (en inglés)</a>
-Lumen 0.1.6b e firmware de fábrica v40, comparados em um Tank Pro. O de fábrica roda a 44,1 kHz e mostra um único valor de CPU, então suas cargas são estimativas por núcleo nos 48 kHz do Lumen. O Lumen usa seus próprios efeitos. Rigs com apenas um amp ou drive ainda usam mais que o de fábrica. <a href="https://github.com/28spawn/lumen-tank-pro/issues/32">Ver todos os resultados (em inglês)</a>
+Lumen 0.1.6b at 360 MHz and stock v40, compared on a Tank Pro. Pedals that run Lumen at 396 MHz have even more headroom. Stock runs at 44.1 kHz and shows one CPU figure, so its loads are estimates for each core at Lumen’s 48 kHz. Lumen uses its own effects. Rigs with just one amp or drive still use more than stock. <a href="https://github.com/28spawn/lumen-tank-pro/issues/32">See every result</a>
+Lumen 0.1.6b a 360 MHz y el firmware de fábrica v40, comparados en un Tank Pro. Los pedales que usan Lumen a 396 MHz tienen todavía más margen. El de fábrica trabaja a 44,1 kHz y muestra un solo valor de CPU, así que sus cargas son estimaciones por núcleo a los 48 kHz de Lumen. Lumen usa sus propios efectos. Los rigs con un solo ampli o drive todavía usan más que el de fábrica. <a href="https://github.com/28spawn/lumen-tank-pro/issues/32">Ver todos los resultados (en inglés)</a>
+Lumen 0.1.6b a 360 MHz e firmware de fábrica v40, comparados em um Tank Pro. Pedais que rodam o Lumen a 396 MHz têm ainda mais folga. O de fábrica roda a 44,1 kHz e mostra um único valor de CPU, então suas cargas são estimativas por núcleo nos 48 kHz do Lumen. O Lumen usa seus próprios efeitos. Rigs com apenas um amp ou drive ainda usam mais que o de fábrica. <a href="https://github.com/28spawn/lumen-tank-pro/issues/32">Ver todos os resultados (em inglês)</a>
 
 48 kHz, up from 44.1
 48 kHz en lugar de 44,1
