@@ -1,0 +1,668 @@
+Lumen OS for Tank Pro
+Lumen OS para Tank Pro
+Lumen OS para Tank Pro
+
+Tank Pro feature guide · Lumen OS
+Guía de funciones del Tank Pro · Lumen OS
+Guia de recursos do Tank Pro · Lumen OS
+
+Lumen OS is custom firmware for the M-VAVE Tank Pro: neural amps, stereo cabs up to 4096 taps, a polyvoice guitar synth, eight routing layouts, a looper, a drum machine and a desktop Companion App.
+Lumen OS es un firmware personalizado para el M-VAVE Tank Pro: amplificadores neuronales, gabinetes estéreo de hasta 4096 taps, sintetizador polifónico para guitarra, ocho ruteos, looper, caja de ritmos y la app de escritorio Companion.
+Lumen OS é um firmware personalizado para o M-VAVE Tank Pro: amps neurais, gabinetes estéreo de até 4096 taps, sintetizador polifônico para guitarra, oito roteamentos, looper, bateria eletrônica e o app Companion para computador.
+
+A whole new rig for the pedal you already own.
+Un rig completamente nuevo para el pedal que ya tienes.
+Um rig completamente novo para o pedal que você já tem.
+
+Skip to content
+Ir al contenido
+Ir para o conteúdo
+
+Main
+Principal
+Principal
+
+Language
+Idioma
+Idioma
+
+Sound
+Sonido
+Som
+
+Drums
+Batería
+Bateria
+
+Install
+Instalar
+Instalar
+
+Feature guide
+Guía de funciones
+Guia de recursos
+
+Download
+Descargar
+Baixar
+
+Lumen OS on the Tank Pro
+Lumen OS en el Tank Pro
+Lumen OS no Tank Pro
+
+Silver M-VAVE Tank Pro pedal running Lumen OS
+Pedal M-VAVE Tank Pro plateado con Lumen OS
+Pedal M-VAVE Tank Pro prateado rodando Lumen OS
+
+Home button
+Botón Home
+Botão Home
+
+DS button
+Botón DS
+Botão DS
+
+Amp button
+Botón Amp
+Botão Amp
+
+Cab button
+Botón Cab
+Botão Cab
+
+Para knob
+Perilla Para
+Botão giratório Para
+
+Footswitch A, drums
+Footswitch A, batería
+Footswitch A, bateria
+
+Footswitch B, looper
+Footswitch B, looper
+Footswitch B, looper
+
+Lumen OS is a whole new rig for the pedal you already own.
+Lumen OS es un rig completamente nuevo para el pedal que ya tienes.
+Lumen OS é um rig completamente novo para o pedal que você já tem.
+
+Press a button on the pedal, or scroll to step inside.
+Presiona un botón del pedal o desplázate para entrar.
+Aperte um botão do pedal ou role a página para entrar.
+
+Watch the tour
+Ver el recorrido
+Ver o tour
+
+Lumen OS Home screen on the Tank Pro display
+Pantalla Inicio de Lumen OS en el Tank Pro
+Tela Início do Lumen OS no Tank Pro
+
+Pedal screens
+Pantallas del pedal
+Telas do pedal
+
+Fifty-five seconds with the whole thing
+Todo Lumen en cincuenta y cinco segundos
+O Lumen inteiro em cinquenta e cinco segundos
+
+Power on, dial in a tone, program a beat, then move to the computer. There is no sound.
+Enciende el pedal, ajusta tu tono, programa un ritmo y sigue en la computadora. El video no tiene sonido.
+Ligue o pedal, ajuste o timbre, programe uma batida e continue no computador. O vídeo não tem som.
+
+Pedal screens come from the firmware emulator. Companion is shown in its offline demo.
+Las pantallas del pedal vienen del emulador del firmware. Companion aparece en su demo sin conexión.
+As telas do pedal vêm do emulador do firmware. O Companion aparece na demonstração offline.
+
+Amps, cabs and a synth at 48 kHz
+Amplis, gabinetes y un sintetizador a 48 kHz
+Amps, gabinetes e um sintetizador em 48 kHz
+
+Drive, dynamics, EQ, modulation, delay and reverb are here too. OFX plugins add more.
+También hay drive, dinámica, EQ, modulación, delay y reverb. Los plugins OFX suman más.
+Também tem drive, dinâmica, EQ, modulação, delay e reverb. Os plugins OFX trazem ainda mais.
+
+AM5 full FIR
+AM5 con FIR completo
+AM5 com FIR completo
+
+Dual GRU
+GRU doble
+GRU duplo
+
+Load the amps you like
+Carga los amplis que te gustan
+Carregue os amps que você curte
+
+Run NAM A2-Lite models, AM5 with full FIR, or a Dual GRU amp. Bring in your own with Companion or M-EFCS.
+Usa modelos NAM A2-Lite, AM5 con FIR completo o un ampli GRU doble. Importa los tuyos con Companion o M-EFCS.
+Use modelos NAM A2-Lite, AM5 com FIR completo ou um amp GRU duplo. Importe os seus pelo Companion ou pelo M-EFCS.
+
+Cabs up to 4096 taps
+Gabinetes de hasta 4096 taps
+Gabinetes de até 4096 taps
+
+Use your own IRs in mono or stereo. Move the mic and add room without leaving the pedal.
+Usa tus propios IR en mono o estéreo. Mueve el micrófono y agrega sala sin salir del pedal.
+Use seus próprios IRs em mono ou estéreo. Mova o microfone e adicione ambiência direto no pedal.
+
+Play a synth with strings
+Toca un sintetizador con cuerdas
+Toque um sintetizador com cordas
+
+The polyvoice guitar synth is built in, and can run alongside a NAM amp.
+El sintetizador polifónico para guitarra viene incluido y puede sonar junto con un ampli NAM.
+O sintetizador polifônico para guitarra já vem incluído e pode tocar junto com um amp NAM.
+
+Twelve blocks, eight ways to wire them
+Doce bloques, ocho formas de conectarlos
+Doze blocos, oito jeitos de ligar
+
+Routing layouts
+Opciones de ruteo
+Opções de roteamento
+
+This drum machine works. Hit play.
+Esta caja de ritmos funciona. Dale play.
+Esta bateria funciona. Dê o play.
+
+The pedal has these eleven grooves, room for four of your own, and a one-bar fill on a footswitch.
+El pedal trae estos once ritmos, espacio para cuatro tuyos y un fill de un compás en un footswitch.
+O pedal traz estes onze ritmos, espaço para quatro seus e uma virada de um compasso no footswitch.
+
+Play
+Tocar
+Tocar
+
+Fill
+Fill
+Virada
+
+Clear
+Borrar
+Limpar
+
+Groove
+Ritmo
+Ritmo
+
+Tempo 
+Tempo 
+Andamento 
+
+Made with your browser’s audio, using the pedal’s factory patterns. The pedal itself will sound a little different.
+Suena con el audio de tu navegador y usa los patrones de fábrica del pedal. El pedal real suena un poco distinto.
+Feito com o áudio do seu navegador, usando os padrões de fábrica do pedal. O pedal de verdade soa um pouco diferente.
+
+The same rig, with room to spread out
+El mismo rig, con más espacio
+O mesmo rig, com mais espaço
+
+Lumen Companion edits the pedal live over USB. Drag blocks, turn the knobs on the amp, and save when it sounds right.
+Lumen Companion edita el pedal en vivo por USB. Arrastra bloques, gira las perillas del ampli y guarda cuando suene bien.
+O Lumen Companion edita o pedal em tempo real via USB. Arraste blocos, gire os botões do amp e salve quando o som estiver certo.
+
+Lumen Companion showing a noise gate, amp and cabinet in the signal chain, with six amp controls
+Lumen Companion con una puerta de ruido, un ampli y un gabinete en la cadena de señal, y seis controles del ampli
+Lumen Companion com noise gate, amp e gabinete na cadeia de sinal e seis controles do amp
+
+Shape the sound
+Dale forma al sonido
+Molde o som
+
+Draw EQ on the curve, capture scenes, and set outputs for studio, headphones, FRFR or venue.
+Dibuja el EQ sobre la curva, captura escenas y ajusta la salida para estudio, audífonos, FRFR o escenario.
+Desenhe o EQ na curva, capture cenas e ajuste a saída para estúdio, fones, FRFR ou palco.
+
+Add your gear
+Agrega tu equipo
+Adicione seu equipamento
+
+Drop in NAM and AM5 amps, cabinet IRs and OFX effects.
+Suelta amplis NAM y AM5, IR de gabinetes y efectos OFX.
+Solte amps NAM e AM5, IRs de gabinete e efeitos OFX.
+
+Keep it safe
+Mantenlo a salvo
+Mantenha tudo seguro
+
+Back up the full flash, update firmware and read diagnostics.
+Respalda la memoria flash completa, actualiza el firmware y lee diagnósticos.
+Faça backup completo da flash, atualize o firmware e leia diagnósticos.
+
+Built for a set list
+Hecho para tocar en vivo
+Feito para tocar ao vivo
+
+8 setlists
+8 setlists
+8 setlists
+
+Each has four scenes, so effects, knobs and tempo can change mid-song without rebuilding the rig.
+Cada uno tiene cuatro escenas: cambia efectos, perillas y tempo en plena canción sin rearmar el rig.
+Cada um tem quatro cenas: mude efeitos, controles e andamento no meio da música sem remontar o rig.
+
+Up to 64 songs in each, with rehearsal notes and footswitch actions.
+Hasta 64 canciones en cada uno, con notas de ensayo y acciones de footswitch.
+Até 64 músicas em cada um, com notas de ensaio e ações de footswitch.
+
+12 loop slots
+12 espacios de loop
+12 slots de loop
+
+Record, overdub and undo, in time with the drum downbeat.
+Graba, sobregraba y deshaz, a tiempo con el primer golpe de la batería.
+Grave, faça overdub e desfaça, sincronizado com o tempo 1 da bateria.
+
+24-bit USB
+USB de 24 bits
+USB de 24 bits
+
+Record dry and processed together at 48 kHz, then re-amp the dry track later.
+Graba la señal limpia y la procesada juntas a 48 kHz, y haz re-amp de la limpia después.
+Grave o sinal limpo e o processado juntos em 48 kHz e faça re-amp do limpo depois.
+
+4 output profiles
+4 perfiles de salida
+4 perfis de saída
+
+Studio, headphones, FRFR and venue, each with its own left and right EQ.
+Estudio, audífonos, FRFR y escenario, cada uno con su propio EQ izquierdo y derecho.
+Estúdio, fones, FRFR e palco, cada um com seu próprio EQ esquerdo e direito.
+
+MIDI and expression
+MIDI y expresión
+MIDI e expressão
+
+Map footswitches, CCs and a pedal, per preset or for all of them.
+Asigna footswitches, CC y un pedal, por preset o para todos.
+Mapeie footswitches, CCs e um pedal, por preset ou para todos.
+
+Read the full feature guide
+Leer la guía completa
+Ler o guia completo
+
+Install it in three stomps
+Instálalo en tres pisotones
+Instale em três pisadas
+
+Get Companion
+Descarga Companion
+Baixe o Companion
+
+Download it with the firmware from GitHub. You need 64-bit Windows and a USB data cable.
+Descárgalo junto con el firmware desde GitHub. Necesitas Windows de 64 bits y un cable USB de datos.
+Baixe junto com o firmware no GitHub. Você precisa do Windows de 64 bits e de um cabo USB de dados.
+
+Back up your pedal
+Respalda tu pedal
+Faça backup do pedal
+
+Connect the pedal and read the full flash. Keep that file somewhere safe.
+Conecta el pedal y lee la memoria flash completa. Guarda ese archivo en un lugar seguro.
+Conecte o pedal e leia a flash completa. Guarde esse arquivo em um lugar seguro.
+
+Check and upload
+Verifica y carga
+Verifique e envie
+
+Choose the firmware. Companion validates the file before writing anything.
+Elige el firmware. Companion valida el archivo antes de escribir nada.
+Escolha o firmware. O Companion valida o arquivo antes de gravar qualquer coisa.
+
+Download the public alpha
+Descargar la alfa pública
+Baixar o alpha público
+
+Install guide (English, Portuguese)
+Guía de instalación (inglés, portugués)
+Guia de instalação (português)
+
+Before you flash
+Antes de instalar
+Antes de instalar
+
+This is a public alpha, so expect some bugs. Flashing any firmware can cause malfunction, data loss or a bricked pedal, and may void your warranty. Always make a full flash backup first. You proceed at your own risk.
+Esta es una alfa pública, así que puede haber errores. Instalar cualquier firmware puede causar fallas, pérdida de datos o dejar el pedal inservible, y puede anular la garantía. Haz siempre primero un respaldo completo de la memoria flash. Continúas bajo tu propio riesgo.
+Este é um alpha público, então espere alguns bugs. Gravar qualquer firmware pode causar mau funcionamento, perda de dados ou inutilizar o pedal, e pode anular a garantia. Sempre faça antes um backup completo da flash. Você prossegue por sua conta e risco.
+
+<b>If Windows offers to format the WL83 drive, say no.</b> Formatting it can brick the pedal.
+<b>Si Windows te ofrece formatear la unidad WL83, di que no.</b> Formatearla puede dejar el pedal inservible.
+<b>Se o Windows oferecer para formatar a unidade WL83, diga não.</b> Formatar pode inutilizar o pedal.
+
+Independent, and kept going by players
+Independiente, y sigue gracias a quienes tocan
+Independente, e segue graças a quem toca
+
+Lumen is free. If you enjoy it, a coffee helps bring it to more pedals, starting with the MK300. The Discord is open to everyone.
+Lumen es gratis. Si lo disfrutas, un café ayuda a llevarlo a más pedales, empezando por el MK300. El Discord está abierto a todos.
+O Lumen é grátis. Se você curte, um café ajuda a levá-lo para mais pedais, começando pelo MK300. O Discord é aberto a todos.
+
+Join the Discord
+Entrar al Discord
+Entrar no Discord
+
+Support on Ko-fi
+Apoyar en Ko-fi
+Apoiar no Ko-fi
+
+Report a bug
+Reportar un error
+Relatar um bug
+
+Footer
+Pie de página
+Rodapé
+
+Releases
+Versiones
+Versões
+
+Lumen for NanoCore
+Lumen para NanoCore
+Lumen para NanoCore
+
+Independent Lumen OS project for the M-VAVE Tank Pro platform. M-VAVE and Tank Pro identify the target hardware; no endorsement is implied. Free for personal, noncommercial use under the <a href="https://github.com/28spawn/lumen-tank-pro/blob/main/LICENSE.md">PolyForm Strict License</a>.
+Proyecto independiente Lumen OS para la plataforma M-VAVE Tank Pro. M-VAVE y Tank Pro identifican el equipo compatible; no implican respaldo alguno. Gratis para uso personal y no comercial bajo la <a href="https://github.com/28spawn/lumen-tank-pro/blob/main/LICENSE.md">licencia PolyForm Strict</a>.
+Projeto independente Lumen OS para a plataforma M-VAVE Tank Pro. M-VAVE e Tank Pro identificam o equipamento compatível; não há endosso implícito. Grátis para uso pessoal e não comercial sob a <a href="https://github.com/28spawn/lumen-tank-pro/blob/main/LICENSE.md">licença PolyForm Strict</a>.
+
+Everything Lumen OS does on the Tank Pro
+Todo lo que hace Lumen OS en el Tank Pro
+Tudo o que o Lumen OS faz no Tank Pro
+
+Lumen began on the NanoCore. This is the complete guide to the Tank Pro edition, now in public alpha.
+Lumen nació en el NanoCore. Esta es la guía completa de la edición para Tank Pro, ahora en alfa pública.
+O Lumen nasceu no NanoCore. Este é o guia completo da edição para Tank Pro, agora em alpha público.
+
+Signal rig and dual modes
+Cadena de señal y modos dobles
+Cadeia de sinal e modos duplos
+
+Twelve rig positions, eight routing layouts, dual outputs, and up to twelve active processing blocks—scheduled dynamically across both cores. Run dedicated Dual Modes including <strong>NAM + Polyvoice Synth</strong> and <strong>Dual GRU + Dual CAB</strong> in parallel.
+Doce posiciones, ocho ruteos, salidas dobles y hasta doce bloques de proceso activos, repartidos de forma dinámica entre los dos núcleos. Usa en paralelo modos dobles como <strong>NAM + sintetizador polifónico</strong> y <strong>GRU doble + CAB doble</strong>.
+Doze posições, oito roteamentos, saídas duplas e até doze blocos de processamento ativos, distribuídos dinamicamente entre os dois núcleos. Use em paralelo modos duplos como <strong>NAM + sintetizador polifônico</strong> e <strong>GRU duplo + CAB duplo</strong>.
+
+rig positions
+posiciones
+posições
+
+routing layouts
+ruteos
+roteamentos
+
+scenes per preset
+escenas por preset
+cenas por preset
+
+preset memories
+memorias de preset
+memórias de preset
+
+Amps, cabs and importing
+Amplis, gabinetes e importación
+Amps, gabinetes e importação
+
+The engine includes high-quality <strong>AM5 with full FIR</strong>, <strong>NAM A2-Lite</strong> WaveNet, and <strong>Dual GRU</strong> amp paths paired with <strong>up to 4096-tap stereo cabinet IRs</strong>. Full <strong>M-EFCS interoperability</strong> lets you import NAM files, NAM A2-Lite models, and CAB IRs directly onto the Tank Pro.
+El motor incluye amplis <strong>AM5 con FIR completo</strong> de alta calidad, WaveNet <strong>NAM A2-Lite</strong> y <strong>GRU doble</strong>, junto con <strong>IR de gabinete estéreo de hasta 4096 taps</strong>. La <strong>compatibilidad completa con M-EFCS</strong> te permite importar archivos NAM, modelos NAM A2-Lite e IR de gabinete directamente al Tank Pro.
+O motor inclui amps <strong>AM5 com FIR completo</strong> de alta qualidade, WaveNet <strong>NAM A2-Lite</strong> e <strong>GRU duplo</strong>, junto com <strong>IRs de gabinete estéreo de até 4096 taps</strong>. A <strong>compatibilidade total com o M-EFCS</strong> permite importar arquivos NAM, modelos NAM A2-Lite e IRs de gabinete direto para o Tank Pro.
+
+Synth and effects
+Sintetizador y efectos
+Sintetizador e efeitos
+
+Includes a built-in <strong>polyvoice guitar synthesizer</strong> alongside drive, dynamics, equalization, modulation, delay, and reverb roles. Compatible OFX effects extend the palette in available plugin slots within device resource limits.
+Incluye un <strong>sintetizador polifónico para guitarra</strong> además de drive, dinámica, ecualización, modulación, delay y reverb. Los efectos OFX compatibles amplían las opciones en los espacios de plugin disponibles, dentro de los límites de recursos del equipo.
+Inclui um <strong>sintetizador polifônico para guitarra</strong> além de drive, dinâmica, equalização, modulação, delay e reverb. Efeitos OFX compatíveis ampliam as opções nos slots de plugin disponíveis, dentro dos limites de recursos do equipamento.
+
+Scenes and show control
+Escenas y control del show
+Cenas e controle do show
+
+Each preset stores four scenes with enabled states, mix, optional tempo, and parameter changes. Setlist data supports song and section transitions while the base signal layout stays in place.
+Cada preset guarda cuatro escenas con estados de encendido, mezcla, tempo opcional y cambios de parámetros. Los setlists permiten pasar entre canciones y secciones mientras la cadena de señal base se mantiene.
+Cada preset guarda quatro cenas com estados ligado/desligado, mix, andamento opcional e mudanças de parâmetros. Os setlists permitem transições entre músicas e seções enquanto a cadeia de sinal base continua a mesma.
+
+Tank Pro footswitches and MIDI CCs trigger bypass, parameter, scene, preset, tap tempo, looper, drum, and outgoing USB MIDI actions. Program Change selects presets, and four expression targets support independent ranges, curves, dead zones, and smoothing.
+Los footswitches del Tank Pro y los CC MIDI activan bypass, parámetros, escenas, presets, tap tempo, looper, batería y envío de MIDI por USB. Program Change elige presets, y cuatro destinos de expresión admiten rangos, curvas, zonas muertas y suavizado independientes.
+Os footswitches do Tank Pro e os CCs MIDI acionam bypass, parâmetros, cenas, presets, tap tempo, looper, bateria e envio de MIDI via USB. O Program Change seleciona presets, e quatro destinos de expressão aceitam faixas, curvas, zonas mortas e suavização independentes.
+
+Looper and drums
+Looper y batería
+Looper e bateria
+
+The looper offers twelve slots mapped to the 6×2 hardware buttons with record, play, overdub, stop, and undo actions. Loop capture synchronizes to the drum downbeat in mono and stereo PCM or ADPCM formats.
+El looper ofrece doce espacios asignados a los botones 6×2 del pedal, con grabar, reproducir, sobregrabar, detener y deshacer. La captura se sincroniza con el primer golpe de la batería en formatos PCM o ADPCM, mono y estéreo.
+O looper oferece doze slots mapeados nos botões 6×2 do pedal, com gravar, tocar, overdub, parar e desfazer. A captura sincroniza com o tempo 1 da bateria nos formatos PCM ou ADPCM, mono e estéreo.
+
+The drum machine includes eleven grooves and four editable 16-step patterns, six synthesized voices, swing, and a footswitch-triggered one-bar fill with crash accent.
+La caja de ritmos incluye once ritmos y cuatro patrones editables de 16 pasos, seis voces sintetizadas, swing y un fill de un compás con acento de crash que se activa con el footswitch.
+A bateria eletrônica inclui onze ritmos e quatro padrões editáveis de 16 passos, seis vozes sintetizadas, swing e uma virada de um compasso com crash acionada pelo footswitch.
+
+Output profiles
+Perfiles de salida
+Perfis de saída
+
+Switch among Studio, Headphones, FRFR, and Venue profiles without rewriting a preset. Each profile holds separate left and right trim and EQ, with low cut, high cut, three parametric bands, and an optional CAB-bypass policy.
+Cambia entre los perfiles Studio, Headphones, FRFR y Venue sin modificar un preset. Cada perfil guarda nivel y EQ separados para izquierda y derecha, con corte de graves, corte de agudos, tres bandas paramétricas y bypass de gabinete opcional.
+Alterne entre os perfis Studio, Headphones, FRFR e Venue sem alterar um preset. Cada perfil guarda nível e EQ separados para esquerda e direita, com corte de graves, corte de agudos, três bandas paramétricas e bypass de gabinete opcional.
+
+USB audio and MIDI
+Audio USB y MIDI
+Áudio USB e MIDI
+
+USB audio supports stereo 24-bit PCM at 48 kHz in both directions. Capture a dry DI on one channel and the processed signal on the other, monitor USB playback, or route playback through the rig for re-amping.
+El audio USB admite PCM estéreo de 24 bits a 48 kHz en ambos sentidos. Captura la DI limpia en un canal y la señal procesada en el otro, escucha el audio de la computadora o envíalo por el rig para hacer re-amp.
+O áudio USB aceita PCM estéreo de 24 bits em 48 kHz nos dois sentidos. Capture a DI limpa em um canal e o sinal processado no outro, monitore o áudio do computador ou passe-o pelo rig para fazer re-amp.
+
+USB MIDI handles notes and controller traffic alongside audio. The mapped TRS MIDI connection is an input; outgoing footswitch and show-event MIDI is sent over USB.
+El MIDI por USB lleva notas y controladores junto con el audio. La conexión MIDI TRS es una entrada; el MIDI de salida de los footswitches y del show se envía por USB.
+O MIDI via USB transporta notas e controladores junto com o áudio. A conexão MIDI TRS é uma entrada; o MIDI de saída dos footswitches e do show é enviado via USB.
+
+Companion App
+App Companion
+App Companion
+
+The dedicated Lumen Companion App provides a visual rig and signal-chain editor, interactive EQ graph, shared scenes and setlist management, output profiles, controller and expression assignments, live poly tuner, M-EFCS NAM/A2-Lite/CAB import, full flash backup/recovery, and firmware upload.
+La app Lumen Companion ofrece un editor visual del rig y la cadena de señal, gráfica de EQ interactiva, gestión de escenas compartidas y setlists, perfiles de salida, asignación de controladores y expresión, afinador polifónico en vivo, importación NAM/A2-Lite/CAB de M-EFCS, respaldo y recuperación completos de la memoria flash, y carga de firmware.
+O app Lumen Companion oferece um editor visual do rig e da cadeia de sinal, gráfico de EQ interativo, gerenciamento de cenas compartilhadas e setlists, perfis de saída, atribuição de controladores e expressão, afinador polifônico ao vivo, importação NAM/A2-Lite/CAB do M-EFCS, backup e recuperação completos da flash e envio de firmware.
+
+Public alpha
+Alfa pública
+Alpha público
+
+The pedal screens on this site come from Lumen OS’s own display code running in the Virtual Tank Pro emulator. The Companion picture is from its offline demo.
+Las pantallas del pedal en este sitio vienen del propio código de pantalla de Lumen OS en el emulador Virtual Tank Pro. La imagen de Companion es de su demo sin conexión.
+As telas do pedal neste site vêm do próprio código de tela do Lumen OS rodando no emulador Virtual Tank Pro. A imagem do Companion é da demonstração offline.
+
+Flashing factory or custom firmware can cause malfunction, data loss or a bricked pedal, and may void your manufacturer warranty. Always create a full flash backup first. You proceed at your own risk. Lumen OS is in active development, so expect some bugs. Reports are welcome.
+Instalar firmware de fábrica o personalizado puede causar fallas, pérdida de datos o dejar el pedal inservible, y puede anular la garantía del fabricante. Haz siempre primero un respaldo completo de la memoria flash. Continúas bajo tu propio riesgo. Lumen OS está en desarrollo activo, así que puede haber errores. Tus reportes son bienvenidos.
+Gravar firmware de fábrica ou personalizado pode causar mau funcionamento, perda de dados ou inutilizar o pedal, e pode anular a garantia do fabricante. Sempre faça antes um backup completo da flash. Você prossegue por sua conta e risco. O Lumen OS está em desenvolvimento ativo, então espere alguns bugs. Relatos são bem-vindos.
+
+View releases on GitHub
+Ver versiones en GitHub
+Ver versões no GitHub
+
+Read the install guide
+Leer la guía de instalación (inglés, portugués)
+Ler o guia de instalação
+
+Unparalleled performance from the chip you already own
+Un rendimiento sin igual del chip que ya tienes
+Desempenho sem igual do chip que você já tem
+
+A NAM A2 amp, or a drive and amp together, takes both cores on stock firmware. Lumen fits either one on a single core.
+Un ampli NAM A2, o un drive y un ampli juntos, ocupan los dos núcleos con el firmware de fábrica. Lumen hace caber cualquiera de los dos en un solo núcleo.
+Um amp NAM A2, ou um drive e um amp juntos, ocupam os dois núcleos no firmware de fábrica. O Lumen faz qualquer um dos dois caber em um só núcleo.
+
+Load on each processor core. Shorter is better.
+Carga de cada núcleo del procesador. Más corto es mejor.
+Carga de cada núcleo do processador. Quanto menor, melhor.
+
+NAM A2 amp
+Ampli NAM A2
+Amp NAM A2
+
+Drive and amp, dual GRU
+Drive y ampli, GRU doble
+Drive e amp, GRU duplo
+
+Drive, amp and cab
+Drive, ampli y gabinete
+Drive, amp e gabinete
+
+All ten blocks
+Los diez bloques
+Todos os dez blocos
+
+Stock v40
+Fábrica v40
+Fábrica v40
+
+Core 0
+Núcleo 0
+Núcleo 0
+
+Core 1
+Núcleo 1
+Núcleo 1
+
+Free
+Libre
+Livre
+
+Lumen 0.1.6b and stock v40, compared on a Tank Pro. Stock runs at 44.1 kHz and shows one CPU figure, so its loads are estimates for each core at Lumen’s 48 kHz. Lumen uses its own effects. Rigs with just one amp or drive still use more than stock. <a href="https://github.com/28spawn/lumen-tank-pro/issues/32">See every result</a>
+Lumen 0.1.6b y el firmware de fábrica v40, comparados en un Tank Pro. El de fábrica trabaja a 44,1 kHz y muestra un solo valor de CPU, así que sus cargas son estimaciones por núcleo a los 48 kHz de Lumen. Lumen usa sus propios efectos. Los rigs con un solo ampli o drive todavía usan más que el de fábrica. <a href="https://github.com/28spawn/lumen-tank-pro/issues/32">Ver todos los resultados (en inglés)</a>
+Lumen 0.1.6b e firmware de fábrica v40, comparados em um Tank Pro. O de fábrica roda a 44,1 kHz e mostra um único valor de CPU, então suas cargas são estimativas por núcleo nos 48 kHz do Lumen. O Lumen usa seus próprios efeitos. Rigs com apenas um amp ou drive ainda usam mais que o de fábrica. <a href="https://github.com/28spawn/lumen-tank-pro/issues/32">Ver todos os resultados (em inglês)</a>
+
+48 kHz, up from 44.1
+48 kHz en lugar de 44,1
+48 kHz em vez de 44,1
+
+Lumen runs at a higher sample rate than stock, so it has 8% less time to finish each block of audio.
+Lumen trabaja a una frecuencia de muestreo mayor que la de fábrica, así que tiene 8% menos tiempo para terminar cada bloque de audio.
+O Lumen roda a uma taxa de amostragem maior que a de fábrica, então tem 8% menos tempo para terminar cada bloco de áudio.
+
+Room for more
+Espacio para más
+Espaço para mais
+
+With your amp on one core, the other is free for cabs, delays and reverbs.
+Con el ampli en un núcleo, el otro queda libre para gabinetes, delays y reverbs.
+Com o amp em um núcleo, o outro fica livre para gabinetes, delays e reverbs.
+
+# app.js
+Home
+Inicio
+Início
+
+Looper
+Looper
+Looper
+
+USB audio
+Audio USB
+Áudio USB
+
+See the whole rig at a glance: the active scene, the signal chain, preset volume, amp master and the load on both processor cores.
+Todo el rig de un vistazo: la escena activa, la cadena de señal, el volumen del preset, el master del ampli y la carga de los dos núcleos.
+O rig inteiro de relance: a cena ativa, a cadeia de sinal, o volume do preset, o master do amp e a carga dos dois núcleos.
+
+Open the drive block and set gain, bass and mids from the three knobs. The number at top right shows there is a second page.
+Abre el bloque de drive y ajusta ganancia, graves y medios con las tres perillas. El número de arriba a la derecha indica que hay una segunda página.
+Abra o bloco de drive e ajuste ganho, graves e médios com os três botões. O número no canto superior direito mostra que há uma segunda página.
+
+Gain, bass and mids for a neural amp model. Treble, presence and master are on the next page.
+Ganancia, graves y medios de un modelo de ampli neuronal. Agudos, presencia y master están en la página siguiente.
+Ganho, graves e médios de um modelo de amp neural. Agudos, presença e master ficam na página seguinte.
+
+Move the microphone. Position, distance, pan, phase and room level are all adjustable on the pedal.
+Mueve el micrófono. Posición, distancia, paneo, fase y nivel de sala se ajustan en el pedal.
+Mova o microfone. Posição, distância, pan, fase e nível de ambiência são ajustados no próprio pedal.
+
+A 16-step sequencer with six voices. The footswitches start it, trigger a fill or tap in the tempo.
+Un secuenciador de 16 pasos con seis voces. Los footswitches lo inician, disparan un fill o marcan el tempo.
+Um sequenciador de 16 passos com seis vozes. Os footswitches iniciam, disparam uma virada ou marcam o andamento.
+
+Twelve loop slots, one for each front-panel button. Set playback level, feedback and speed.
+Doce espacios de loop, uno por cada botón del panel. Ajusta el nivel, el feedback y la velocidad.
+Doze slots de loop, um para cada botão do painel. Ajuste o nível, o feedback e a velocidade.
+
+Record your dry guitar and the processed sound together, and set how loud your computer plays back.
+Graba la guitarra limpia y el sonido procesado a la vez, y ajusta el volumen con que suena la computadora.
+Grave a guitarra limpa e o som processado juntos e ajuste o volume de reprodução do computador.
+
+Signal chain
+Cadena
+Cadeia
+
+All twelve slots on one screen. Turn PARA to pick a block, click it to switch the block on or off, or hold it to move the block. The three knobs change its settings.
+Los doce espacios en una pantalla. Gira PARA para elegir un bloque, presiónala para activarlo o mantenla para moverlo. Las tres perillas lo ajustan.
+Os doze slots em uma única tela. Gire o PARA para escolher um bloco, clique para ligar ou desligar, ou segure para mover. Os três botões mudam os ajustes.
+
+Serial
+Serie
+Serial
+
+All twelve blocks in one line.
+Los doce bloques en una sola línea.
+Os doze blocos em uma única linha.
+
+Share two blocks, split into two paths of four, then rejoin for the last two.
+Dos bloques compartidos, dos caminos de cuatro y una mezcla para los dos últimos.
+Dois blocos compartilhados, dois caminhos de quatro e uma mistura para os dois últimos.
+
+Three shared blocks up front, two paths of four, one block to finish.
+Tres bloques compartidos al inicio, dos caminos de cuatro y un bloque al final.
+Três blocos compartilhados no início, dois caminhos de quatro e um bloco no final.
+
+Split early, then send the blend through three shared blocks.
+Se divide temprano y envía la mezcla por tres bloques compartidos.
+Divide logo no começo e passa a mistura por três blocos compartilhados.
+
+Two five-block rigs from the first note, blended into two shared blocks.
+Dos rigs de cinco bloques desde el inicio, mezclados en dos bloques compartidos.
+Dois rigs de cinco blocos desde o início, misturados em dois blocos compartilhados.
+
+Two separate six-block rigs, one to each output.
+Dos rigs separados de seis bloques, uno por cada salida.
+Dois rigs separados de seis blocos, um para cada saída.
+
+Two shared blocks feed two five-block rigs, one to each output.
+Dos bloques compartidos alimentan dos rigs de cinco, uno por cada salida.
+Dois blocos compartilhados alimentam dois rigs de cinco, um para cada saída.
+
+Four shared blocks feed two four-block rigs, one to each output.
+Cuatro bloques compartidos alimentan dos rigs de cuatro, uno por cada salida.
+Quatro blocos compartilhados alimentam dois rigs de quatro, um para cada saída.
+
+Open hat
+Hi-hat abierto
+Chimbal aberto
+
+Closed hat
+Hi-hat cerrado
+Chimbal fechado
+
+Tom
+Tom
+Tom
+
+Snare
+Caja
+Caixa
+
+Kick
+Bombo
+Bumbo
+
+Stop
+Detener
+Parar
+
+step
+paso
+passo
+
+Lumen OS {name} screen on the Tank Pro display
+Pantalla {name} de Lumen OS en el Tank Pro
+Tela {name} do Lumen OS no Tank Pro

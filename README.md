@@ -3,20 +3,21 @@
 **Unlock your Tank Pro potential.** A new engine engineered to extract unparalleled performance and effect quality from the M-VAVE Tank Pro—with high-quality AM5 with full FIR, NAM A2-Lite, polyvoice synth, up to 4096-tap stereo cabs, dual parallel modes, and M-EFCS interoperability.
 
 **Website:** [28spawn.github.io/lumen-tank-pro](https://28spawn.github.io/lumen-tank-pro/)  
+**Discord:** [discord.gg/tKxYQUXwnv](https://discord.gg/tKxYQUXwnv)  
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N31KG5RV)
 
 Right now I only have the Tank Pro, contribute if you can to bring Lumen OS to Mvave MK300 https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N31KG5RV
 Contribua para trazer o Lumen OS para MK300 (https://www.vakinha.com.br/vaquinha/lumen-os-no-mvave-mk300)
 
-[GitHub releases](https://github.com/28spawn/lumen-tank-pro/releases) · [Watch the R11 tour](https://28spawn.github.io/lumen-tank-pro/#screens)
+[GitHub releases](https://github.com/28spawn/lumen-tank-pro/releases) · [Watch the R11 tour](https://28spawn.github.io/lumen-tank-pro/#video)
 
 ![Studio R11 boot, live parameter adjustments, drum sequencing and Companion 2.0](assets/lumen-tank-pro-overview.gif)
 
 ## Highlights
 
 - **Studio-Grade Amp & Cab Engine** — High-quality **AM5 with full FIR**, **NAM A2-Lite**, **Dual GRU**, and **up to 4096-tap stereo cabinet IRs** at 48 kHz.
-- **Dual Modes** — Run **NAM + Polyvoice Synth** or **Dual GRU + Dual CAB** in parallel across 12 rig positions and 10 routing layouts.
+- **Dual Modes** — Run **NAM + Polyvoice Synth** or **Dual GRU + Dual CAB** in parallel across 12 rig positions and 8 routing layouts.
 - **M-EFCS Interoperability** — Import **NAM** files, **NAM A2-Lite** models, and **CAB IRs** directly into your Tank Pro.
 - **Performance & Rhythm** — 64 presets × 4 scenes, a **12-slot downbeat-synced stereo looper** (PCM & ADPCM), and a **16-step drum machine** with 11 grooves, 6 synthesized voices, swing, and 1-bar fill.
 - **Dedicated Companion App** — Visual rig editor, interactive EQ graph, shared scenes, output profiles (Studio, Headphones, FRFR, Venue), live poly tuner, M-EFCS model & CAB import, full flash backup/recovery, and firmware upload.

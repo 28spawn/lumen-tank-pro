@@ -3,129 +3,197 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f1e8">
-  <meta name="description" content="Lumen OS for M-VAVE Tank Pro: high-quality AM5 with full FIR, NAM A2-Lite, polyvoice synth, up to 4096-tap stereo cabs, dual modes, M-EFCS import, looper, drum machine, and dedicated Companion App.">
-  <title>Lumen OS · Tank Pro</title>
+  <meta name="theme-color" content="#0e100f">
+  <title>Lumen OS for Tank Pro</title>
+  <meta name="description" content="Lumen OS is custom firmware for the M-VAVE Tank Pro: neural amps, stereo cabs up to 4096 taps, a polyvoice guitar synth, eight routing layouts, a looper, a drum machine and a desktop Companion App.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lumen OS for Tank Pro">
+  <meta property="og:description" content="A whole new rig for the pedal you already own.">
+  <meta property="og:url" content="https://28spawn.github.io/lumen-tank-pro/">
+  <meta property="og:image" content="https://28spawn.github.io/lumen-tank-pro/assets/r11-poster.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="en" href="https://28spawn.github.io/lumen-tank-pro/">
+  <link rel="alternate" hreflang="es" href="https://28spawn.github.io/lumen-tank-pro/es/">
+  <link rel="alternate" hreflang="pt-BR" href="https://28spawn.github.io/lumen-tank-pro/pt/">
+  <link rel="alternate" hreflang="x-default" href="https://28spawn.github.io/lumen-tank-pro/">
   <link rel="icon" href="assets/lumen-mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300..700&display=swap">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
-  <header class="site-header wrap">
-    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">L</span> Lumen OS <span class="brand-light">/ TANK PRO</span></a>
-    <a class="source-link" href="https://github.com/28spawn/lumen-tank-pro">GitHub <span aria-hidden="true">↗</span></a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top band">
+    <a class="brand" href="./"><img src="assets/lumen-wave.svg" alt="" width="96" height="36">Lumen</a>
+    <nav aria-label="Main"><a href="#sound">Sound</a><a href="#drums">Drums</a><a href="#companion">Companion</a><a href="#install">Install</a><a href="features.html">Feature guide</a></nav>
+    <details class="lang">
+      <summary aria-label="Language"><span>EN</span></summary>
+      <div><a data-lang="en" href="./" aria-current="true" lang="en">English</a><a data-lang="es" href="es/" lang="es">Español</a><a data-lang="pt" href="pt/" lang="pt-BR">Português</a></div>
+    </details>
+    <a class="btn small" href="https://github.com/28spawn/lumen-tank-pro/releases">Download</a>
   </header>
 
-  <main class="wrap">
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="tiny-dot"></span> LUMEN OS · TANK PRO EDITION</p>
-        <h1>Unlock your Tank Pro<br>potential.</h1>
-        <p class="hero-description">A new engine engineered to extract unparalleled performance and effect quality from the Tank Pro—with high-quality AM5 with full FIR, NAM A2-Lite, polyvoice synth, up to 4096-tap stereo cabs, dual parallel modes, M-EFCS import, looper, drum machine, and a dedicated desktop Companion App.</p>
-        <div class="hero-tags"><span>AM5 Full FIR</span><span>NAM A2-Lite</span><span>Up to 4096-tap Cabs</span><span>M-EFCS Import</span></div>
-        <div class="hero-actions"><a class="button button-primary" href="https://github.com/28spawn/lumen-tank-pro/releases">Download ↗</a> <a class="button" href="#screens">Explore the screens ↓</a></div>
-        <p class="preview-note"><span class="status-dot"></span> Public Alpha <span>·</span> Now available</p>
-      </div>
-      <figure class="device" aria-labelledby="device-caption">
-        <div class="device-visual">
-          <img class="device-photo" src="assets/tank-pro.webp" alt="Silver M-VAVE Tank Pro pedal, photographed straight on">
-          <img class="device-screen" src="assets/screens/01-stage-clean.png" alt="">
-        </div>
-        <figcaption id="device-caption">Tank Pro hardware with Lumen OS display preview.</figcaption>
-      </figure>
-    </section>
-
-    <section class="family-strip" aria-label="Lumen OS platform family">
-      <span class="eyebrow">ONE FAMILY</span>
-      <strong>NanoCore <span>→</span> Tank Pro</strong>
-      <span class="family-description">The Lumen OS idea, growing onto another instrument platform.</span>
-    </section>
-
-    <section class="video-section screens-section" id="screens" aria-labelledby="screens-title">
-      <p class="eyebrow">LUMEN OS SCREENS &amp; DEMO</p>
-      <h2 id="screens-title">Inside the Tank Pro rig.</h2>
-      <p class="section-intro">Watch the 55-second walkthrough, then explore the R11 screens and Lumen Companion 2.0 below.</p>
-      <div class="screen-disclaimer">The tour uses the R11 firmware emulator and Companion’s offline demo. The video enlarges the 320 × 240 LCD four times and shows the active control beside it.</div>
-
-      <figure class="card video-showcase">
-        <video controls playsinline preload="metadata" poster="assets/r11-poster.png">
-          <source src="lumen-tank-pro-product-video.mp4" type="video/mp4">
-        </video>
-        <figcaption><p class="eyebrow">STUDIO R11 · 55 SECONDS</p><h3>Lumen OS for Tank Pro in action.</h3><p>Watch R11 boot, navigate the rig, dial in drive and amp settings, and adjust USB playback. Add two kicks to a drum pattern and watch the playhead respond to tempo and swing changes. The tour ends in Companion with gain and bass adjustments and a switch to the cabinet controls.</p></figcaption>
-      </figure>
-
-      <figure class="card routing-demo">
-        <img src="assets/screens/empty-routing-layouts.gif" alt="Lumen OS 320 by 240 LCD rendering ten empty 12-position routing layouts">
-        <figcaption><p class="eyebrow">ROUTING MAP · 10 LAYOUTS</p><h3>One board. Ten ways through.</h3><p>Each view is drawn by Lumen OS’s production LCD renderer across 12 rig positions.</p></figcaption>
-      </figure>
-
-      <div class="screen-group-heading"><h3>On the Tank Pro</h3><span>6 emulator captures · 320 × 240</span></div>
-      <div class="grid screen-grid apollo-screen-grid">
-        <figure class="card shot"><img class="screen-capture" src="assets/screens/01-stage-clean.png" alt="Studio R11 LCD showing Play mode · Stage Clean"><figcaption><h3>Play mode · Stage Clean</h3><p>Check the active scene, preset volume and amp master alongside the signal chain.</p></figcaption></figure>
-        <figure class="card shot"><img class="screen-capture" src="assets/screens/02-slot-edit.png" alt="Studio R11 LCD showing Slot editor · Noise gate"><figcaption><h3>Slot editor · Noise gate</h3><p>Select a block in the signal path to adjust its parameters. Here, the gate occupies slot 1 of 12.</p></figcaption></figure>
-        <figure class="card shot"><img class="screen-capture" src="assets/screens/03-amp.png" alt="Studio R11 LCD showing Amp controls · Clean"><figcaption><h3>Amp controls · Clean</h3><p>Dial in gain, bass and mids for the NAM amp in slot 3.</p></figcaption></figure>
-        <figure class="card shot"><img class="screen-capture" src="assets/screens/04-cab-mic.png" alt="Studio R11 LCD showing Cabinet · Mic placement"><figcaption><h3>Cabinet · Mic placement</h3><p>Adjust mic position, distance, pan, phase and room level.</p></figcaption></figure>
-        <figure class="card shot"><img class="screen-capture" src="assets/screens/05-looper.png" alt="Studio R11 LCD showing Stereo looper · Playback"><figcaption><h3>Stereo looper · Playback</h3><p>Choose one of 12 slots and adjust playback level, feedback and speed.</p></figcaption></figure>
-        <figure class="card shot"><img class="screen-capture" src="assets/screens/06-drum-machine.png" alt="Studio R11 LCD showing Drum machine · User 1"><figcaption><h3>Drum machine · User 1</h3><p>Follow the edited 16-step pattern at 120 BPM or trigger a fill with the footswitch.</p></figcaption></figure>
-      </div>
-
-      <figure class="card video-showcase" style="margin-top:2rem;">
-        <img src="assets/screens/07-companion.png" alt="Lumen Companion 2.0 showing the CT-RJ20-CL amp and its six controls">
-        <figcaption><p class="eyebrow">LUMEN COMPANION 2.0 · OFFLINE DEMO</p><h3>Full desktop rig control, M-EFCS import &amp; flash backup.</h3><p>Edit serial and parallel rigs visually, shape the interactive EQ graph, manage shared scenes and output profiles, import NAM / NAM A2-Lite / CABs via M-EFCS interoperability, and run full flash backup and firmware updates.</p></figcaption>
-      </figure>
-
-      <p class="guide-link"><a href="features.html">Read the complete Tank Pro feature guide ↗</a></p>
-    </section>
-
-    <section class="features" aria-labelledby="features-title">
-      <p class="eyebrow">WHAT'S INSIDE</p>
-      <h2 id="features-title">A deeper rig. A clearer way through.</h2>
-      <div class="grid highlight-grid">
-        <article class="card highlight-card"><span class="highlight-number">01</span><h3>Studio-grade DSP</h3><p>High-quality AM5 with full FIR, NAM A2-Lite, Dual GRU, up to 4096-tap stereo cabs, and polyvoice guitar synth at 48 kHz.</p></article>
-        <article class="card highlight-card"><span class="highlight-number">02</span><h3>Dual modes &amp; M-EFCS</h3><p>Run NAM + Synth or Dual GRU + Dual CAB across 12 positions and 10 layouts, with M-EFCS import for NAM, A2-Lite, and CABs.</p></article>
-        <article class="card highlight-card"><span class="highlight-number">03</span><h3>Companion &amp; USB studio</h3><p>48 kHz 24-bit USB audio (DI + processed + re-amp), USB MIDI, and the dedicated desktop Companion App with full flash backup.</p></article>
-      </div>
-
-      <div class="controls card">
-        <p class="eyebrow">PERFORMANCE TOOLS</p>
-        <h3>Ready for the next move.</h3>
-        <table>
-          <tr><th>64 presets · 4 scenes</th><td>Keep a base rig and recall section snapshots without rebuilding its signal path.</td></tr>
-          <tr><th>Dual modes</th><td>NAM + Polyvoice Synth and Dual GRU + Dual CAB parallel paths managed across both cores.</td></tr>
-          <tr><th>M-EFCS interoperability</th><td>Import NAM files, NAM A2-Lite models, and up to 4096-tap CAB IRs directly to the pedal.</td></tr>
-          <tr><th>Looper · 12 slots</th><td>Record, play, overdub, stop, undo, and sync loop transitions to the drum downbeat.</td></tr>
-          <tr><th>Drum machine</th><td>Eleven grooves, one editable 16-step pattern, six synthesized voices, swing, and a one-bar fill.</td></tr>
-          <tr><th>Four output profiles</th><td>Studio, Headphones, FRFR, and Venue profiles with separate left and right EQ and trim.</td></tr>
-        </table>
-      </div>
-
-      <div class="compat-banner">
-        <div>
-          <p class="eyebrow">PUBLIC ALPHA · NOW AVAILABLE</p>
-          <h3>From NanoCore to Tank Pro.</h3>
-          <p>Lumen OS Public Alpha for Tank Pro is now out, bringing a wider rig architecture, dual parallel modes, M-EFCS interoperability, and a dedicated desktop Companion App.</p>
-          <p style="margin-top:.85rem;"><a class="text-link" href="https://github.com/28spawn/lumen-tank-pro/releases">View releases on GitHub ↗</a></p>
-        </div>
-      </div>
-
-      <div class="status-banner"><span class="status-dot"></span><div><strong>Public Alpha &amp; Flashing Disclaimer</strong><p>Flashing factory and/or custom firmware carries inherent risks—including device malfunction, data loss, or bricking—and may void your manufacturer warranty. Always take a full flash backup before flashing and proceed at your own risk. Lumen OS is actively under development; we appreciate everyone’s feedback and patience while we work through any unexpected bugs.</p></div></div>
-
-      <div class="compat-banner" id="support" style="margin-top:1.5rem;">
-        <div>
-          <p class="eyebrow">SUPPORT THE PROJECT</p>
-          <h3>Help power Lumen OS development.</h3>
-          <p>Lumen OS is an independent community project. If you'd like to support ongoing firmware, DSP, and Companion App development, you can buy me a coffee on Ko-fi.</p>
-          <div style="margin-top:1rem;">
-            <script type='text/javascript' src='https://storage.ko-fi.com/cdn/widget/Widget_2.js'></script><script type='text/javascript'>kofiwidget2.init('Support me on Ko-fi', '#72a4f2', 'N4N31KG5RV');kofiwidget2.draw();</script>
+  <main id="main">
+    <section class="stage" id="stage" aria-label="Lumen OS on the Tank Pro">
+      <div class="pin">
+        <div class="hero" id="hero">
+          <div class="pitch" id="pitch">
+            <h1 class="logo">Lumen <span>TANK PRO</span></h1>
+            <canvas class="wave" data-wave="live" aria-hidden="true"></canvas>
+          </div>
+          <div class="pedal" id="pedal">
+            <img class="body" id="pedal-body" src="assets/tank-pro-cutout.webp" width="941" height="358" alt="Silver M-VAVE Tank Pro pedal running Lumen OS">
+            <span class="lcd"><img id="pedal-lcd" src="assets/screens/01-stage-clean.png" width="320" height="240" alt=""></span>
+          <button class="hot" type="button" data-screen="home" aria-label="Home button" style="left:58.1%;top:36%"></button>
+          <button class="hot" type="button" data-screen="drive" aria-label="DS button" style="left:85.7%;top:36%"></button>
+          <button class="hot" type="button" data-screen="amp" aria-label="Amp button" style="left:92.5%;top:36%"></button>
+          <button class="hot" type="button" data-screen="cab" aria-label="Cab button" style="left:58.1%;top:50.6%"></button>
+          <button class="hot round para" type="button" data-screen="chain" aria-label="Para knob" style="left:11.6%;top:29.5%"></button>
+          <button class="hot round foot" type="button" data-screen="drums" aria-label="Footswitch A, drums" style="left:9.8%;top:80.5%"></button>
+          <button class="hot round foot" type="button" data-screen="loop" aria-label="Footswitch B, looper" style="left:36.6%;top:80.5%"></button>
+          </div>
+          <div class="intro" id="hint">
+            <div><p class="lead">Lumen OS is a whole new rig for the pedal you already own.</p><p>Press a button on the pedal, or scroll to step inside.</p></div>
+            <p class="row"><a class="btn main" href="https://github.com/28spawn/lumen-tank-pro/releases">Download</a><a class="btn" href="#video">Watch the tour</a></p>
           </div>
         </div>
+        <div class="inside" id="inside">
+          <img id="big-lcd" src="assets/screens/01-stage-clean.png" width="320" height="240" alt="Lumen OS Home screen on the Tank Pro display">
+          <div class="side"><div class="readout"><h2 id="screen-name">Home</h2><p id="screen-text"></p></div>
+          <div class="keys" id="screen-tabs" role="group" aria-label="Pedal screens"></div></div>
+        </div>
       </div>
+    </section>
+
+    <section class="band film" id="video" aria-labelledby="video-title">
+      <div class="head"><h2 id="video-title">Fifty-five seconds with the whole thing</h2><p>Power on, dial in a tone, program a beat, then move to the computer. There is no sound.</p></div>
+      <video controls playsinline preload="none" poster="assets/r11-poster.webp" width="1920" height="1080"><source src="lumen-tank-pro-product-video.mp4" type="video/mp4"></video>
+      <small>Pedal screens come from the firmware emulator. Companion is shown in its offline demo.</small>
+    </section>
+
+    <section class="band" id="sound" aria-labelledby="sound-title">
+      <div class="head"><h2 id="sound-title">Amps, cabs and a synth at 48 kHz</h2><p>Drive, dynamics, EQ, modulation, delay and reverb are here too. OFX plugins add more.</p></div>
+      <div class="track trio">
+        <article>
+          <div class="screen menu" aria-hidden="true"><span>NAM A2-Lite</span><span>AM5 full FIR</span><span>Dual GRU</span></div>
+          <h3>Load the amps you like</h3><p>Run NAM A2-Lite models, AM5 with full FIR, or a Dual GRU amp. Bring in your own with Companion or M-EFCS.</p>
+        </article>
+        <article>
+          <div class="screen"><svg id="impulse" viewBox="0 0 560 200" aria-hidden="true"></svg></div>
+          <h3>Cabs up to 4096 taps</h3><p>Use your own IRs in mono or stereo. Move the mic and add room without leaving the pedal.</p>
+        </article>
+        <article>
+          <div class="screen"><canvas class="wave" data-wave="still" aria-hidden="true"></canvas></div>
+          <h3>Play a synth with strings</h3><p>The polyvoice guitar synth is built in, and can run alongside a NAM amp.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="band" id="routing" aria-labelledby="routing-title">
+      <div class="head"><h2 id="routing-title">Twelve blocks, eight ways to wire them</h2><p id="route-note" aria-live="polite"></p></div>
+      <svg id="route-map" viewBox="0 0 760 200" role="img"></svg>
+      <div class="keys" id="route-tabs" role="group" aria-label="Routing layouts"></div>
+    </section>
+
+    <section class="band" id="performance" aria-labelledby="performance-title">
+      <div class="head"><h2 id="performance-title">Unparalleled performance from the chip you already own</h2><p>A NAM A2 amp, or a drive and amp together, takes both cores on stock firmware. Lumen fits either one on a single core.</p></div>
+      <figure class="track load">
+        <figcaption>Load on each processor core. Shorter is better.</figcaption>
+        <div class="races">
+        <div class="race">
+          <h3>NAM A2 amp</h3>
+          <div class="stock"><span>Stock v40</span><span class="core"><small>Core 0</small><i style="--load:80%"></i><b>80%</b></span><span class="core"><small>Core 1</small><i style="--load:26%"></i><b>26%</b></span></div>
+          <div class="now"><span>Lumen</span><span class="core"><small>Core 0</small><i style="--load:90%"></i><b>90%</b></span><span class="core"><small>Core 1</small><i style="--load:0%"></i><b>Free</b></span></div>
+        </div>
+        <div class="race">
+          <h3>Drive and amp, dual GRU</h3>
+          <div class="stock"><span>Stock v40</span><span class="core"><small>Core 0</small><i style="--load:60%"></i><b>60%</b></span><span class="core"><small>Core 1</small><i style="--load:56%"></i><b>56%</b></span></div>
+          <div class="now"><span>Lumen</span><span class="core"><small>Core 0</small><i style="--load:80%"></i><b>80%</b></span><span class="core"><small>Core 1</small><i style="--load:0%"></i><b>Free</b></span></div>
+        </div>
+        <div class="race">
+          <h3>Drive, amp and cab</h3>
+          <div class="stock"><span>Stock v40</span><span class="core"><small>Core 0</small><i style="--load:60%"></i><b>60%</b></span><span class="core"><small>Core 1</small><i style="--load:66%"></i><b>66%</b></span></div>
+          <div class="now"><span>Lumen</span><span class="core"><small>Core 0</small><i style="--load:78%"></i><b>78%</b></span><span class="core"><small>Core 1</small><i style="--load:23%"></i><b>23%</b></span></div>
+        </div>
+        <div class="race">
+          <h3>All ten blocks</h3>
+          <div class="stock"><span>Stock v40</span><span class="core"><small>Core 0</small><i style="--load:91%"></i><b>91%</b></span><span class="core"><small>Core 1</small><i style="--load:91%"></i><b>91%</b></span></div>
+          <div class="now"><span>Lumen</span><span class="core"><small>Core 0</small><i style="--load:81%"></i><b>81%</b></span><span class="core"><small>Core 1</small><i style="--load:76%"></i><b>76%</b></span></div>
+        </div>
+        </div>
+        <small>Lumen 0.1.6b and stock v40, compared on a Tank Pro. Stock runs at 44.1 kHz and shows one CPU figure, so its loads are estimates for each core at Lumen’s 48 kHz. Lumen uses its own effects. Rigs with just one amp or drive still use more than stock. <a href="https://github.com/28spawn/lumen-tank-pro/issues/32">See every result</a></small>
+      </figure>
+      <dl class="specs">
+        <div><dt>48 kHz, up from 44.1</dt><dd>Lumen runs at a higher sample rate than stock, so it has 8% less time to finish each block of audio.</dd></div>
+        <div><dt>Room for more</dt><dd>With your amp on one core, the other is free for cabs, delays and reverbs.</dd></div>
+      </dl>
+    </section>
+
+    <section class="band raised" id="drums" aria-labelledby="drums-title">
+      <div class="head"><h2 id="drums-title">This drum machine works. Hit play.</h2><p>The pedal has these eleven grooves, room for four of your own, and a one-bar fill on a footswitch.</p></div>
+      <div class="machine">
+        <div class="controls">
+          <button class="btn main" type="button" id="play">Play</button>
+          <button class="btn" type="button" id="fill">Fill</button>
+          <button class="btn" type="button" id="clear">Clear</button>
+          <label>Groove<select id="groove"></select></label>
+          <label><span>Tempo <output id="bpm-out" for="bpm">104</output></span><input id="bpm" type="range" min="40" max="240" value="104"></label>
+          <label><span>Swing <output id="swing-out" for="swing">0%</output></span><input id="swing" type="range" min="0" max="50" value="0"></label>
+        </div>
+        <div class="scroll"><div id="grid"></div></div>
+      </div>
+      <small>Made with your browser’s audio, using the pedal’s factory patterns. The pedal itself will sound a little different.</small>
+    </section>
+
+    <section class="band" id="companion" aria-labelledby="companion-title">
+      <div class="head"><h2 id="companion-title">The same rig, with room to spread out</h2><p>Lumen Companion edits the pedal live over USB. Drag blocks, turn the knobs on the amp, and save when it sounds right.</p></div>
+      <img class="shot" src="assets/screens/07-companion.webp" width="2160" height="1215" loading="lazy" alt="Lumen Companion showing a noise gate, amp and cabinet in the signal chain, with six amp controls">
+      <ul class="track three">
+        <li><h3>Shape the sound</h3>Draw EQ on the curve, capture scenes, and set outputs for studio, headphones, FRFR or venue.</li>
+        <li><h3>Add your gear</h3>Drop in NAM and AM5 amps, cabinet IRs and OFX effects.</li>
+        <li><h3>Keep it safe</h3>Back up the full flash, update firmware and read diagnostics.</li>
+      </ul>
+    </section>
+
+    <section class="band" aria-labelledby="stage-title">
+      <h2 id="stage-title">Built for a set list</h2>
+      <dl class="track specs">
+        <div><dt>64 presets</dt><dd>Each has four scenes, so effects, knobs and tempo can change mid-song without rebuilding the rig.</dd></div>
+        <div><dt>8 setlists</dt><dd>Up to 64 songs in each, with rehearsal notes and footswitch actions.</dd></div>
+        <div><dt>12 loop slots</dt><dd>Record, overdub and undo, in time with the drum downbeat.</dd></div>
+        <div><dt>24-bit USB</dt><dd>Record dry and processed together at 48 kHz, then re-amp the dry track later.</dd></div>
+        <div><dt>4 output profiles</dt><dd>Studio, headphones, FRFR and venue, each with its own left and right EQ.</dd></div>
+        <div><dt>MIDI and expression</dt><dd>Map footswitches, CCs and a pedal, per preset or for all of them.</dd></div>
+      </dl>
+      <p><a class="btn" href="features.html">Read the full feature guide</a></p>
+    </section>
+
+    <section class="band" id="install" aria-labelledby="install-title">
+      <h2 id="install-title">Install it in three stomps</h2>
+      <ol class="steps">
+        <li><h3>Get Companion</h3><p>Download it with the firmware from GitHub. You need 64-bit Windows and a USB data cable.</p></li>
+        <li><h3>Back up your pedal</h3><p>Connect the pedal and read the full flash. Keep that file somewhere safe.</p></li>
+        <li><h3>Check and upload</h3><p>Choose the firmware. Companion validates the file before writing anything.</p></li>
+      </ol>
+      <p class="row"><a class="btn main" href="https://github.com/28spawn/lumen-tank-pro/releases">Download the public alpha</a><a class="btn" href="https://github.com/28spawn/lumen-tank-pro/blob/main/USER_GUIDE.md">Install guide (English, Portuguese)</a></p>
+      <div class="warn">
+        <h3>Before you flash</h3>
+        <p>This is a public alpha, so expect some bugs. Flashing any firmware can cause malfunction, data loss or a bricked pedal, and may void your warranty. Always make a full flash backup first. You proceed at your own risk.</p>
+        <p><b>If Windows offers to format the WL83 drive, say no.</b> Formatting it can brick the pedal.</p>
+      </div>
+    </section>
+
+    <section class="band raised" id="support" aria-labelledby="support-title">
+      <div class="head"><h2 id="support-title">Independent, and kept going by players</h2><p>Lumen is free. If you enjoy it, a coffee helps bring it to more pedals, starting with the MK300. The Discord is open to everyone.</p></div>
+      <p class="row"><a class="btn main" href="https://ko-fi.com/N4N31KG5RV">Support on Ko-fi</a><a class="btn main" href="https://discord.gg/tKxYQUXwnv">Join the Discord</a><a class="btn" href="https://github.com/28spawn/lumen-tank-pro/issues">Report a bug</a></p>
     </section>
   </main>
 
-  <footer class="site-footer wrap">
-    <p>Made for the Lumen OS family. Built for your Tank Pro.</p>
-    <nav aria-label="Footer"><a href="https://github.com/28spawn/lumen-tank-pro/releases">Releases ↗</a> · <a href="features.html">Feature guide</a> · <a href="https://github.com/28spawn/lumen-tank-pro">GitHub ↗</a> · <a href="https://ko-fi.com/N4N31KG5RV">Support on Ko-fi ↗</a> · <a href="https://28spawn.github.io/lumen/">Lumen for NanoCore ↗</a></nav>
-    <small>Independent Lumen OS project for the M-VAVE Tank Pro platform. M-VAVE and Tank Pro identify the target hardware; no endorsement is implied. Flashing factory or custom firmware is performed at your own risk.</small>
+  <footer class="band foot">
+    <nav aria-label="Footer"><a href="https://github.com/28spawn/lumen-tank-pro/releases">Releases</a><a href="features.html">Feature guide</a><a href="https://github.com/28spawn/lumen-tank-pro">GitHub</a><a href="https://discord.gg/tKxYQUXwnv">Discord</a><a href="https://ko-fi.com/N4N31KG5RV">Ko-fi</a><a href="https://28spawn.github.io/lumen/">Lumen for NanoCore</a></nav>
+    <small>Independent Lumen OS project for the M-VAVE Tank Pro platform. M-VAVE and Tank Pro identify the target hardware; no endorsement is implied. Free for personal, noncommercial use under the <a href="https://github.com/28spawn/lumen-tank-pro/blob/main/LICENSE.md">PolyForm Strict License</a>.</small>
   </footer>
+  <script src="app.js"></script>
 </body>
 </html>
