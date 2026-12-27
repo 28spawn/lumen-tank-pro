@@ -102,3 +102,21 @@ software under these terms.
 
 **Use** means anything you do with the software requiring one
 of your licenses.
+
+---
+
+# Disclaimer & Regulatory Notice
+
+*The following notice accompanies the PolyForm Strict License 1.0.0 above and does not modify its terms.*
+
+## Non-Commercial Use & Warranty
+
+This custom firmware is a free, noncommercial community project provided "as-is", without warranty of any kind, express or implied. Under the PolyForm Strict License 1.0.0 above, redistribution, modification, and commercial use are not permitted without separate permission. The author(s) are not affiliated with or endorsed by M-VAVE and accept no liability for any damage, bricked devices, or data loss resulting from the installation or use of this software.
+
+## Radio Certification (CE / FCC)
+
+Installing third-party firmware modifies the device's original software configuration and may void the manufacturer's warranty as well as its original radio type approvals (such as CE and FCC certifications). While this firmware initializes the radio transceiver using the device's untouched factory RF calibration data and operates within original SDK limits, end users are solely responsible for ensuring their modified device complies with local wireless regulations.
+
+## Factory Calibration & Rollback
+
+This firmware only reads the factory RF calibration sector and does not overwrite or alter it. You can revert to the official M-VAVE stock firmware at any time (see [USER_GUIDE.md](USER_GUIDE.md)). Always back up your current device state and presets before flashing, and keep a copy of your backups on your computer.

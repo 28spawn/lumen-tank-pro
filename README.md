@@ -31,11 +31,19 @@ Contribua para trazer o Lumen OS para MK300 (https://www.vakinha.com.br/vaquinha
 
 **Lumen OS Public Alpha** for the M-VAVE Tank Pro is now out! The 320 × 240 device captures are rendered from Lumen OS production LCD UI code in the host-side Virtual Tank Pro emulator; the Companion App screenshot is captured from the Companion 2.0 offline demo.
 
-## Disclaimer
+## Disclaimer & Regulatory Notice
 
-Lumen OS is an **experimental, independent custom firmware** for the M-VAVE Tank Pro and is not affiliated with or endorsed by M-VAVE. It is actively under development—we appreciate everyone's feedback and patience while we work through any unexpected bugs.
+### Non-Commercial Use & Warranty
 
-Flashing factory and/or custom firmware carries inherent risks—including device malfunction, data loss, or bricking—and may void your manufacturer warranty. Installing and using it is done **at your own risk**. Always back up your original firmware, presets, and settings before flashing (see the [Installation & Usage Guide](USER_GUIDE.md)), and keep a copy of your backups on your computer. As stated in the [License](LICENSE.md), the software is provided **"as is"**, without warranty of any kind.
+Lumen OS is an **experimental, independent custom firmware** and a free, noncommercial community project for the M-VAVE Tank Pro, provided **"as-is"**, without warranty of any kind, express or implied (see [LICENSE.md](LICENSE.md)). The author(s) are not affiliated with or endorsed by M-VAVE and accept no liability for any damage, bricked devices, or data loss resulting from the installation or use of this software. Installing and using it is done **at your own risk**.
+
+### Radio Certification (CE / FCC)
+
+Installing third-party firmware modifies the device's original software configuration and may void the manufacturer's warranty as well as its original radio type approvals (such as CE and FCC certifications). While this firmware initializes the radio transceiver using the device's untouched factory RF calibration data and operates within original SDK limits, end users are solely responsible for ensuring their modified device complies with local wireless regulations.
+
+### Factory Calibration & Rollback
+
+This firmware only reads the factory RF calibration sector and does not overwrite or alter it. You can revert to the official M-VAVE stock firmware at any time (see the [Installation & Usage Guide](USER_GUIDE.md)). Always back up your original firmware, presets, and settings before flashing, and keep a copy of your backups on your computer.
 
 ## Reporting Bugs
 
