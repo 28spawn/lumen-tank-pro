@@ -1,4 +1,4 @@
-# Lumen OS · Tank Pro Edition - Early access
+# Lumen OS · Tank Pro Edition/Pocket Amp - Early access
 
 **Unlock your Tank Pro potential.** A new engine engineered to extract unparalleled performance and effect quality from the M-VAVE Tank Pro—with high-quality AM5 with full FIR, NAM A2-Lite, polyvoice synth, up to 4096-tap stereo cabs, dual parallel modes, and M-EFCS interoperability.
 
@@ -7,8 +7,8 @@
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N31KG5RV)
 
-Right now I only have the Tank Pro, contribute if you can to bring Lumen OS to Mvave MK300 https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N31KG5RV
-Contribua para trazer o Lumen OS para MK300 (https://www.vakinha.com.br/vaquinha/lumen-os-no-mvave-mk300)
+International - Right now I only have the Tank Pro, contribute if you can to bring Lumen OS to Mvave MK300 and other devices https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N31KG5RV
+BR - Contribua para trazer o Lumen OS para MK300 Chave Pix: c1ce767e-48f0-4091-b555-2d6659931c24
 
 [GitHub releases](https://github.com/28spawn/lumen-tank-pro/releases) · [Watch the R11 tour](https://28spawn.github.io/lumen-tank-pro/#video)
 
