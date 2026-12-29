@@ -102,13 +102,13 @@ Pedal screens
 Pantallas del pedal
 Telas do pedal
 
-Fifty-five seconds with the whole thing
-Todo Lumen en cincuenta y cinco segundos
-O Lumen inteiro em cinquenta e cinco segundos
+A minute and a half with the whole thing
+Un minuto y medio con todo
+Um minuto e meio com tudo
 
-Power on, dial in a tone, program a beat, then move to the computer. There is no sound.
-Enciende el pedal, ajusta tu tono, programa un ritmo y sigue en la computadora. El video no tiene sonido.
-Ligue o pedal, ajuste o timbre, programe uma batida e continue no computador. O vídeo não tem som.
+Power on, dial in a tone, save your blocks, match your presets and play a beat, then move to the computer. There is no sound.
+Enciende el pedal, ajusta tu tono, guarda tus bloques, iguala tus presets, toca un ritmo y sigue en la computadora. El video no tiene sonido.
+Ligue o pedal, ajuste seu timbre, salve seus blocos, iguale seus presets, toque uma batida e siga no computador. O vídeo não tem som.
 
 Pedal screens come from the firmware emulator. Companion is shown in its offline demo.
 Las pantallas del pedal vienen del emulador del firmware. Companion aparece en su demo sin conexión.
@@ -142,9 +142,9 @@ Cabs up to 4096 taps
 Gabinetes de hasta 4096 taps
 Gabinetes de até 4096 taps
 
-Use your own IRs in mono or stereo. Move the mic and add room without leaving the pedal.
-Usa tus propios IR en mono o estéreo. Mueve el micrófono y agrega sala sin salir del pedal.
-Use seus próprios IRs em mono ou estéreo. Mova o microfone e adicione ambiência direto no pedal.
+Use your own IRs in mono or stereo. Trim the lows and highs and add room without leaving the pedal.
+Usa tus propios IR en mono o estéreo. Recorta los graves y los agudos y agrega sala sin salir del pedal.
+Use seus próprios IRs em mono ou estéreo. Corte graves e agudos e adicione ambiência direto no pedal.
 
 Play a synth with strings
 Toca un sintetizador con cuerdas
@@ -190,9 +190,9 @@ Tempo
 Tempo 
 Andamento 
 
-Made with your browser’s audio, using the pedal’s factory patterns. The pedal itself will sound a little different.
-Suena con el audio de tu navegador y usa los patrones de fábrica del pedal. El pedal real suena un poco distinto.
-Feito com o áudio do seu navegador, usando os padrões de fábrica do pedal. O pedal de verdade soa um pouco diferente.
+These are the pedal’s own drum sounds and factory grooves, played by your browser.
+Son los sonidos de batería propios del pedal y sus ritmos de fábrica, reproducidos por tu navegador.
+São os sons de bateria do próprio pedal e os ritmos de fábrica, tocados pelo seu navegador.
 
 The same rig, with room to spread out
 El mismo rig, con más espacio
@@ -210,9 +210,9 @@ Shape the sound
 Dale forma al sonido
 Molde o som
 
-Draw EQ on the curve, capture scenes, and set outputs for studio, headphones, FRFR or venue.
-Dibuja el EQ sobre la curva, captura escenas y ajusta la salida para estudio, audífonos, FRFR o escenario.
-Desenhe o EQ na curva, capture cenas e ajuste a saída para estúdio, fones, FRFR ou palco.
+Draw EQ on the curve, capture scenes, and set outputs for FRFR, headphones, an amp return or a PA.
+Dibuja el EQ sobre la curva, captura escenas y ajusta la salida para FRFR, audífonos, el return de un ampli o un PA.
+Desenhe o EQ na curva, capture cenas e ajuste a saída para FRFR, fones, o return de um amp ou um PA.
 
 Add your gear
 Agrega tu equipo
@@ -266,9 +266,9 @@ Grave o sinal limpo e o processado juntos em 48 kHz e faça re-amp do limpo depo
 4 perfiles de salida
 4 perfis de saída
 
-Studio, headphones, FRFR and venue, each with its own left and right EQ.
-Estudio, audífonos, FRFR y escenario, cada uno con su propio EQ izquierdo y derecho.
-Estúdio, fones, FRFR e palco, cada um com seu próprio EQ esquerdo e direito.
+FRFR, Headphones, Amp Return and Direct PA, each with its own EQ curve.
+FRFR, Headphones, Amp Return y Direct PA, cada uno con su propia curva de EQ.
+FRFR, Headphones, Amp Return e Direct PA, cada um com sua própria curva de EQ.
 
 MIDI and expression
 MIDI y expresión
@@ -442,9 +442,9 @@ Output profiles
 Perfiles de salida
 Perfis de saída
 
-Switch among Studio, Headphones, FRFR, and Venue profiles without rewriting a preset. Each profile holds separate left and right trim and EQ, with low cut, high cut, three parametric bands, and an optional CAB-bypass policy.
-Cambia entre los perfiles Studio, Headphones, FRFR y Venue sin modificar un preset. Cada perfil guarda nivel y EQ separados para izquierda y derecha, con corte de graves, corte de agudos, tres bandas paramétricas y bypass de gabinete opcional.
-Alterne entre os perfis Studio, Headphones, FRFR e Venue sem alterar um preset. Cada perfil guarda nível e EQ separados para esquerda e direita, com corte de graves, corte de agudos, três bandas paramétricas e bypass de gabinete opcional.
+Switch among FRFR, Headphones, Amp Return and Direct PA without rewriting a preset. Each profile keeps its own level and EQ curve: eight bands on Tank Pro and three on Pocket Amp, with a low cut and a high cut. Amp Return also turns the cabinets off.
+Cambia entre FRFR, Headphones, Amp Return y Direct PA sin modificar un preset. Cada perfil guarda su propio nivel y curva de EQ: ocho bandas en el Tank Pro y tres en el Pocket Amp, con corte de graves y de agudos. Amp Return también apaga los gabinetes.
+Alterne entre FRFR, Headphones, Amp Return e Direct PA sem alterar um preset. Cada perfil guarda seu próprio nível e curva de EQ: oito bandas no Tank Pro e três no Pocket Amp, com corte de graves e de agudos. O Amp Return também desliga os gabinetes.
 
 USB audio and MIDI
 Audio USB y MIDI
@@ -462,9 +462,9 @@ Companion App
 App Companion
 App Companion
 
-The dedicated Lumen Companion App provides a visual rig and signal-chain editor, interactive EQ graph, shared scenes and setlist management, output profiles, controller and expression assignments, live poly tuner, M-EFCS NAM/A2-Lite/CAB import, full flash backup/recovery, and firmware upload.
-La app Lumen Companion ofrece un editor visual del rig y la cadena de señal, gráfica de EQ interactiva, gestión de escenas compartidas y setlists, perfiles de salida, asignación de controladores y expresión, afinador polifónico en vivo, importación NAM/A2-Lite/CAB de M-EFCS, respaldo y recuperación completos de la memoria flash, y carga de firmware.
-O app Lumen Companion oferece um editor visual do rig e da cadeia de sinal, gráfico de EQ interativo, gerenciamento de cenas compartilhadas e setlists, perfis de saída, atribuição de controladores e expressão, afinador polifônico ao vivo, importação NAM/A2-Lite/CAB do M-EFCS, backup e recuperação completos da flash e envio de firmware.
+The dedicated Lumen Companion App provides a visual rig and signal-chain editor, interactive EQ graph (three of the Tank Pro’s eight output EQ bands), shared scenes and setlist management, output profiles, controller and expression assignments, live poly tuner, M-EFCS NAM/A2-Lite/CAB import, full flash backup/recovery, and firmware upload.
+La app Lumen Companion ofrece un editor visual del rig y la cadena de señal, gráfica de EQ interactiva (tres de las ocho bandas de EQ de salida del Tank Pro), gestión de escenas compartidas y setlists, perfiles de salida, asignación de controladores y expresión, afinador polifónico en vivo, importación NAM/A2-Lite/CAB de M-EFCS, respaldo y recuperación completos de la memoria flash, y carga de firmware.
+O app Lumen Companion oferece um editor visual do rig e da cadeia de sinal, gráfico de EQ interativo (três das oito bandas de EQ de saída do Tank Pro), gerenciamento de cenas compartilhadas e setlists, perfis de saída, atribuição de controladores e expressão, afinador polifônico ao vivo, importação NAM/A2-Lite/CAB do M-EFCS, backup e recuperação completos da flash e envio de firmware.
 
 Public alpha
 Alfa pública
@@ -490,9 +490,9 @@ Unparalleled performance from the chip you already own
 Un rendimiento sin igual del chip que ya tienes
 Desempenho sem igual do chip que você já tem
 
-A NAM A2 amp, or a drive and amp together, takes both cores on stock firmware. Lumen fits either one on a single core.
-Un ampli NAM A2, o un drive y un ampli juntos, ocupan los dos núcleos con el firmware de fábrica. Lumen hace caber cualquiera de los dos en un solo núcleo.
-Um amp NAM A2, ou um drive e um amp juntos, ocupam os dois núcleos no firmware de fábrica. O Lumen faz qualquer um dos dois caber em um só núcleo.
+A NAM A2 amp, or a drive and amp together, takes both cores on stock firmware. Lumen fits either one on a single core, and runs a full ten-block rig 1.6× as fast as stock and 1.4× as fast as Lumen 0.1.x.
+Un ampli NAM A2, o un drive y un ampli juntos, ocupan los dos núcleos con el firmware de fábrica. Lumen hace caber cualquiera de los dos en un solo núcleo, y mueve un rig completo de diez bloques a 1,6 veces la velocidad del de fábrica y 1,4 veces la de Lumen 0.1.x.
+Um amp NAM A2, ou um drive e um amp juntos, ocupam os dois núcleos no firmware de fábrica. O Lumen faz qualquer um dos dois caber em um só núcleo, e roda um rig completo de dez blocos a 1,6 vez a velocidade do de fábrica e 1,4 vez a do Lumen 0.1.x.
 
 Load on each processor core. Shorter is better.
 Carga de cada núcleo del procesador. Más corto es mejor.
@@ -530,9 +530,9 @@ Free
 Libre
 Livre
 
-Lumen 0.1.6b at 360 MHz and stock v40, compared on a Tank Pro. Pedals that run Lumen at 396 MHz have even more headroom. Stock runs at 44.1 kHz and shows one CPU figure, so its loads are estimates for each core at Lumen’s 48 kHz. Lumen uses its own effects. Rigs with just one amp or drive still use more than stock. <a href="https://github.com/28spawn/lumen-tank-pro/issues/32">See every result</a>
-Lumen 0.1.6b a 360 MHz y el firmware de fábrica v40, comparados en un Tank Pro. Los pedales que usan Lumen a 396 MHz tienen todavía más margen. El de fábrica trabaja a 44,1 kHz y muestra un solo valor de CPU, así que sus cargas son estimaciones por núcleo a los 48 kHz de Lumen. Lumen usa sus propios efectos. Los rigs con un solo ampli o drive todavía usan más que el de fábrica. <a href="https://github.com/28spawn/lumen-tank-pro/issues/32">Ver todos los resultados (en inglés)</a>
-Lumen 0.1.6b a 360 MHz e firmware de fábrica v40, comparados em um Tank Pro. Pedais que rodam o Lumen a 396 MHz têm ainda mais folga. O de fábrica roda a 44,1 kHz e mostra um único valor de CPU, então suas cargas são estimativas por núcleo nos 48 kHz do Lumen. O Lumen usa seus próprios efeitos. Rigs com apenas um amp ou drive ainda usam mais que o de fábrica. <a href="https://github.com/28spawn/lumen-tank-pro/issues/32">Ver todos os resultados (em inglês)</a>
+Lumen 0.1.6b, the next 0.2 version and stock v40, compared on a Tank Pro. Both Lumen versions ran at 360 MHz; pedals that run at 396 MHz have even more headroom. Stock v40 runs at 44.1 kHz, so its loads were normalized to Lumen’s 48 kHz time frame and estimated for each core. The number your pedal shows on v40 may be smaller. Lumen uses its own effects, and some changed between versions. Version 0.2 runs the amp on core 1, so that bar comes first. To compare speed, we add both cores together: a rig that needs half the processor time runs twice as fast. <a href="https://github.com/28spawn/lumen-tank-pro/issues/32">See the 0.1.6b results</a>
+Lumen 0.1.6b, la próxima versión 0.2 y el firmware de fábrica v40, comparados en un Tank Pro. Las dos versiones de Lumen funcionaron a 360 MHz; los pedales que trabajan a 396 MHz tienen todavía más margen. El de fábrica v40 trabaja a 44,1 kHz, así que sus cargas se normalizaron al tiempo por bloque de Lumen a 48 kHz y se estimaron por núcleo. El valor que muestra tu pedal con v40 puede ser menor. Lumen usa sus propios efectos y algunos cambiaron entre versiones. La versión 0.2 ejecuta el ampli en el núcleo 1, por eso esa barra va primero. Para comparar la velocidad sumamos los dos núcleos: un rig que necesita la mitad del tiempo de procesador va el doble de rápido. <a href="https://github.com/28spawn/lumen-tank-pro/issues/32">Ver los resultados de la 0.1.6b (en inglés)</a>
+Lumen 0.1.6b, a próxima versão 0.2 e o firmware de fábrica v40, comparados em um Tank Pro. As duas versões do Lumen rodaram a 360 MHz; pedais que rodam a 396 MHz têm ainda mais folga. O de fábrica v40 roda a 44,1 kHz, então suas cargas foram normalizadas para o tempo por bloco do Lumen a 48 kHz e estimadas por núcleo. O valor que seu pedal mostra na v40 pode ser menor. O Lumen usa seus próprios efeitos, e alguns mudaram entre as versões. A versão 0.2 roda o amp no núcleo 1, por isso essa barra vem primeiro. Para comparar a velocidade, somamos os dois núcleos: um rig que precisa da metade do tempo de processador roda duas vezes mais rápido. <a href="https://github.com/28spawn/lumen-tank-pro/issues/32">Ver os resultados da 0.1.6b (em inglês)</a>
 
 48 kHz, up from 44.1
 48 kHz en lugar de 44,1
@@ -546,9 +546,533 @@ Room for more
 Espacio para más
 Espaço para mais
 
-With your amp on one core, the other is free for cabs, delays and reverbs.
-Con el ampli en un núcleo, el otro queda libre para gabinetes, delays y reverbs.
-Com o amp em um núcleo, o outro fica livre para gabinetes, delays e reverbs.
+Your drive, amp and cab share one core. The other has over half its time left with ten blocks running.
+El drive, el ampli y el gabinete comparten un núcleo. Al otro le queda más de la mitad del tiempo con diez bloques en marcha.
+O drive, o amp e o gabinete dividem um núcleo. O outro fica com mais da metade do tempo livre com dez blocos ligados.
+
+Even out your presets. See your tone.
+Presets al mismo volumen. Un tono que se ve.
+Presets no mesmo volume. Um timbre que se vê.
+
+New in this version, along with shorter latency and quieter high-gain presets.
+Novedades de esta versión, además de menos latencia y presets de alta ganancia más silenciosos.
+Novidades desta versão, além de menos latência e presets de alto ganho mais silenciosos.
+
+Tank Pro list of presets with the gain each one gets to reach the same loudness
+Lista de presets en el Tank Pro con la ganancia que recibe cada uno para llegar al mismo volumen
+Lista de presets no Tank Pro com o ganho que cada um recebe para chegar ao mesmo volume
+
+Every preset, the same loudness
+Todos los presets, al mismo volumen
+Todos os presets no mesmo volume
+
+Strum once, as hard as you play. Level match plays that strum through your presets, measures each one and evens them out.
+Rasguea una vez, tan fuerte como tocas. Level match pasa ese rasgueo por tus presets, mide cada uno y los iguala.
+Toque uma batida, com a força de sempre. O Level match passa essa batida pelos seus presets, mede cada um e os iguala.
+
+Pick a target in LUFS, or use the preset you like best as the target. You see every change before anything is saved.
+Elige un objetivo en LUFS o usa tu preset favorito como referencia. Ves cada cambio antes de guardar nada.
+Escolha um alvo em LUFS ou use seu preset favorito como referência. Você vê cada mudança antes de salvar.
+
+On Tank Pro, in Settings → Level match.
+En el Tank Pro, en Settings → Level match.
+No Tank Pro, em Settings → Level match.
+
+Eight-band output EQ on the Tank Pro with the live spectrum behind the curve
+EQ de salida de ocho bandas en el Tank Pro con el espectro en vivo detrás de la curva
+EQ de saída de oito bandas no Tank Pro com o espectro ao vivo atrás da curva
+
+Three-band output EQ on the Pocket Amp
+EQ de salida de tres bandas en el Pocket Amp
+EQ de saída de três bandas no Pocket Amp
+
+See your tone while you shape it
+Mira tu tono mientras le das forma
+Veja seu timbre enquanto o molda
+
+The output EQ is a curve you work on directly, with your playing moving behind it. Tank Pro has eight bands and two cuts. Pocket Amp has three bands and two cuts.
+El EQ de salida es una curva que editas directamente, con lo que tocas moviéndose detrás. El Tank Pro tiene ocho bandas y dos cortes. El Pocket Amp tiene tres bandas y dos cortes.
+O EQ de saída é uma curva que você edita direto, com o que você toca se movendo atrás dela. O Tank Pro tem oito bandas e dois cortes. O Pocket Amp tem três bandas e dois cortes.
+
+Tank Pro also shows the loudness in LUFS.
+El Tank Pro también muestra el volumen en LUFS.
+O Tank Pro também mostra o volume em LUFS.
+
+The bars show while drums, loops and phone music are off.
+Las barras aparecen cuando no suenan la batería, un loop ni música del teléfono.
+As barras aparecem quando a bateria, o loop e a música do celular estão parados.
+
+The Preset EQ page on the Tank Pro
+La página Preset EQ en el Tank Pro
+A página Preset EQ no Tank Pro
+
+One EQ for the room, one for the preset
+Un EQ para la sala, otro para el preset
+Um EQ para o ambiente, outro para o preset
+
+The Global EQ fits the pedal to your speakers or PA. The Preset EQ is saved with each Tank Pro preset and works on the guitar only.
+El Global EQ adapta el pedal a tus altavoces o al PA. El Preset EQ se guarda con cada preset del Tank Pro y actúa solo sobre la guitarra.
+O Global EQ ajusta o pedal às suas caixas ou ao PA. O Preset EQ é salvo com cada preset do Tank Pro e atua só na guitarra.
+
+Choosing how many blocks of a chain to save together
+Elección de cuántos bloques de una cadena guardar juntos
+Escolha de quantos blocos de uma cadeia salvar juntos
+
+Build it once, use it anywhere
+Hazlo una vez, úsalo donde quieras
+Monte uma vez, use onde quiser
+
+Save one block, or a whole run such as drive, amp and cab, and put it into any preset. It goes in as a copy, so your other presets stay as they are.
+Guarda un bloque, o una serie completa como drive, ampli y gabinete, y ponlo en cualquier preset. Entra como copia, así que tus otros presets no cambian.
+Salve um bloco, ou uma sequência inteira como drive, amp e gabinete, e coloque em qualquer preset. Ele entra como cópia, então seus outros presets não mudam.
+
+Tank Pro footswitch B set to an expression sweep in this preset only
+Footswitch B del Tank Pro con un barrido de expresión solo en este preset
+Footswitch B do Tank Pro com uma varredura de expressão só neste preset
+
+The right switch for every song
+El footswitch justo para cada canción
+O footswitch certo para cada música
+
+Give any Tank Pro footswitch a different job in one preset. Momentary keeps an effect on only while you hold it, and virtual expression sweeps a knob without a pedal. The first four learned MIDI controls can change too, on both pedals.
+Dale a cualquier footswitch del Tank Pro otra función en un preset. Momentary mantiene un efecto activo solo mientras lo mantienes pisado, y la expresión virtual barre un knob sin pedal. Los primeros cuatro controles MIDI aprendidos también pueden cambiar, en ambos pedales.
+Dê a qualquer footswitch do Tank Pro outra função em um preset. Momentary mantém um efeito ligado só enquanto você o segura, e a expressão virtual varre um knob sem pedal. Os primeiros quatro controles MIDI aprendidos também podem mudar, nos dois pedais.
+
+About 2 ms sooner
+Unos 2 ms antes
+Cerca de 2 ms antes
+
+Most Tank Pro presets play about 2 ms sooner than before. Pocket Amp gains about 1 ms with one amp and a few effects.
+La mayoría de los presets del Tank Pro suenan unos 2 ms antes que en la versión anterior. El Pocket Amp gana cerca de 1 ms con un ampli y pocos efectos.
+A maioria dos presets do Tank Pro soa cerca de 2 ms antes que na versão anterior. O Pocket Amp ganha cerca de 1 ms com um amp e poucos efeitos.
+
+Quiet when you stop
+Silencio cuando paras
+Silêncio quando você para
+
+The noise gates in the factory presets now close, so high gain goes quiet when you stop playing.
+Las puertas de ruido de los presets de fábrica ahora se cierran, y la alta ganancia calla cuando dejas de tocar.
+Os noise gates dos presets de fábrica agora fecham, e o alto ganho silencia quando você para de tocar.
+
+Bright and Presence
+Bright y Presence
+Bright e Presence
+
+Two more knobs on the amps. Bright changes how the amp breaks up, and Presence shapes the top end after it.
+Dos perillas más en los amplis. Bright cambia cómo satura el ampli y Presence da forma a los agudos después.
+Mais dois knobs nos amps. O Bright muda como o amp satura, e o Presence molda os agudos depois dele.
+
+Expression that keeps up
+Expresión que te sigue
+Expressão que acompanha
+
+The Tank Pro’s expression pedal responds in about 12 to 16 ms, down from about a second.
+El pedal de expresión del Tank Pro responde en unos 12 a 16 ms, frente a cerca de un segundo antes.
+O pedal de expressão do Tank Pro responde em cerca de 12 a 16 ms, contra cerca de um segundo antes.
+
+Lumen for the Pocket Amp, too
+Lumen también para el Pocket Amp
+Lumen também para o Pocket Amp
+
+Amps, cabs, synth, drums and a looper, with screens made for the smaller pedal. It is a work in progress, so some features differ from the Tank Pro.
+Amplis, gabinetes, sintetizador, batería y looper, con pantallas hechas para el pedal pequeño. Sigue en desarrollo, así que algunas funciones son distintas a las del Tank Pro.
+Amps, gabinetes, sintetizador, bateria e looper, com telas feitas para o pedal menor. Ainda está em desenvolvimento, então alguns recursos são diferentes do Tank Pro.
+
+Pocket Amp play screen with the signal chain
+Pantalla principal del Pocket Amp con la cadena de señal
+Tela principal do Pocket Amp com a cadeia de sinal
+
+Your chain at a glance
+Tu cadena de un vistazo
+Sua cadeia de relance
+
+See the preset, the scene and each block, and turn PARA to move along the chain.
+Mira el preset, la escena y cada bloque, y gira PARA para recorrer la cadena.
+Veja o preset, a cena e cada bloco, e gire o PARA para percorrer a cadeia.
+
+Saving blocks on the Pocket Amp
+Guardar bloques en el Pocket Amp
+Salvando blocos no Pocket Amp
+
+Saved blocks
+Bloques guardados
+Blocos salvos
+
+Hold VOL+ in the effect editor to save a block or a whole run.
+Mantén VOL+ en el editor de efectos para guardar un bloque o una serie completa.
+Segure VOL+ no editor de efeitos para salvar um bloco ou uma sequência inteira.
+
+Learned MIDI controls on the Pocket Amp
+Controles MIDI aprendidos en el Pocket Amp
+Controles MIDI aprendidos no Pocket Amp
+
+Learn any MIDI control
+Aprende cualquier control MIDI
+Aprenda qualquer controle MIDI
+
+Move a control to learn it, then hold PARA to change one of the first four for this preset.
+Mueve un control para aprenderlo y mantén PARA para cambiar uno de los primeros cuatro en este preset.
+Mova um controle para aprendê-lo e segure o PARA para mudar um dos quatro primeiros neste preset.
+
+What’s new
+Novedades
+Novidades
+
+Pocket Amp
+Pocket Amp
+Pocket Amp
+
+Level match and Preset EQ
+Level match y Preset EQ
+Level match e Preset EQ
+
+Level match records up to 5 seconds of your guitar and plays it through one preset or all of them while the pedal is silent. It can turn a preset down by up to 24 dB or up by up to 12 dB, for a target from −5 to −50 LUFS. The preset’s own volume stays where it is, and nothing is saved before you confirm. If you leave with a change you have not saved, the pedal asks whether to save it.
+Level match graba hasta 5 segundos de tu guitarra y los pasa por un preset o por todos mientras el pedal está en silencio. Puede bajar un preset hasta 24 dB o subirlo hasta 12 dB, con un objetivo de −5 a −50 LUFS. El volumen propio del preset no cambia y nada se guarda antes de que confirmes. Si sales con un cambio sin guardar, el pedal pregunta si quieres guardarlo.
+O Level match grava até 5 segundos da sua guitarra e os passa por um preset ou por todos enquanto o pedal fica em silêncio. Ele pode baixar um preset em até 24 dB ou subir em até 12 dB, com alvo de −5 a −50 LUFS. O volume do próprio preset não muda, e nada é salvo antes de você confirmar. Se você sair com uma mudança não salva, o pedal pergunta se quer salvá-la.
+
+The Preset EQ has eight bands and two cuts, is saved with the preset, and works before the drums and the looper. Hold PARA on the EQ page to move between it and the Global EQ. Both features are on Tank Pro.
+El Preset EQ tiene ocho bandas y dos cortes, se guarda con el preset y actúa antes de la batería y el looper. Mantén PARA en la página de EQ para cambiar entre este y el Global EQ. Ambas funciones están en el Tank Pro.
+O Preset EQ tem oito bandas e dois cortes, é salvo com o preset e atua antes da bateria e do looper. Segure o PARA na página de EQ para alternar entre ele e o Global EQ. Os dois recursos estão no Tank Pro.
+
+Keep one block, or a block and those behind it, under a name and put it into any preset on either pedal. There is room for about 21 single blocks. Knobs, model and on or off are kept; footswitch assignments and routing are not.
+Guarda un bloque, o un bloque y los que le siguen, con un nombre y ponlo en cualquier preset, en ambos pedales. Hay espacio para unos 21 bloques sueltos. Se guardan las perillas, el modelo y el estado; las asignaciones de footswitch y el ruteo, no.
+Guarde um bloco, ou um bloco e os que vêm depois dele, com um nome e coloque em qualquer preset, nos dois pedais. Há espaço para cerca de 21 blocos avulsos. Knobs, modelo e estado ligado são mantidos; atribuições de footswitch e roteamento, não.
+
+Companion does not show saved blocks, the Preset EQ or the Level match gain yet, so they are not part of its backups.
+Companion aún no muestra los bloques guardados, el Preset EQ ni la ganancia de Level match, así que no forman parte de sus copias de seguridad.
+O Companion ainda não mostra os blocos salvos, o Preset EQ nem o ganho do Level match, então eles não entram nos backups dele.
+
+Footswitches can also work as Momentary, which keeps an effect on only while you hold the switch, or as virtual expression, which sweeps a knob with settings for heel, toe, rise time, return time and curve.
+Los footswitches también pueden funcionar como Momentary, que mantiene un efecto activo solo mientras mantienes pisado el interruptor, o como expresión virtual, que barre un knob con ajustes de talón, punta, tiempo de subida, tiempo de retorno y curva.
+Os footswitches também podem funcionar como Momentary, que mantém um efeito ligado só enquanto você segura a chave, ou como expressão virtual, que varre um knob com ajustes de calcanhar, ponta, tempo de subida, tempo de retorno e curva.
+
+Lumen 0.1.x
+Lumen 0.1.x
+Lumen 0.1.x
+
+Lumen 0.2.x
+Lumen 0.2.x
+Lumen 0.2.x
+
+1.5× as fast as stock, 1.3× as fast as Lumen 0.1.x
+1,5 veces la velocidad del de fábrica y 1,3 veces la de Lumen 0.1.x
+1,5 vez a velocidade do de fábrica e 1,3 vez a do Lumen 0.1.x
+
+1.4× as fast as stock, same speed as Lumen 0.1.x
+1,4 veces la velocidad del de fábrica, igual que Lumen 0.1.x
+1,4 vez a velocidade do de fábrica, igual ao Lumen 0.1.x
+
+1.6× as fast as stock, 1.2× as fast as Lumen 0.1.x
+1,6 veces la velocidad del de fábrica y 1,2 veces la de Lumen 0.1.x
+1,6 vez a velocidade do de fábrica e 1,2 vez a do Lumen 0.1.x
+
+1.6× as fast as stock, 1.4× as fast as Lumen 0.1.x
+1,6 veces la velocidad del de fábrica y 1,4 veces la de Lumen 0.1.x
+1,6 vez a velocidade do de fábrica e 1,4 vez a do Lumen 0.1.x
+
+1.1 ms sooner, 1.5× as fast as stock
+1,1 ms antes, 1,5 veces la velocidad del de fábrica
+1,1 ms antes, 1,5 vez a velocidade do de fábrica
+
+2.2 ms sooner, 1.4× as fast as stock
+2,2 ms antes, 1,4 veces la velocidad del de fábrica
+2,2 ms antes, 1,4 vez a velocidade do de fábrica
+
+1.8 ms sooner, 1.5× as fast as stock
+1,8 ms antes, 1,5 veces la velocidad del de fábrica
+1,8 ms antes, 1,5 vez a velocidade do de fábrica
+
+3.3 ms sooner, 1.9× as fast as stock
+3,3 ms antes, 1,9 veces la velocidad del de fábrica
+3,3 ms antes, 1,9 vez a velocidade do de fábrica
+
+3.6 ms sooner, 1.6× as fast as stock
+3,6 ms antes, 1,6 veces la velocidad del de fábrica
+3,6 ms antes, 1,6 vez a velocidade do de fábrica
+
+4.6 ms sooner, 1.6× as fast as stock
+4,6 ms antes, 1,6 veces la velocidad del de fábrica
+4,6 ms antes, 1,6 vez a velocidade do de fábrica
+
+Two NAM amps at once
+Dos amplis NAM a la vez
+Dois amps NAM ao mesmo tempo
+
+Turn on Dual NAM and the pedal tests how fast it can run, then boosts its clock so two NAM amps play together. It works on compatible pedals only, and yours will tell you. Our test pedal went from 360 to 416 MHz. Two NAM amps side by side into one cab then used 82% of one core and 7% of the other, with a 4.0 ms response time.
+Activa Dual NAM y el pedal prueba a qué velocidad puede trabajar; después sube su reloj para que dos amplis NAM suenen juntos. Solo funciona en pedales compatibles, y el tuyo te lo dirá. Nuestro pedal de prueba pasó de 360 a 416 MHz. Dos amplis NAM en paralelo con un gabinete usaron entonces el 82% de un núcleo y el 7% del otro, con un tiempo de respuesta de 4,0 ms.
+Ligue o Dual NAM e o pedal testa a que velocidade consegue rodar; depois aumenta seu clock para dois amps NAM tocarem juntos. Só funciona em pedais compatíveis, e o seu avisa. Nosso pedal de teste passou de 360 para 416 MHz. Dois amps NAM em paralelo com um gabinete usaram então 82% de um núcleo e 7% do outro, com tempo de resposta de 4,0 ms.
+
+Empty preset
+Preset vacío
+Preset vazio
+
+3.5 ms
+3,5 ms
+3,5 ms
+
+2.4 ms
+2,4 ms
+2,4 ms
+
+Clean amp
+Ampli limpio
+Amp limpo
+
+8.2 ms
+8,2 ms
+8,2 ms
+
+6.0 ms
+6,0 ms
+6,0 ms
+
+5.4 ms
+5,4 ms
+5,4 ms
+
+3.6 ms
+3,6 ms
+3,6 ms
+
+NAM A2 amp and cab
+Ampli NAM A2 y gabinete
+Amp NAM A2 e gabinete
+
+7.1 ms
+7,1 ms
+7,1 ms
+
+3.8 ms
+3,8 ms
+3,8 ms
+
+Response time, from guitar in to sound out. Shorter is better.
+Tiempo de respuesta, de la entrada de guitarra a la salida de sonido. Menos es mejor.
+Tempo de resposta, da entrada da guitarra à saída do som. Quanto menor, melhor.
+
+How we tested: one Tank Pro, first with stock v40 and then with the next Lumen 0.2 version. An audio interface played noise into the pedal and recorded its output over cables. We compared the two recordings to find the delay, took the middle of at least three takes, and subtracted the 5.8 ms the interface adds by itself. Both firmwares used the same drive, clean factory amp, NAM A2 capture and cab. The two-NAM rigs ran side by side with the pedal boosted to 416 MHz; the other Lumen rigs ran at 360 MHz. The ten-block rigs used similar effects, not identical ones. For the first few seconds after you build or load a rig, Lumen can add up to 1.3 ms. We show the time after that.
+Cómo lo probamos: un Tank Pro, primero con el firmware de fábrica v40 y después con la próxima versión 0.2 de Lumen. Una interfaz de audio envió ruido al pedal y grabó su salida por cable. Comparamos las dos grabaciones para hallar el retardo, tomamos el valor central de al menos tres tomas y restamos los 5,8 ms que añade la propia interfaz. Los dos firmwares usaron el mismo drive, ampli limpio de fábrica, captura NAM A2 y gabinete. Los rigs con dos NAM funcionaron en paralelo con el pedal a 416 MHz; los demás rigs de Lumen, a 360 MHz. Los rigs de diez bloques usaron efectos parecidos, no idénticos. Durante los primeros segundos después de crear o cargar un rig, Lumen puede añadir hasta 1,3 ms. Mostramos el tiempo posterior.
+Como testamos: um Tank Pro, primeiro com o firmware de fábrica v40 e depois com a próxima versão 0.2 do Lumen. Uma interface de áudio enviou ruído ao pedal e gravou sua saída por cabo. Comparamos as duas gravações para achar o atraso, usamos o valor central de pelo menos três tomadas e subtraímos os 5,8 ms que a própria interface adiciona. Os dois firmwares usaram o mesmo drive, amp limpo de fábrica, captura NAM A2 e gabinete. Os rigs com dois NAM rodaram em paralelo com o pedal a 416 MHz; os outros rigs do Lumen, a 360 MHz. Os rigs de dez blocos usaram efeitos parecidos, não idênticos. Nos primeiros segundos depois de montar ou carregar um rig, o Lumen pode acrescentar até 1,3 ms. Mostramos o tempo depois disso.
+
+A drive into a NAM
+Un drive antes del NAM
+Um drive antes do NAM
+
+Stock v40 won’t turn on a captured drive while a NAM amp is loaded. Lumen runs both.
+El firmware de fábrica v40 no permite activar un drive capturado con un ampli NAM cargado. Lumen usa los dos.
+O firmware de fábrica v40 não liga um drive capturado com um amp NAM carregado. O Lumen roda os dois.
+
+Clean amp and cab
+Ampli limpio y gabinete
+Amp limpo e gabinete
+
+9.8 ms
+9,8 ms
+9,8 ms
+
+6.2 ms
+6,2 ms
+6,2 ms
+
+11.9 ms
+11,9 ms
+11,9 ms
+
+7.3 ms
+7,3 ms
+7,3 ms
+
+Two NAM A2 amps
+Dos amplis NAM A2
+Dois amps NAM A2
+
+3.9 ms
+3,9 ms
+3,9 ms
+
+Not possible
+No es posible
+Não é possível
+
+With the Dual NAM boost
+Con el boost de Dual NAM
+Com o boost do Dual NAM
+
+Two NAM A2 amps and cab
+Dos amplis NAM A2 y gabinete
+Dois amps NAM A2 e gabinete
+
+4.0 ms
+4,0 ms
+4,0 ms
+
+12.1 ms
+12,1 ms
+12,1 ms
+
+7.5 ms
+7,5 ms
+7,5 ms
+
+Two NAM A2 amps, cab and five effects
+Dos amplis NAM A2, gabinete y cinco efectos
+Dois amps NAM A2, gabinete e cinco efeitos
+
+4.5 ms
+4,5 ms
+4,5 ms
+
+A graphic EQ anywhere in your chain
+Un EQ gráfico en cualquier punto de tu cadena
+Um EQ gráfico em qualquer ponto da sua cadeia
+
+Graphic EQ page on the Tank Pro with ten numbered bands on the curve
+Página del Graphic EQ en el Tank Pro con diez bandas numeradas sobre la curva
+Página do Graphic EQ no Tank Pro com dez bandas numeradas sobre a curva
+
+Use 10 bands, or the original pedal’s Guitar 6 and Bass 7. Hold EQ on the block to see and shape the curve.
+Usa 10 bandas, o el Guitar 6 y el Bass 7 del pedal original. Mantén EQ en el bloque para ver y ajustar la curva.
+Use 10 bandas, ou o Guitar 6 e o Bass 7 do pedal original. Segure EQ no bloco para ver e ajustar a curva.
+
+Each effect key picks a band.
+Cada tecla de efecto elige una banda.
+Cada tecla de efeito escolhe uma banda.
+
+On Tank Pro, in the EQ group.
+En el Tank Pro, en el grupo EQ.
+No Tank Pro, no grupo EQ.
+
+Original EQ back
+EQ original de vuelta
+EQ original de volta
+
+On Tank Pro, presets 01C, 03D, 06A, 10D and 13D now get their original EQ. Before, bands were missing and the rest were set twice as strong.
+En el Tank Pro, los presets 01C, 03D, 06A, 10D y 13D ahora reciben su EQ original. Antes faltaban bandas y las demás estaban al doble de fuerza.
+No Tank Pro, os presets 01C, 03D, 06A, 10D e 13D agora recebem o EQ original. Antes faltavam bandas e as demais estavam com o dobro da força.
+
+Spillover on
+Spillover activado
+Spillover ligado
+
+With Spillover on, delays ring out when you change presets on Tank Pro.
+Con Spillover activado, los delays siguen sonando al cambiar de preset en el Tank Pro.
+Com o Spillover ligado, os delays continuam soando ao trocar de preset no Tank Pro.
+
+In this release
+En esta versión
+Nesta versão
+
+The short list. Read the feature guide for the details.
+La lista corta. Lee la guía de funciones para ver los detalles.
+A lista resumida. Leia o guia de recursos para os detalhes.
+
+New functions
+Funciones nuevas
+Funções novas
+
+EQ screen on both pedals
+Pantalla EQ en ambos pedales
+Tela de EQ nos dois pedais
+
+Saved blocks on both pedals
+Saved blocks en ambos pedales
+Saved blocks nos dois pedais
+
+MIDI switches per preset
+Switches MIDI por preset
+Switches MIDI por preset
+
+Level match on Tank Pro
+Level match en Tank Pro
+Level match no Tank Pro
+
+Graphic EQ block on Tank Pro
+Bloque Graphic EQ en Tank Pro
+Bloco Graphic EQ no Tank Pro
+
+Preset EQ on Tank Pro
+Preset EQ en Tank Pro
+Preset EQ no Tank Pro
+
+LUFS meter on Tank Pro
+Medidor LUFS en Tank Pro
+Medidor LUFS no Tank Pro
+
+Footswitches per preset on Tank Pro
+Footswitches por preset en Tank Pro
+Footswitches por preset no Tank Pro
+
+Improved
+Mejoras
+Melhorias
+
+Less delay between your hands and your ears on both pedals
+Menos retardo entre tus manos y tus oídos en ambos pedales
+Menos atraso entre as suas mãos e os seus ouvidos nos dois pedais
+
+Faster screens on Tank Pro
+Pantallas más rápidas en Tank Pro
+Telas mais rápidas no Tank Pro
+
+With Spillover on, delays ring out when you change presets on Tank Pro
+Con Spillover activado, los delays siguen sonando al cambiar de preset en Tank Pro
+Com o Spillover ligado, os delays continuam soando ao trocar de preset no Tank Pro
+
+Virtual Expression works more reliably on footswitches
+Virtual Expression funciona con más fiabilidad en los footswitches
+A Virtual Expression funciona com mais confiabilidade nos footswitches
+
+Fixed
+Correcciones
+Correções
+
+Hiss on high-gain factory presets: their noise gates now close
+Siseo en presets de fábrica de alta ganancia: sus noise gates ahora cierran
+Chiado em presets de fábrica de alto ganho: os noise gates agora fecham
+
+EQ of the original presets 01C, 03D, 06A, 10D and 13D on Tank Pro
+EQ de los presets originales 01C, 03D, 06A, 10D y 13D en Tank Pro
+EQ dos presets originais 01C, 03D, 06A, 10D e 13D no Tank Pro
+
+Buzz with some amp and cabinet pairs on Tank Pro, such as 11B
+Zumbido con algunas combinaciones de amp y gabinete en Tank Pro, como la 11B
+Zumbido com algumas combinações de amp e gabinete no Tank Pro, como a 11B
+
+Freezes on Tank Pro when a chain was too heavy
+Bloqueos en Tank Pro cuando una cadena era demasiado pesada
+Travamentos no Tank Pro quando uma cadeia era pesada demais
+
+Missing effects in presets after a Tank Pro update
+Efectos perdidos en presets tras una actualización del Tank Pro
+Efeitos perdidos nos presets após uma atualização do Tank Pro
+
+A short noise on Pocket Amp when it saves
+Un ruido breve en el Pocket Amp al guardar
+Um ruído curto no Pocket Amp ao salvar
+
+Before you play
+Antes de tocar
+Antes de tocar
+
+Check your favorite presets at low volume first. Some will sound different because their gate or EQ now works.
+Revisa tus presets favoritos a bajo volumen primero. Algunos sonarán distinto porque ahora funciona su gate o su EQ.
+Confira seus presets favoritos em volume baixo primeiro. Alguns vão soar diferente porque agora o gate ou o EQ deles funciona.
+
+Presets you edited keep your own gate and EQ settings.
+Los presets que editaste mantienen tus propios ajustes de gate y EQ.
+Os presets que você editou mantêm os seus próprios ajustes de gate e EQ.
+
+Companion does not show or back up Saved blocks, Preset EQ or Level match gain yet.
+Companion aún no muestra ni respalda los Saved blocks, el Preset EQ ni la ganancia de Level match.
+O Companion ainda não mostra nem faz backup dos Saved blocks, do Preset EQ nem do ganho do Level match.
+
+Graphic EQ block
+Bloque Graphic EQ
+Bloco Graphic EQ
+
+On Tank Pro, the Graphic EQ block sits in the EQ group of any chain. It has 10 bands, or the original pedal’s Guitar 6 and Bass 7. Hold EQ on the block to see the curve and shape it: each effect key picks a band, and K1 sets its gain.
+En el Tank Pro, el bloque Graphic EQ está en el grupo EQ de cualquier cadena. Tiene 10 bandas, o el Guitar 6 y el Bass 7 del pedal original. Mantén EQ en el bloque para ver la curva y ajustarla: cada tecla de efecto elige una banda, y K1 ajusta su ganancia.
+No Tank Pro, o bloco Graphic EQ fica no grupo EQ de qualquer cadeia. Ele tem 10 bandas, ou o Guitar 6 e o Bass 7 do pedal original. Segure EQ no bloco para ver a curva e ajustá-la: cada tecla de efeito escolhe uma banda, e K1 ajusta o ganho dela.
 
 # app.js
 Home
@@ -563,29 +1087,29 @@ USB audio
 Audio USB
 Áudio USB
 
-See the whole rig at a glance: the active scene, the signal chain, preset volume, amp master and the load on both processor cores.
-Todo el rig de un vistazo: la escena activa, la cadena de señal, el volumen del preset, el master del ampli y la carga de los dos núcleos.
-O rig inteiro de relance: a cena ativa, a cadeia de sinal, o volume do preset, o master do amp e a carga dos dois núcleos.
+See the whole rig at a glance: the scene, the signal chain, preset volume, amp master, and live meters for level and processor load.
+Mira todo el rig de un vistazo: la escena, la cadena de señal, el volumen del preset, el master del ampli y los medidores en vivo de nivel y carga del procesador.
+Veja o rig inteiro de relance: a cena, a cadeia de sinal, o volume do preset, o master do amp e os medidores ao vivo de nível e carga do processador.
 
-Open the drive block and set gain, bass and mids from the three knobs. The number at top right shows there is a second page.
-Abre el bloque de drive y ajusta ganancia, graves y medios con las tres perillas. El número de arriba a la derecha indica que hay una segunda página.
-Abra o bloco de drive e ajuste ganho, graves e médios com os três botões. O número no canto superior direito mostra que há uma segunda página.
+Press DS and the three knobs are your drive pedal. Press it again for the next page.
+Pulsa DS y las tres perillas son tu pedal de drive. Púlsalo otra vez para la siguiente página.
+Aperte DS e os três botões viram seu pedal de drive. Aperte de novo para a próxima página.
 
-Gain, bass and mids for a neural amp model. Treble, presence and master are on the next page.
-Ganancia, graves y medios de un modelo de ampli neuronal. Agudos, presencia y master están en la página siguiente.
-Ganho, graves e médios de um modelo de amp neural. Agudos, presença e master ficam na página seguinte.
+Gain, bass, mid, treble and master, plus Bright and Presence to open up or tame the top end.
+Ganancia, graves, medios, agudos y master, además de Bright y Presence para abrir o domar la parte alta.
+Ganho, graves, médios, agudos e master, além de Bright e Presence para abrir ou suavizar a parte aguda.
 
-Move the microphone. Position, distance, pan, phase and room level are all adjustable on the pedal.
-Mueve el micrófono. Posición, distancia, paneo, fase y nivel de sala se ajustan en el pedal.
-Mova o microfone. Posição, distância, pan, fase e nível de ambiência são ajustados no próprio pedal.
+Set the level, trim the lows and highs, and add room to any cabinet, including your own IRs.
+Ajusta el nivel, recorta graves y agudos, y agrega sala a cualquier gabinete, incluidos tus propios IR.
+Ajuste o nível, corte graves e agudos e adicione ambiência a qualquer gabinete, inclusive seus próprios IRs.
 
 A 16-step sequencer with six voices. The footswitches start it, trigger a fill or tap in the tempo.
 Un secuenciador de 16 pasos con seis voces. Los footswitches lo inician, disparan un fill o marcan el tempo.
 Um sequenciador de 16 passos com seis vozes. Os footswitches iniciam, disparam uma virada ou marcam o andamento.
 
-Twelve loop slots, one for each front-panel button. Set playback level, feedback and speed.
-Doce espacios de loop, uno por cada botón del panel. Ajusta el nivel, el feedback y la velocidad.
-Doze slots de loop, um para cada botão do painel. Ajuste o nível, o feedback e a velocidade.
+Twelve places for loops. See the waveform as it plays, set level, feedback and input, and undo the last layer.
+Doce espacios para loops. Ve la forma de onda mientras suena, ajusta nivel, feedback y entrada, y deshaz la última capa.
+Doze espaços para loops. Veja a forma de onda enquanto toca, ajuste nível, feedback e entrada, e desfaça a última camada.
 
 Record your dry guitar and the processed sound together, and set how loud your computer plays back.
 Graba la guitarra limpia y el sonido procesado a la vez, y ajusta el volumen con que suena la computadora.
@@ -595,9 +1119,9 @@ Signal chain
 Cadena
 Cadeia
 
-All twelve slots on one screen. Turn PARA to pick a block, click it to switch the block on or off, or hold it to move the block. The three knobs change its settings.
-Los doce espacios en una pantalla. Gira PARA para elegir un bloque, presiónala para activarlo o mantenla para moverlo. Las tres perillas lo ajustan.
-Os doze slots em uma única tela. Gire o PARA para escolher um bloco, clique para ligar ou desligar, ou segure para mover. Os três botões mudam os ajustes.
+All twelve slots on one screen. Turn PARA to pick a block, press it to switch the block on or off, or hold it to move the block. The three knobs change its settings.
+Los doce espacios en una pantalla. Gira PARA para elegir un bloque, presiónalo para activarlo o desactivarlo, o mantenlo presionado para moverlo. Las tres perillas cambian sus ajustes.
+Os doze slots em uma única tela. Gire o PARA para escolher um bloco, aperte para ligar ou desligar, ou segure para mover o bloco. Os três botões mudam os ajustes.
 
 Serial
 Serie
@@ -666,3 +1190,47 @@ passo
 Lumen OS {name} screen on the Tank Pro display
 Pantalla {name} de Lumen OS en el Tank Pro
 Tela {name} do Lumen OS no Tank Pro
+
+Drive
+Drive
+Drive
+
+Amp
+Amp
+Amp
+
+Cab
+Cab
+Cab
+
+Saved blocks
+Bloques guardados
+Blocos salvos
+
+Footswitch
+Footswitch
+Footswitch
+
+Global EQ
+Global EQ
+Global EQ
+
+Level match
+Level match
+Level match
+
+Hold footswitch A on a block to save it, alone or with the ones after it. Drop your drive, amp and cab into any preset.
+Mantén pulsado el footswitch A sobre un bloque para guardarlo, solo o con los que siguen. Pon tu drive, ampli y gabinete en cualquier preset.
+Segure o footswitch A em um bloco para salvá-lo, sozinho ou com os que vêm depois. Coloque seu drive, amp e gabinete em qualquer preset.
+
+Momentary keeps an effect on only while you hold the switch. Virtual expression sweeps a knob like an expression pedal would. Set them for every preset, or just this one.
+Momentary mantiene un efecto activo solo mientras mantienes pisado el interruptor. La expresión virtual barre un knob como lo haría un pedal de expresión. Configúralos para todos los presets o solo para este.
+Momentary mantém um efeito ligado só enquanto você segura a chave. A expressão virtual varre um knob como um pedal de expressão faria. Defina para todos os presets ou só para este.
+
+Eight bands and two cuts, with your playing moving behind the curve. Each output profile keeps its own.
+Ocho bandas y dos cortes, con tu toque moviéndose detrás de la curva. Cada perfil de salida guarda el suyo.
+Oito bandas e dois cortes, com o seu toque se movendo atrás da curva. Cada perfil de saída guarda o seu.
+
+Strum once and bring all your presets to the same loudness. Check every change before you save.
+Rasguea una vez y lleva todos tus presets al mismo volumen. Revisa cada cambio antes de guardar.
+Toque uma vez e leve todos os seus presets ao mesmo volume. Confira cada mudança antes de salvar.

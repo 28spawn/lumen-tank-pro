@@ -22,13 +22,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300..700&display=swap">
-  <link rel="stylesheet" href="../styles.css?v=2">
+  <link rel="stylesheet" href="../styles.css?v=8">
 </head>
 <body>
   <a class="skip" href="#main">Ir al contenido</a>
   <header class="top band">
     <a class="brand" href="./"><img src="../assets/lumen-wave.svg" alt="" width="96" height="36">Lumen</a>
-    <nav aria-label="Principal"><a href="#sound">Sonido</a><a href="#drums">Batería</a><a href="#companion">Companion</a><a href="#install">Instalar</a><a href="features.html">Guía de funciones</a></nav>
+    <nav aria-label="Principal"><a href="#new">Novedades</a><a href="#sound">Sonido</a><a href="#drums">Batería</a><a href="#companion">Companion</a><a href="#pocket">Pocket Amp</a><a href="#install">Instalar</a><a href="features.html">Guía de funciones</a></nav>
     <details class="lang">
       <summary aria-label="Idioma"><span>ES</span></summary>
       <div><a data-lang="en" href="../" lang="en">English</a><a data-lang="es" href="../es/" aria-current="true" lang="es">Español</a><a data-lang="pt" href="../pt/" lang="pt-BR">Português</a></div>
@@ -46,7 +46,7 @@
           </div>
           <div class="pedal" id="pedal">
             <img class="body" id="pedal-body" src="../assets/tank-pro-cutout.webp" width="941" height="358" alt="Pedal M-VAVE Tank Pro plateado con Lumen OS">
-            <span class="lcd"><img id="pedal-lcd" src="../assets/screens/01-stage-clean.png" width="320" height="240" alt=""></span>
+            <span class="lcd"><img id="pedal-lcd" src="../assets/screens/tour-home.png" width="320" height="240" alt=""></span>
           <button class="hot" type="button" data-screen="home" aria-label="Botón Home" style="left:58.1%;top:36%"></button>
           <button class="hot" type="button" data-screen="drive" aria-label="Botón DS" style="left:85.7%;top:36%"></button>
           <button class="hot" type="button" data-screen="amp" aria-label="Botón Amp" style="left:92.5%;top:36%"></button>
@@ -61,17 +61,98 @@
           </div>
         </div>
         <div class="inside" id="inside">
-          <img id="big-lcd" src="../assets/screens/01-stage-clean.png" width="320" height="240" alt="Pantalla Inicio de Lumen OS en el Tank Pro">
-          <div class="side"><div class="readout"><h2 id="screen-name">Inicio</h2><p id="screen-text"></p></div>
-          <div class="keys" id="screen-tabs" role="group" aria-label="Pantallas del pedal"></div></div>
+          <div class="lcd-row">
+            <figure><img id="big-lcd" src="../assets/screens/tour-home.png" width="320" height="240" alt="Pantalla Inicio de Lumen OS en el Tank Pro"><figcaption><h2>Inicio</h2><p></p></figcaption></figure>
+            <figure><img src="../assets/screens/tour-chain.png" width="320" height="240" alt=""><figcaption><h2>Cadena</h2><p></p></figcaption></figure>
+            <figure><img src="../assets/screens/tour-drive.png" width="320" height="240" alt=""><figcaption><h2>Drive</h2><p></p></figcaption></figure>
+          </div>
+          <div class="keys" id="screen-tabs" role="group" aria-label="Pantallas del pedal"></div>
         </div>
       </div>
     </section>
 
     <section class="band film" id="video" aria-labelledby="video-title">
-      <div class="head"><h2 id="video-title">Todo Lumen en cincuenta y cinco segundos</h2><p>Enciende el pedal, ajusta tu tono, programa un ritmo y sigue en la computadora. El video no tiene sonido.</p></div>
-      <video controls playsinline preload="none" poster="../assets/r11-poster.webp" width="1920" height="1080"><source src="../lumen-tank-pro-product-video.mp4" type="video/mp4"></video>
+      <div class="head"><h2 id="video-title">Un minuto y medio con todo</h2><p>Enciende el pedal, ajusta tu tono, guarda tus bloques, iguala tus presets, toca un ritmo y sigue en la computadora. El video no tiene sonido.</p></div>
+      <video controls playsinline preload="none" poster="../assets/r11-poster.webp?v=2" width="1920" height="1080"><source src="../lumen-tank-pro-product-video.mp4?v=2" type="video/mp4"></video>
       <small>Las pantallas del pedal vienen del emulador del firmware. Companion aparece en su demo sin conexión.</small>
+    </section>
+
+    <section class="band" id="new" aria-labelledby="new-title">
+      <div class="head"><h2 id="new-title">Presets al mismo volumen. Un tono que se ve.</h2><p>Novedades de esta versión, además de menos latencia y presets de alta ganancia más silenciosos.</p></div>
+      <div class="track feats">
+        <article>
+          <div class="lcds"><img src="../assets/screens/tank-level-match-list.png" width="320" height="240" loading="lazy" alt="Lista de presets en el Tank Pro con la ganancia que recibe cada uno para llegar al mismo volumen"></div>
+          <div><h3>Todos los presets, al mismo volumen</h3><p>Rasguea una vez, tan fuerte como tocas. Level match pasa ese rasgueo por tus presets, mide cada uno y los iguala.</p><p>Elige un objetivo en LUFS o usa tu preset favorito como referencia. Ves cada cambio antes de guardar nada.</p><small>En el Tank Pro, en Settings → Level match.</small></div>
+        </article>
+        <article>
+          <div class="lcds"><img src="../assets/screens/tank-global-eq.png" width="320" height="240" loading="lazy" alt="EQ de salida de ocho bandas en el Tank Pro con el espectro en vivo detrás de la curva"><img src="../assets/screens/pocket-output-eq.png" width="240" height="240" loading="lazy" alt="EQ de salida de tres bandas en el Pocket Amp"></div>
+          <div><h3>Mira tu tono mientras le das forma</h3><p>El EQ de salida es una curva que editas directamente, con lo que tocas moviéndose detrás. El Tank Pro tiene ocho bandas y dos cortes. El Pocket Amp tiene tres bandas y dos cortes.</p><p>El Tank Pro también muestra el volumen en LUFS.</p><small>Las barras aparecen cuando no suenan la batería, un loop ni música del teléfono.</small></div>
+        </article>
+        <article>
+          <div class="lcds"><img src="../assets/screens/tank-graphic-eq.png" width="320" height="240" loading="lazy" alt="Página del Graphic EQ en el Tank Pro con diez bandas numeradas sobre la curva"></div>
+          <div><h3>Un EQ gráfico en cualquier punto de tu cadena</h3><p>Usa 10 bandas, o el Guitar 6 y el Bass 7 del pedal original. Mantén EQ en el bloque para ver y ajustar la curva.</p><p>Cada tecla de efecto elige una banda.</p><small>En el Tank Pro, en el grupo EQ.</small></div>
+        </article>
+      </div>
+      <div class="trio shots">
+        <article><img src="../assets/screens/tank-preset-eq.png" width="320" height="240" loading="lazy" alt="La página Preset EQ en el Tank Pro"><h3>Un EQ para la sala, otro para el preset</h3><p>El Global EQ adapta el pedal a tus altavoces o al PA. El Preset EQ se guarda con cada preset del Tank Pro y actúa solo sobre la guitarra.</p></article>
+        <article><img src="../assets/screens/tank-saved-blocks.png" width="320" height="240" loading="lazy" alt="Elección de cuántos bloques de una cadena guardar juntos"><h3>Hazlo una vez, úsalo donde quieras</h3><p>Guarda un bloque, o una serie completa como drive, ampli y gabinete, y ponlo en cualquier preset. Entra como copia, así que tus otros presets no cambian.</p></article>
+        <article><img src="../assets/screens/tank-switches-this-preset.png" width="320" height="240" loading="lazy" alt="Footswitch B del Tank Pro con un barrido de expresión solo en este preset"><h3>El footswitch justo para cada canción</h3><p>Dale a cualquier footswitch del Tank Pro otra función en un preset. Momentary mantiene un efecto activo solo mientras lo mantienes pisado, y la expresión virtual barre un knob sin pedal. Los primeros cuatro controles MIDI aprendidos también pueden cambiar, en ambos pedales.</p></article>
+      </div>
+      <dl class="track specs">
+        <div><dt>Unos 2 ms antes</dt><dd>La mayoría de los presets del Tank Pro suenan unos 2 ms antes que en la versión anterior. El Pocket Amp gana cerca de 1 ms con un ampli y pocos efectos.</dd></div>
+        <div><dt>Silencio cuando paras</dt><dd>Las puertas de ruido de los presets de fábrica ahora se cierran, y la alta ganancia calla cuando dejas de tocar.</dd></div>
+        <div><dt>Bright y Presence</dt><dd>Dos perillas más en los amplis. Bright cambia cómo satura el ampli y Presence da forma a los agudos después.</dd></div>
+        <div><dt>Expresión que te sigue</dt><dd>El pedal de expresión del Tank Pro responde en unos 12 a 16 ms, frente a cerca de un segundo antes.</dd></div>
+        <div><dt>EQ original de vuelta</dt><dd>En el Tank Pro, los presets 01C, 03D, 06A, 10D y 13D ahora reciben su EQ original. Antes faltaban bandas y las demás estaban al doble de fuerza.</dd></div>
+        <div><dt>Spillover activado</dt><dd>Con Spillover activado, los delays siguen sonando al cambiar de preset en el Tank Pro.</dd></div>
+      </dl>
+    </section>
+
+    <section class="band" id="changes" aria-labelledby="changes-title">
+      <div class="head"><h2 id="changes-title">En esta versión</h2><p>La lista corta. Lee la guía de funciones para ver los detalles.</p></div>
+      <div class="trio">
+        <div>
+          <h3>Funciones nuevas</h3>
+          <ul>
+            <li>Pantalla EQ en ambos pedales</li>
+            <li>Saved blocks en ambos pedales</li>
+            <li>Switches MIDI por preset</li>
+            <li>Level match en Tank Pro</li>
+            <li>Bloque Graphic EQ en Tank Pro</li>
+            <li>Preset EQ en Tank Pro</li>
+            <li>Medidor LUFS en Tank Pro</li>
+            <li>Footswitches por preset en Tank Pro</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Mejoras</h3>
+          <ul>
+            <li>Menos retardo entre tus manos y tus oídos en ambos pedales</li>
+            <li>Pantallas más rápidas en Tank Pro</li>
+            <li>Con Spillover activado, los delays siguen sonando al cambiar de preset en Tank Pro</li>
+            <li>Virtual Expression funciona con más fiabilidad en los footswitches</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Correcciones</h3>
+          <ul>
+            <li>Siseo en presets de fábrica de alta ganancia: sus noise gates ahora cierran</li>
+            <li>EQ de los presets originales 01C, 03D, 06A, 10D y 13D en Tank Pro</li>
+            <li>Zumbido con algunas combinaciones de amp y gabinete en Tank Pro, como la 11B</li>
+            <li>Bloqueos en Tank Pro cuando una cadena era demasiado pesada</li>
+            <li>Efectos perdidos en presets tras una actualización del Tank Pro</li>
+            <li>Un ruido breve en el Pocket Amp al guardar</li>
+          </ul>
+        </div>
+      </div>
+      <div class="warn">
+        <h3>Antes de tocar</h3>
+        <ul>
+          <li>Revisa tus presets favoritos a bajo volumen primero. Algunos sonarán distinto porque ahora funciona su gate o su EQ.</li>
+          <li>Los presets que editaste mantienen tus propios ajustes de gate y EQ.</li>
+          <li>Companion aún no muestra ni respalda los Saved blocks, el Preset EQ ni la ganancia de Level match.</li>
+        </ul>
+      </div>
     </section>
 
     <section class="band" id="sound" aria-labelledby="sound-title">
@@ -83,7 +164,7 @@
         </article>
         <article>
           <div class="screen"><svg id="impulse" viewBox="0 0 560 200" aria-hidden="true"></svg></div>
-          <h3>Gabinetes de hasta 4096 taps</h3><p>Usa tus propios IR en mono o estéreo. Mueve el micrófono y agrega sala sin salir del pedal.</p>
+          <h3>Gabinetes de hasta 4096 taps</h3><p>Usa tus propios IR en mono o estéreo. Recorta los graves y los agudos y agrega sala sin salir del pedal.</p>
         </article>
         <article>
           <div class="screen"><canvas class="wave" data-wave="still" aria-hidden="true"></canvas></div>
@@ -99,36 +180,112 @@
     </section>
 
     <section class="band" id="performance" aria-labelledby="performance-title">
-      <div class="head"><h2 id="performance-title">Un rendimiento sin igual del chip que ya tienes</h2><p>Un ampli NAM A2, o un drive y un ampli juntos, ocupan los dos núcleos con el firmware de fábrica. Lumen hace caber cualquiera de los dos en un solo núcleo.</p></div>
+      <div class="head"><h2 id="performance-title">Un rendimiento sin igual del chip que ya tienes</h2><p>Un ampli NAM A2, o un drive y un ampli juntos, ocupan los dos núcleos con el firmware de fábrica. Lumen hace caber cualquiera de los dos en un solo núcleo, y mueve un rig completo de diez bloques a 1,6 veces la velocidad del de fábrica y 1,4 veces la de Lumen 0.1.x.</p></div>
       <figure class="track load">
         <figcaption>Carga de cada núcleo del procesador. Más corto es mejor.</figcaption>
         <div class="races">
         <div class="race">
           <h3>Ampli NAM A2</h3>
           <div class="stock"><span>Fábrica v40</span><span class="core"><small>Núcleo 0</small><i style="--load:80%"></i><b>80%</b></span><span class="core"><small>Núcleo 1</small><i style="--load:26%"></i><b>26%</b></span></div>
-          <div class="now"><span>Lumen</span><span class="core"><small>Núcleo 0</small><i style="--load:90%"></i><b>90%</b></span><span class="core"><small>Núcleo 1</small><i style="--load:0%"></i><b>Libre</b></span></div>
+          <div class="then"><span>Lumen 0.1.x</span><span class="core"><small>Núcleo 0</small><i style="--load:90%"></i><b>90%</b></span><span class="core"><small>Núcleo 1</small><i style="--load:0%"></i><b>Libre</b></span></div>
+          <div class="now"><span>Lumen 0.2.x</span><span class="core"><small>Núcleo 1</small><i style="--load:65%"></i><b>65%</b></span><span class="core"><small>Núcleo 0</small><i style="--load:6%"></i><b>6%</b></span></div>
+          <p class="gain">1,5 veces la velocidad del de fábrica y 1,3 veces la de Lumen 0.1.x</p>
         </div>
         <div class="race">
           <h3>Drive y ampli, GRU doble</h3>
           <div class="stock"><span>Fábrica v40</span><span class="core"><small>Núcleo 0</small><i style="--load:60%"></i><b>60%</b></span><span class="core"><small>Núcleo 1</small><i style="--load:56%"></i><b>56%</b></span></div>
-          <div class="now"><span>Lumen</span><span class="core"><small>Núcleo 0</small><i style="--load:80%"></i><b>80%</b></span><span class="core"><small>Núcleo 1</small><i style="--load:0%"></i><b>Libre</b></span></div>
+          <div class="then"><span>Lumen 0.1.x</span><span class="core"><small>Núcleo 0</small><i style="--load:80%"></i><b>80%</b></span><span class="core"><small>Núcleo 1</small><i style="--load:0%"></i><b>Libre</b></span></div>
+          <div class="now"><span>Lumen 0.2.x</span><span class="core"><small>Núcleo 1</small><i style="--load:75%"></i><b>75%</b></span><span class="core"><small>Núcleo 0</small><i style="--load:5%"></i><b>5%</b></span></div>
+          <p class="gain">1,4 veces la velocidad del de fábrica, igual que Lumen 0.1.x</p>
         </div>
         <div class="race">
           <h3>Drive, ampli y gabinete</h3>
           <div class="stock"><span>Fábrica v40</span><span class="core"><small>Núcleo 0</small><i style="--load:60%"></i><b>60%</b></span><span class="core"><small>Núcleo 1</small><i style="--load:66%"></i><b>66%</b></span></div>
-          <div class="now"><span>Lumen</span><span class="core"><small>Núcleo 0</small><i style="--load:78%"></i><b>78%</b></span><span class="core"><small>Núcleo 1</small><i style="--load:23%"></i><b>23%</b></span></div>
+          <div class="then"><span>Lumen 0.1.x</span><span class="core"><small>Núcleo 0</small><i style="--load:78%"></i><b>78%</b></span><span class="core"><small>Núcleo 1</small><i style="--load:23%"></i><b>23%</b></span></div>
+          <div class="now"><span>Lumen 0.2.x</span><span class="core"><small>Núcleo 1</small><i style="--load:75%"></i><b>75%</b></span><span class="core"><small>Núcleo 0</small><i style="--load:6%"></i><b>6%</b></span></div>
+          <p class="gain">1,6 veces la velocidad del de fábrica y 1,2 veces la de Lumen 0.1.x</p>
         </div>
         <div class="race">
           <h3>Los diez bloques</h3>
           <div class="stock"><span>Fábrica v40</span><span class="core"><small>Núcleo 0</small><i style="--load:91%"></i><b>91%</b></span><span class="core"><small>Núcleo 1</small><i style="--load:91%"></i><b>91%</b></span></div>
-          <div class="now"><span>Lumen</span><span class="core"><small>Núcleo 0</small><i style="--load:81%"></i><b>81%</b></span><span class="core"><small>Núcleo 1</small><i style="--load:76%"></i><b>76%</b></span></div>
+          <div class="then"><span>Lumen 0.1.x</span><span class="core"><small>Núcleo 0</small><i style="--load:81%"></i><b>81%</b></span><span class="core"><small>Núcleo 1</small><i style="--load:76%"></i><b>76%</b></span></div>
+          <div class="now"><span>Lumen 0.2.x</span><span class="core"><small>Núcleo 1</small><i style="--load:75%"></i><b>75%</b></span><span class="core"><small>Núcleo 0</small><i style="--load:41%"></i><b>41%</b></span></div>
+          <p class="gain">1,6 veces la velocidad del de fábrica y 1,4 veces la de Lumen 0.1.x</p>
         </div>
         </div>
-        <small>Lumen 0.1.6b a 360 MHz y el firmware de fábrica v40, comparados en un Tank Pro. Los pedales que usan Lumen a 396 MHz tienen todavía más margen. El de fábrica trabaja a 44,1 kHz y muestra un solo valor de CPU, así que sus cargas son estimaciones por núcleo a los 48 kHz de Lumen. Lumen usa sus propios efectos. Los rigs con un solo ampli o drive todavía usan más que el de fábrica. <a href="https://github.com/28spawn/lumen-tank-pro/issues/32">Ver todos los resultados (en inglés)</a></small>
+        <small>Lumen 0.1.6b, la próxima versión 0.2 y el firmware de fábrica v40, comparados en un Tank Pro. Las dos versiones de Lumen funcionaron a 360 MHz; los pedales que trabajan a 396 MHz tienen todavía más margen. El de fábrica v40 trabaja a 44,1 kHz, así que sus cargas se normalizaron al tiempo por bloque de Lumen a 48 kHz y se estimaron por núcleo. El valor que muestra tu pedal con v40 puede ser menor. Lumen usa sus propios efectos y algunos cambiaron entre versiones. La versión 0.2 ejecuta el ampli en el núcleo 1, por eso esa barra va primero. Para comparar la velocidad sumamos los dos núcleos: un rig que necesita la mitad del tiempo de procesador va el doble de rápido. <a href="https://github.com/28spawn/lumen-tank-pro/issues/32">Ver los resultados de la 0.1.6b (en inglés)</a></small>
+      </figure>
+      <figure class="track load times">
+        <figcaption>Tiempo de respuesta, de la entrada de guitarra a la salida de sonido. Menos es mejor.</figcaption>
+        <div class="races">
+        <div class="race">
+          <h3>Preset vacío</h3>
+          <div class="stock"><span>Fábrica v40</span><span class="core"><i style="--load:28%"></i><b>3,5 ms</b></span></div>
+          <div class="now"><span>Lumen 0.2.x</span><span class="core"><i style="--load:19%"></i><b>2,4 ms</b></span></div>
+          <p class="gain">1,1 ms antes, 1,5 veces la velocidad del de fábrica</p>
+        </div>
+        <div class="race">
+          <h3>Ampli limpio</h3>
+          <div class="stock"><span>Fábrica v40</span><span class="core"><i style="--load:66%"></i><b>8,2 ms</b></span></div>
+          <div class="now"><span>Lumen 0.2.x</span><span class="core"><i style="--load:48%"></i><b>6,0 ms</b></span></div>
+          <p class="gain">2,2 ms antes, 1,4 veces la velocidad del de fábrica</p>
+        </div>
+        <div class="race">
+          <h3>Ampli NAM A2</h3>
+          <div class="stock"><span>Fábrica v40</span><span class="core"><i style="--load:43%"></i><b>5,4 ms</b></span></div>
+          <div class="now"><span>Lumen 0.2.x</span><span class="core"><i style="--load:29%"></i><b>3,6 ms</b></span></div>
+          <p class="gain">1,8 ms antes, 1,5 veces la velocidad del de fábrica</p>
+        </div>
+        <div class="race">
+          <h3>Ampli NAM A2 y gabinete</h3>
+          <div class="stock"><span>Fábrica v40</span><span class="core"><i style="--load:57%"></i><b>7,1 ms</b></span></div>
+          <div class="now"><span>Lumen 0.2.x</span><span class="core"><i style="--load:30%"></i><b>3,8 ms</b></span></div>
+          <p class="gain">3,3 ms antes, 1,9 veces la velocidad del de fábrica</p>
+        </div>
+        <div class="race">
+          <h3>Ampli limpio y gabinete</h3>
+          <div class="stock"><span>Fábrica v40</span><span class="core"><i style="--load:78%"></i><b>9,8 ms</b></span></div>
+          <div class="now"><span>Lumen 0.2.x</span><span class="core"><i style="--load:50%"></i><b>6,2 ms</b></span></div>
+          <p class="gain">3,6 ms antes, 1,6 veces la velocidad del de fábrica</p>
+        </div>
+        <div class="race">
+          <h3>Drive, ampli y gabinete</h3>
+          <div class="stock"><span>Fábrica v40</span><span class="core"><i style="--load:95%"></i><b>11,9 ms</b></span></div>
+          <div class="now"><span>Lumen 0.2.x</span><span class="core"><i style="--load:58%"></i><b>7,3 ms</b></span></div>
+          <p class="gain">4,6 ms antes, 1,6 veces la velocidad del de fábrica</p>
+        </div>
+        <div class="race">
+          <h3>Dos amplis NAM A2</h3>
+          <div class="stock"><span>Fábrica v40</span><span class="core"><i style="--load:0%"></i><b>No es posible</b></span></div>
+          <div class="now"><span>Lumen 0.2.x</span><span class="core"><i style="--load:31%"></i><b>3,9 ms</b></span></div>
+          <p class="gain">Con el boost de Dual NAM</p>
+        </div>
+        <div class="race">
+          <h3>Dos amplis NAM A2 y gabinete</h3>
+          <div class="stock"><span>Fábrica v40</span><span class="core"><i style="--load:0%"></i><b>No es posible</b></span></div>
+          <div class="now"><span>Lumen 0.2.x</span><span class="core"><i style="--load:32%"></i><b>4,0 ms</b></span></div>
+          <p class="gain">Con el boost de Dual NAM</p>
+        </div>
+        <div class="race">
+          <h3>Los diez bloques</h3>
+          <div class="stock"><span>Fábrica v40</span><span class="core"><i style="--load:97%"></i><b>12,1 ms</b></span></div>
+          <div class="now"><span>Lumen 0.2.x</span><span class="core"><i style="--load:60%"></i><b>7,5 ms</b></span></div>
+          <p class="gain">4,6 ms antes, 1,6 veces la velocidad del de fábrica</p>
+        </div>
+        <div class="race">
+          <h3>Dos amplis NAM A2, gabinete y cinco efectos</h3>
+          <div class="stock"><span>Fábrica v40</span><span class="core"><i style="--load:0%"></i><b>No es posible</b></span></div>
+          <div class="now"><span>Lumen 0.2.x</span><span class="core"><i style="--load:36%"></i><b>4,5 ms</b></span></div>
+          <p class="gain">Con el boost de Dual NAM</p>
+        </div>
+        </div>
+        <small>Cómo lo probamos: un Tank Pro, primero con el firmware de fábrica v40 y después con la próxima versión 0.2 de Lumen. Una interfaz de audio envió ruido al pedal y grabó su salida por cable. Comparamos las dos grabaciones para hallar el retardo, tomamos el valor central de al menos tres tomas y restamos los 5,8 ms que añade la propia interfaz. Los dos firmwares usaron el mismo drive, ampli limpio de fábrica, captura NAM A2 y gabinete. Los rigs con dos NAM funcionaron en paralelo con el pedal a 416 MHz; los demás rigs de Lumen, a 360 MHz. Los rigs de diez bloques usaron efectos parecidos, no idénticos. Durante los primeros segundos después de crear o cargar un rig, Lumen puede añadir hasta 1,3 ms. Mostramos el tiempo posterior.</small>
       </figure>
       <dl class="specs">
         <div><dt>48 kHz en lugar de 44,1</dt><dd>Lumen trabaja a una frecuencia de muestreo mayor que la de fábrica, así que tiene 8% menos tiempo para terminar cada bloque de audio.</dd></div>
-        <div><dt>Espacio para más</dt><dd>Con el ampli en un núcleo, el otro queda libre para gabinetes, delays y reverbs.</dd></div>
+        <div><dt>Espacio para más</dt><dd>El drive, el ampli y el gabinete comparten un núcleo. Al otro le queda más de la mitad del tiempo con diez bloques en marcha.</dd></div>
+        <div><dt>Dos amplis NAM a la vez</dt><dd>Activa Dual NAM y el pedal prueba a qué velocidad puede trabajar; después sube su reloj para que dos amplis NAM suenen juntos. Solo funciona en pedales compatibles, y el tuyo te lo dirá. Nuestro pedal de prueba pasó de 360 a 416 MHz. Dos amplis NAM en paralelo con un gabinete usaron entonces el 82% de un núcleo y el 7% del otro, con un tiempo de respuesta de 4,0 ms.</dd></div>
+        <div><dt>Un drive antes del NAM</dt><dd>El firmware de fábrica v40 no permite activar un drive capturado con un ampli NAM cargado. Lumen usa los dos.</dd></div>
       </dl>
     </section>
 
@@ -145,17 +302,26 @@
         </div>
         <div class="scroll"><div id="grid"></div></div>
       </div>
-      <small>Suena con el audio de tu navegador y usa los patrones de fábrica del pedal. El pedal real suena un poco distinto.</small>
+      <small>Son los sonidos de batería propios del pedal y sus ritmos de fábrica, reproducidos por tu navegador.</small>
     </section>
 
     <section class="band" id="companion" aria-labelledby="companion-title">
       <div class="head"><h2 id="companion-title">El mismo rig, con más espacio</h2><p>Lumen Companion edita el pedal en vivo por USB. Arrastra bloques, gira las perillas del ampli y guarda cuando suene bien.</p></div>
       <img class="shot" src="../assets/screens/07-companion.webp" width="2160" height="1215" loading="lazy" alt="Lumen Companion con una puerta de ruido, un ampli y un gabinete en la cadena de señal, y seis controles del ampli">
       <ul class="track three">
-        <li><h3>Dale forma al sonido</h3>Dibuja el EQ sobre la curva, captura escenas y ajusta la salida para estudio, audífonos, FRFR o escenario.</li>
+        <li><h3>Dale forma al sonido</h3>Dibuja el EQ sobre la curva, captura escenas y ajusta la salida para FRFR, audífonos, el return de un ampli o un PA.</li>
         <li><h3>Agrega tu equipo</h3>Suelta amplis NAM y AM5, IR de gabinetes y efectos OFX.</li>
         <li><h3>Mantenlo a salvo</h3>Respalda la memoria flash completa, actualiza el firmware y lee diagnósticos.</li>
       </ul>
+    </section>
+
+    <section class="band raised" id="pocket" aria-labelledby="pocket-title">
+      <div class="head"><h2 id="pocket-title">Lumen también para el Pocket Amp</h2><p>Amplis, gabinetes, sintetizador, batería y looper, con pantallas hechas para el pedal pequeño. Sigue en desarrollo, así que algunas funciones son distintas a las del Tank Pro.</p></div>
+      <div class="trio shots square">
+        <article><img src="../assets/screens/pocket-play.png" width="240" height="240" loading="lazy" alt="Pantalla principal del Pocket Amp con la cadena de señal"><h3>Tu cadena de un vistazo</h3><p>Mira el preset, la escena y cada bloque, y gira PARA para recorrer la cadena.</p></article>
+        <article><img src="../assets/screens/pocket-saved-blocks.png" width="240" height="240" loading="lazy" alt="Guardar bloques en el Pocket Amp"><h3>Bloques guardados</h3><p>Mantén VOL+ en el editor de efectos para guardar un bloque o una serie completa.</p></article>
+        <article><img src="../assets/screens/pocket-midi-learned.png" width="240" height="240" loading="lazy" alt="Controles MIDI aprendidos en el Pocket Amp"><h3>Aprende cualquier control MIDI</h3><p>Mueve un control para aprenderlo y mantén PARA para cambiar uno de los primeros cuatro en este preset.</p></article>
+      </div>
     </section>
 
     <section class="band" aria-labelledby="stage-title">
@@ -165,7 +331,7 @@
         <div><dt>8 setlists</dt><dd>Hasta 64 canciones en cada uno, con notas de ensayo y acciones de footswitch.</dd></div>
         <div><dt>12 espacios de loop</dt><dd>Graba, sobregraba y deshaz, a tiempo con el primer golpe de la batería.</dd></div>
         <div><dt>USB de 24 bits</dt><dd>Graba la señal limpia y la procesada juntas a 48 kHz, y haz re-amp de la limpia después.</dd></div>
-        <div><dt>4 perfiles de salida</dt><dd>Estudio, audífonos, FRFR y escenario, cada uno con su propio EQ izquierdo y derecho.</dd></div>
+        <div><dt>4 perfiles de salida</dt><dd>FRFR, Headphones, Amp Return y Direct PA, cada uno con su propia curva de EQ.</dd></div>
         <div><dt>MIDI y expresión</dt><dd>Asigna footswitches, CC y un pedal, por preset o para todos.</dd></div>
       </dl>
       <p><a class="btn" href="features.html">Leer la guía completa</a></p>
@@ -196,7 +362,7 @@
     <nav aria-label="Pie de página"><a href="https://github.com/28spawn/lumen-tank-pro/releases">Versiones</a><a href="features.html">Guía de funciones</a><a href="https://github.com/28spawn/lumen-tank-pro">GitHub</a><a href="https://discord.gg/tKxYQUXwnv">Discord</a><a href="https://ko-fi.com/N4N31KG5RV">Ko-fi</a><a href="https://28spawn.github.io/lumen/">Lumen para NanoCore</a></nav>
     <small>Proyecto independiente Lumen OS para la plataforma M-VAVE Tank Pro. M-VAVE y Tank Pro identifican el equipo compatible; no implican respaldo alguno. Gratis para uso personal y no comercial bajo la <a href="https://github.com/28spawn/lumen-tank-pro/blob/main/LICENSE.md">licencia PolyForm Strict</a>.</small>
   </footer>
-  <script src="strings.js"></script>
-  <script src="../app.js"></script>
+  <script src="strings.js?v=7"></script>
+  <script src="../app.js?v=7"></script>
 </body>
 </html>

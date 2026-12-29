@@ -12,26 +12,36 @@
 
   /* ---- Pedal tour ---- */
   const screens = {
-    home: ['01-stage-clean', 'Home', 'See the whole rig at a glance: the active scene, the signal chain, preset volume, amp master and the load on both processor cores.'],
-    chain: ['02-slot-edit', 'Signal chain', 'All twelve slots on one screen. Turn PARA to pick a block, click it to switch the block on or off, or hold it to move the block. The three knobs change its settings.'],
-    drive: ['08-drive', 'Drive', 'Open the drive block and set gain, bass and mids from the three knobs. The number at top right shows there is a second page.'],
-    amp: ['03-amp', 'Amp', 'Gain, bass and mids for a neural amp model. Treble, presence and master are on the next page.'],
-    cab: ['04-cab-mic', 'Cab', 'Move the microphone. Position, distance, pan, phase and room level are all adjustable on the pedal.'],
-    drums: ['06-drum-machine', 'Drums', 'A 16-step sequencer with six voices. The footswitches start it, trigger a fill or tap in the tempo.'],
-    loop: ['05-looper', 'Looper', 'Twelve loop slots, one for each front-panel button. Set playback level, feedback and speed.'],
-    usb: ['09-usb-settings', 'USB audio', 'Record your dry guitar and the processed sound together, and set how loud your computer plays back.'],
+    home: ['tour-home', 'Home', 'See the whole rig at a glance: the scene, the signal chain, preset volume, amp master, and live meters for level and processor load.'],
+    chain: ['tour-chain', 'Signal chain', 'All twelve slots on one screen. Turn PARA to pick a block, press it to switch the block on or off, or hold it to move the block. The three knobs change its settings.'],
+    drive: ['tour-drive', 'Drive', 'Press DS and the three knobs are your drive pedal. Press it again for the next page.'],
+    amp: ['tour-amp', 'Amp', 'Gain, bass, mid, treble and master, plus Bright and Presence to open up or tame the top end.'],
+    cab: ['tour-cab', 'Cab', 'Set the level, trim the lows and highs, and add room to any cabinet, including your own IRs.'],
+    blocks: ['tour-blocks', 'Saved blocks', 'Hold footswitch A on a block to save it, alone or with the ones after it. Drop your drive, amp and cab into any preset.'],
+    switches: ['tour-switches', 'Footswitch', 'Momentary keeps an effect on only while you hold the switch. Virtual expression sweeps a knob like an expression pedal would. Set them for every preset, or just this one.'],
+    eq: ['tour-eq', 'Global EQ', 'Eight bands and two cuts, with your playing moving behind the curve. Each output profile keeps its own.'],
+    level: ['tour-level', 'Level match', 'Strum once and bring all your presets to the same loudness. Check every change before you save.'],
+    drums: ['tour-drums', 'Drums', 'A 16-step sequencer with six voices. The footswitches start it, trigger a fill or tap in the tempo.'],
+    loop: ['tour-looper', 'Looper', 'Twelve places for loops. See the waveform as it plays, set level, feedback and input, and undo the last layer.'],
+    usb: ['tour-usb', 'USB audio', 'Record your dry guitar and the processed sound together, and set how loud your computer plays back.'],
   };
+  const keys = Object.keys(screens), figures = document.querySelectorAll('.lcd-row figure'), wide = matchMedia('(min-width: 861px)');
+  const per = () => wide.matches ? 3 : 1; /* screens side by side */
+  const group = key => Math.floor(keys.indexOf(key) / per());
+  let shown;
   const show = key => {
-    const [file, name, text] = screens[key].map(say);
-    const src = `${base}assets/screens/${file}.png`;
-    $('pedal-lcd').src = src;
-    $('big-lcd').src = src;
-    $('big-lcd').alt = say('Lumen OS {name} screen on the Tank Pro display').replace('{name}', name);
-    $('screen-name').textContent = name;
-    $('screen-text').textContent = text;
-    for (const b of document.querySelectorAll('[data-screen]')) b.setAttribute('aria-pressed', b.dataset.screen === key);
+    shown = key;
+    const together = keys.slice(group(key) * per(), (group(key) + 1) * per());
+    $('pedal-lcd').src = `${base}assets/screens/${screens[key][0]}.png`;
+    together.forEach((k, i) => {
+      const [file, name, text] = screens[k].map(say), img = figures[i].querySelector('img');
+      img.src = `${base}assets/screens/${file}.png`;
+      img.alt = say('Lumen OS {name} screen on the Tank Pro display').replace('{name}', name);
+      figures[i].querySelector('h2').textContent = name;
+      figures[i].querySelector('p').textContent = text;
+    });
+    for (const b of document.querySelectorAll('[data-screen]')) b.setAttribute('aria-pressed', b.closest('#screen-tabs') ? together.includes(b.dataset.screen) : b.dataset.screen === key);
   };
-  const keys = Object.keys(screens);
   $('screen-tabs').innerHTML = keys.map(k => `<button type="button" data-screen="${k}">${say(screens[k][1])}</button>`).join('');
   for (const k of keys) new Image().src = `${base}assets/screens/${screens[k][0]}.png`;
   show('home');
@@ -39,7 +49,7 @@
   /* Scroll zooms from the pedal into its screen, then steps through the screens.
      Without motion the two views simply follow each other down the page. */
   const stage = $('stage'), still = matchMedia('(prefers-reduced-motion: reduce)');
-  const ZOOM = 1.1, STEP = .4; /* in screen heights */
+  const ZOOM = 1.1, STEP = () => .25 * per(); /* in screen heights */
   const clamp = v => Math.min(1, Math.max(0, v));
   const part = (p, from, to) => clamp((p - from) / (to - from));
   let rest, step = -1, queued = false;
@@ -47,9 +57,10 @@
     document.documentElement.classList.toggle('motion', !still.matches);
     for (const id of ['pedal', 'pedal-body', 'pitch', 'hint', 'inside', 'big-lcd']) $(id).removeAttribute('style');
     stage.style.height = '';
+    show(shown);
     if (still.matches) { rest = null; stage.firstElementChild.removeAttribute('style'); return; }
     const vh = stage.firstElementChild.offsetHeight;
-    stage.style.height = vh * (1 + ZOOM + STEP * keys.length) + 'px';
+    stage.style.height = vh * (1 + ZOOM + STEP() * Math.ceil(keys.length / per())) + 'px';
     const box = $('pedal').getBoundingClientRect(), from = $('pedal-lcd').getBoundingClientRect(), to = $('big-lcd').getBoundingClientRect();
     rest = {
       vh, scale: to.width / from.width,
@@ -74,8 +85,8 @@
     $('inside').style.opacity = part(p, .85, 1);
     $('inside').style.visibility = p > .85 ? 'visible' : 'hidden';
     $('big-lcd').style.opacity = p < 1 ? 0 : 1;
-    const now = p < .05 ? -1 : p < 1 ? 0 : Math.min(keys.length - 1, Math.floor((y - ZOOM) / STEP));
-    if (now !== step) { step = now; if (now >= 0) show(keys[now]); }
+    const now = p < .05 ? -1 : p < 1 ? 0 : Math.min(Math.ceil(keys.length / per()) - 1, Math.floor((y - ZOOM) / STEP()));
+    if (now !== step) { step = now; if (now >= 0) show(keys[now * per()]); }
   };
   addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(frame); } }, { passive: true });
   addEventListener('resize', measure);
@@ -86,7 +97,7 @@
   document.addEventListener('click', e => {
     const b = e.target.closest('[data-screen]');
     if (!b) return;
-    if (rest && b.closest('#screen-tabs')) scrollTo({ top: stage.offsetTop + rest.vh * (ZOOM + STEP * (keys.indexOf(b.dataset.screen) + .5)), behavior: 'instant' });
+    if (rest && b.closest('#screen-tabs')) scrollTo({ top: stage.offsetTop + rest.vh * (ZOOM + STEP() * (group(b.dataset.screen) + .5)), behavior: 'instant' });
     show(b.dataset.screen);
   });
 
@@ -197,7 +208,7 @@
   });
   drawRoute(1);
 
-  /* ---- Drum machine: factory grooves and voices follow Lumen's own drum model ---- */
+  /* ---- Drum machine: factory grooves, played with the pedal's own drum sounds ---- */
   const K = 1, S = 2, H = 4, O = 8, T = 16, C = 32;
   const voices = [['Crash', C], ['Open hat', O], ['Closed hat', H], ['Tom', T], ['Snare', S], ['Kick', K]];
   const grooves = {
@@ -215,7 +226,9 @@
   };
   const fill = [S|T, T, S|K, T|S];
   let steps = [...grooves['Funk 16th']];
-  let ctx, noise, timer, at = 0, next = 0, armed = false, crash = false, openHat;
+  /* [start, length] in seconds inside drums.flac, the pedal's own drum sounds */
+  const slices = { [K]: [0, .52], [S]: [.54, .38], [H]: [.94, .17], [O]: [1.13, .52], [T]: [1.67, .45], [C]: [2.14, 1.35] };
+  let ctx, samples, loading, wanted = false, timer, at = 0, next = 0, armed = false, crash = false, openHat;
 
   $('groove').innerHTML = Object.keys(grooves).map(g => `<option${g === 'Funk 16th' ? ' selected' : ''}>${g}</option>`).join('');
   $('grid').innerHTML = voices.map(([name, bit]) =>
@@ -226,61 +239,48 @@
   const playhead = n => cells.forEach(c => c.classList.toggle('now', +c.dataset.step === n));
   paint();
 
-  const env = (t, level, length, to) => {
-    const g = ctx.createGain();
-    g.gain.setValueAtTime(level, t);
-    g.gain.exponentialRampToValueAtTime(.001, t + length);
-    g.connect(to);
+  const voice = (bit, t, gain, out) => {
+    const s = ctx.createBufferSource(), g = ctx.createGain();
+    s.buffer = samples;
+    g.gain.value = gain;
+    s.connect(g).connect(out);
+    s.start(t, slices[bit][0], slices[bit][1]);
     return g;
   };
-  const tone = (t, type, from, to, glide, level, length, out) => {
-    const o = ctx.createOscillator();
-    o.type = type;
-    o.frequency.setValueAtTime(from, t);
-    if (to) o.frequency.exponentialRampToValueAtTime(to, t + glide);
-    o.connect(env(t, level, length, out));
-    o.start(t); o.stop(t + length + .01);
-  };
-  const hiss = (t, cut, level, length, out) => {
-    const n = ctx.createBufferSource(), f = ctx.createBiquadFilter(), g = env(t, level, length, out);
-    n.buffer = noise; f.type = 'highpass'; f.frequency.value = cut;
-    n.connect(f).connect(g);
-    n.start(t); n.stop(t + length + .02);
-    return g;
-  };
-  const hit = (mask, t) => {
+  /* Gains follow the pedal's trigger in src/drums.c (TANK side); a closed hat or crash chokes the open hat */
+  const hit = (mask, t, n, filling) => {
     const out = ctx.createGain();
-    out.gain.value = .45;
+    out.gain.value = .6;
     out.connect(ctx.destination);
-    if (mask & K) { tone(t, 'sine', 166, 46, .09, 1, .24, out); tone(t, 'triangle', 1800, 0, 0, .32, .012, out); }
-    if (mask & S) { tone(t, 'sine', 195, 0, 0, .45, .14, out); hiss(t, 1400, .65, .17, out); }
-    if (mask & H) {
-      if (openHat) { openHat.gain.cancelScheduledValues(t); openHat.gain.setTargetAtTime(.0001, t, .004); openHat = null; }
-      hiss(t, 7500, .38, .055, out);
-    }
-    if (mask & O) openHat = hiss(t, 6800, .42, .3, out);
-    if (mask & T) tone(t, 'sine', 136, 76, .14, .7, .21, out);
-    if (mask & C) hiss(t, 4800, .46, .65, out);
+    if (mask & (H | C) && openHat) { openHat.setTargetAtTime(0, t, .0015); openHat = null; }
+    if (mask & K) voice(K, t, 1, out);
+    if (mask & S) voice(S, t, n === 15 && !filling ? .62 : 1, out);
+    if (mask & H) voice(H, t, n % 2 ? .56 : n % 4 === 2 ? .78 : 1, out);
+    if (mask & O) openHat = voice(O, t, 1, out).gain;
+    if (mask & T) voice(T, t, 1, out);
+    if (mask & C) voice(C, t, 1, out);
   };
+  /* Loads drums.flac once, on the first press; play waits for it, and Stop cancels the wait */
   const audio = () => {
-    if (!ctx) {
-      ctx = new (window.AudioContext || window.webkitAudioContext)();
-      noise = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate);
-      const d = noise.getChannelData(0);
-      for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
-    }
+    if (!ctx) ctx = new (window.AudioContext || window.webkitAudioContext)();
     ctx.resume();
+    if (!loading) loading = fetch(base + 'assets/drums.flac')
+      .then(r => { if (!r.ok) throw Error(r.status); return r.arrayBuffer(); })
+      .then(b => ctx.decodeAudioData(b))
+      .then(b => { samples = b; }, e => { loading = null; throw e; });
+    return loading;
   };
   const tick = () => {
     if (next < ctx.currentTime) next = ctx.currentTime + .02; /* the tab was asleep */
     while (next < ctx.currentTime + .12) {
       const n = at;
-      let mask = steps[n];
+      let mask = steps[n], filling = false;
       if (armed && n >= 12) {
         mask = fill[n - 12];
+        filling = true;
         if (n === 15) { armed = false; crash = true; }
       } else if (n === 0 && crash) { mask |= C; crash = false; }
-      if (mask) hit(mask, next);
+      if (mask) hit(mask, next, n, filling);
       setTimeout(() => timer && playhead(n), Math.max(0, (next - ctx.currentTime) * 1000));
       const swing = $('swing').value / 150;
       next += 15 / $('bpm').value * (n % 2 ? 1 - swing : 1 + swing);
@@ -288,18 +288,20 @@
     }
   };
   const stop = () => {
+    wanted = false;
     clearInterval(timer); timer = null; armed = crash = false;
     playhead(-1);
     $('play').textContent = say('Play');
   };
   const play = () => {
-    audio();
-    at = 0; next = ctx.currentTime + .05;
-    timer = setInterval(tick, 25);
+    wanted = true;
     $('play').textContent = say('Stop');
+    audio().then(() => {
+      if (wanted && !timer) { at = 0; next = ctx.currentTime + .05; timer = setInterval(tick, 25); }
+    }, () => { if (wanted) stop(); });
   };
-  $('play').addEventListener('click', () => timer ? stop() : play());
-  $('fill').addEventListener('click', () => { if (!timer) play(); armed = true; });
+  $('play').addEventListener('click', () => wanted ? stop() : play());
+  $('fill').addEventListener('click', () => { if (!wanted) play(); armed = true; });
   $('clear').addEventListener('click', () => { steps.fill(0); paint(); });
   $('groove').addEventListener('change', e => { steps = [...grooves[e.target.value]]; paint(); });
   $('grid').addEventListener('click', e => {
@@ -307,7 +309,9 @@
     if (!c) return;
     steps[c.dataset.step] ^= c.dataset.bit;
     paint();
-    if (!timer && steps[c.dataset.step] & c.dataset.bit) { audio(); hit(+c.dataset.bit, ctx.currentTime + .01); }
+    if (!wanted && steps[c.dataset.step] & c.dataset.bit) {
+      audio().then(() => hit(+c.dataset.bit, ctx.currentTime + .01, +c.dataset.step, false), () => {});
+    }
   });
   for (const id of ['bpm', 'swing']) $(id).addEventListener('input', e => {
     $(id + '-out').textContent = e.target.value + (id === 'swing' ? '%' : '');

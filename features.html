@@ -16,13 +16,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300..700&display=swap">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="top band">
     <a class="brand" href="index.html"><img src="assets/lumen-wave.svg" alt="" width="96" height="36">Lumen</a>
-    <nav aria-label="Main"><a href="index.html#sound">Sound</a><a href="index.html#drums">Drums</a><a href="index.html#companion">Companion</a><a href="index.html#install">Install</a><a href="features.html" aria-current="page">Feature guide</a></nav>
+    <nav aria-label="Main"><a href="index.html#new">What’s new</a><a href="index.html#sound">Sound</a><a href="index.html#drums">Drums</a><a href="index.html#companion">Companion</a><a href="index.html#pocket">Pocket Amp</a><a href="index.html#install">Install</a><a href="features.html" aria-current="page">Feature guide</a></nav>
     <details class="lang">
       <summary aria-label="Language"><span>EN</span></summary>
       <div><a data-lang="en" href="features.html" aria-current="true" lang="en">English</a><a data-lang="es" href="es/features.html" lang="es">Español</a><a data-lang="pt" href="pt/features.html" lang="pt-BR">Português</a></div>
@@ -60,6 +60,7 @@
       <div>
         <p>Each preset stores four scenes with enabled states, mix, optional tempo, and parameter changes. Setlist data supports song and section transitions while the base signal layout stays in place.</p>
         <p>Tank Pro footswitches and MIDI CCs trigger bypass, parameter, scene, preset, tap tempo, looper, drum, and outgoing USB MIDI actions. Program Change selects presets, and four expression targets support independent ranges, curves, dead zones, and smoothing.</p>
+        <p>Footswitches can also work as Momentary, which keeps an effect on only while you hold the switch, or as virtual expression, which sweeps a knob with settings for heel, toe, rise time, return time and curve.</p>
       </div>
     </section>
     <section id="loop-rhythm">
@@ -69,10 +70,30 @@
         <p>The drum machine includes eleven grooves and four editable 16-step patterns, six synthesized voices, swing, and a footswitch-triggered one-bar fill with crash accent.</p>
       </div>
     </section>
+    <section id="level-match">
+      <h2>Level match and Preset EQ</h2>
+      <div>
+        <p>Level match records up to 5 seconds of your guitar and plays it through one preset or all of them while the pedal is silent. It can turn a preset down by up to 24 dB or up by up to 12 dB, for a target from −5 to −50 LUFS. The preset’s own volume stays where it is, and nothing is saved before you confirm. If you leave with a change you have not saved, the pedal asks whether to save it.</p>
+        <p>The Preset EQ has eight bands and two cuts, is saved with the preset, and works before the drums and the looper. Hold PARA on the EQ page to move between it and the Global EQ. Both features are on Tank Pro.</p>
+      </div>
+    </section>
+    <section id="saved-blocks">
+      <h2>Saved blocks</h2>
+      <div>
+        <p>Keep one block, or a block and those behind it, under a name and put it into any preset on either pedal. There is room for about 21 single blocks. Knobs, model and on or off are kept; footswitch assignments and routing are not.</p>
+        <p>Companion does not show saved blocks, the Preset EQ or the Level match gain yet, so they are not part of its backups.</p>
+      </div>
+    </section>
+    <section id="graphic-eq">
+      <h2>Graphic EQ block</h2>
+      <div>
+        <p>On Tank Pro, the Graphic EQ block sits in the EQ group of any chain. It has 10 bands, or the original pedal’s Guitar 6 and Bass 7. Hold EQ on the block to see the curve and shape it: each effect key picks a band, and K1 sets its gain.</p>
+      </div>
+    </section>
     <section id="outputs">
       <h2>Output profiles</h2>
       <div>
-        <p>Switch among Studio, Headphones, FRFR, and Venue profiles without rewriting a preset. Each profile holds separate left and right trim and EQ, with low cut, high cut, three parametric bands, and an optional CAB-bypass policy.</p>
+        <p>Switch among FRFR, Headphones, Amp Return and Direct PA without rewriting a preset. Each profile keeps its own level and EQ curve: eight bands on Tank Pro and three on Pocket Amp, with a low cut and a high cut. Amp Return also turns the cabinets off.</p>
       </div>
     </section>
     <section id="studio">
@@ -85,7 +106,7 @@
     <section id="companion">
       <h2>Companion App</h2>
       <div>
-        <p>The dedicated Lumen Companion App provides a visual rig and signal-chain editor, interactive EQ graph, shared scenes and setlist management, output profiles, controller and expression assignments, live poly tuner, M-EFCS NAM/A2-Lite/CAB import, full flash backup/recovery, and firmware upload.</p>
+        <p>The dedicated Lumen Companion App provides a visual rig and signal-chain editor, interactive EQ graph (three of the Tank Pro’s eight output EQ bands), shared scenes and setlist management, output profiles, controller and expression assignments, live poly tuner, M-EFCS NAM/A2-Lite/CAB import, full flash backup/recovery, and firmware upload.</p>
       </div>
     </section>
     <section id="status">

@@ -11,9 +11,9 @@ International - Right now I only have the Tank Pro, contribute if you can to bri
 
 BR - Contribua para trazer o Lumen OS para MK300 e outros dispositivos Chave Pix: c1ce767e-48f0-4091-b555-2d6659931c24
 
-[GitHub releases](https://github.com/28spawn/lumen-tank-pro/releases) · [Watch the R11 tour](https://28spawn.github.io/lumen-tank-pro/#video)
+[GitHub releases](https://github.com/28spawn/lumen-tank-pro/releases) · [Watch the tour](https://28spawn.github.io/lumen-tank-pro/#video)
 
-![Studio R11 boot, live parameter adjustments, drum sequencing and Companion 2.0](assets/lumen-tank-pro-overview.gif)
+![Lumen starting up, footswitch modes, Global EQ, Level match, drums and Companion](assets/lumen-tank-pro-overview.gif)
 
 ## Highlights
 
@@ -27,6 +27,8 @@ BR - Contribua para trazer o Lumen OS para MK300 e outros dispositivos Chave Pix
 ## Documentation
 
 - **[Installation & Usage Guide (PT / EN)](USER_GUIDE.md)** — Step-by-step instructions for backing up, flashing Lumen firmware, restoring stock v40, and using every feature in Lumen Companion.
+- **[New functions on the pedal (EN)](USER_GUIDE.md#new-functions-on-the-pedal)** — Step by step: EQ screen, Preset EQ, LUFS meter, Graphic EQ block, Level match, Saved blocks, footswitches and MIDI switches per preset.
+- **[Novas funções no pedal (PT)](USER_GUIDE.md#novas-funções-no-pedal)** — Passo a passo das mesmas funções.
 
 ## Public Alpha
 

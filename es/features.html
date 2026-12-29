@@ -16,13 +16,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300..700&display=swap">
-  <link rel="stylesheet" href="../styles.css?v=2">
+  <link rel="stylesheet" href="../styles.css?v=8">
 </head>
 <body>
   <a class="skip" href="#main">Ir al contenido</a>
   <header class="top band">
     <a class="brand" href="index.html"><img src="../assets/lumen-wave.svg" alt="" width="96" height="36">Lumen</a>
-    <nav aria-label="Principal"><a href="index.html#sound">Sonido</a><a href="index.html#drums">Batería</a><a href="index.html#companion">Companion</a><a href="index.html#install">Instalar</a><a href="features.html" aria-current="page">Guía de funciones</a></nav>
+    <nav aria-label="Principal"><a href="index.html#new">Novedades</a><a href="index.html#sound">Sonido</a><a href="index.html#drums">Batería</a><a href="index.html#companion">Companion</a><a href="index.html#pocket">Pocket Amp</a><a href="index.html#install">Instalar</a><a href="features.html" aria-current="page">Guía de funciones</a></nav>
     <details class="lang">
       <summary aria-label="Idioma"><span>ES</span></summary>
       <div><a data-lang="en" href="../features.html" lang="en">English</a><a data-lang="es" href="../es/features.html" aria-current="true" lang="es">Español</a><a data-lang="pt" href="../pt/features.html" lang="pt-BR">Português</a></div>
@@ -60,6 +60,7 @@
       <div>
         <p>Cada preset guarda cuatro escenas con estados de encendido, mezcla, tempo opcional y cambios de parámetros. Los setlists permiten pasar entre canciones y secciones mientras la cadena de señal base se mantiene.</p>
         <p>Los footswitches del Tank Pro y los CC MIDI activan bypass, parámetros, escenas, presets, tap tempo, looper, batería y envío de MIDI por USB. Program Change elige presets, y cuatro destinos de expresión admiten rangos, curvas, zonas muertas y suavizado independientes.</p>
+        <p>Los footswitches también pueden funcionar como Momentary, que mantiene un efecto activo solo mientras mantienes pisado el interruptor, o como expresión virtual, que barre un knob con ajustes de talón, punta, tiempo de subida, tiempo de retorno y curva.</p>
       </div>
     </section>
     <section id="loop-rhythm">
@@ -69,10 +70,30 @@
         <p>La caja de ritmos incluye once ritmos y cuatro patrones editables de 16 pasos, seis voces sintetizadas, swing y un fill de un compás con acento de crash que se activa con el footswitch.</p>
       </div>
     </section>
+    <section id="level-match">
+      <h2>Level match y Preset EQ</h2>
+      <div>
+        <p>Level match graba hasta 5 segundos de tu guitarra y los pasa por un preset o por todos mientras el pedal está en silencio. Puede bajar un preset hasta 24 dB o subirlo hasta 12 dB, con un objetivo de −5 a −50 LUFS. El volumen propio del preset no cambia y nada se guarda antes de que confirmes. Si sales con un cambio sin guardar, el pedal pregunta si quieres guardarlo.</p>
+        <p>El Preset EQ tiene ocho bandas y dos cortes, se guarda con el preset y actúa antes de la batería y el looper. Mantén PARA en la página de EQ para cambiar entre este y el Global EQ. Ambas funciones están en el Tank Pro.</p>
+      </div>
+    </section>
+    <section id="saved-blocks">
+      <h2>Bloques guardados</h2>
+      <div>
+        <p>Guarda un bloque, o un bloque y los que le siguen, con un nombre y ponlo en cualquier preset, en ambos pedales. Hay espacio para unos 21 bloques sueltos. Se guardan las perillas, el modelo y el estado; las asignaciones de footswitch y el ruteo, no.</p>
+        <p>Companion aún no muestra los bloques guardados, el Preset EQ ni la ganancia de Level match, así que no forman parte de sus copias de seguridad.</p>
+      </div>
+    </section>
+    <section id="graphic-eq">
+      <h2>Bloque Graphic EQ</h2>
+      <div>
+        <p>En el Tank Pro, el bloque Graphic EQ está en el grupo EQ de cualquier cadena. Tiene 10 bandas, o el Guitar 6 y el Bass 7 del pedal original. Mantén EQ en el bloque para ver la curva y ajustarla: cada tecla de efecto elige una banda, y K1 ajusta su ganancia.</p>
+      </div>
+    </section>
     <section id="outputs">
       <h2>Perfiles de salida</h2>
       <div>
-        <p>Cambia entre los perfiles Studio, Headphones, FRFR y Venue sin modificar un preset. Cada perfil guarda nivel y EQ separados para izquierda y derecha, con corte de graves, corte de agudos, tres bandas paramétricas y bypass de gabinete opcional.</p>
+        <p>Cambia entre FRFR, Headphones, Amp Return y Direct PA sin modificar un preset. Cada perfil guarda su propio nivel y curva de EQ: ocho bandas en el Tank Pro y tres en el Pocket Amp, con corte de graves y de agudos. Amp Return también apaga los gabinetes.</p>
       </div>
     </section>
     <section id="studio">
@@ -85,7 +106,7 @@
     <section id="companion">
       <h2>App Companion</h2>
       <div>
-        <p>La app Lumen Companion ofrece un editor visual del rig y la cadena de señal, gráfica de EQ interactiva, gestión de escenas compartidas y setlists, perfiles de salida, asignación de controladores y expresión, afinador polifónico en vivo, importación NAM/A2-Lite/CAB de M-EFCS, respaldo y recuperación completos de la memoria flash, y carga de firmware.</p>
+        <p>La app Lumen Companion ofrece un editor visual del rig y la cadena de señal, gráfica de EQ interactiva (tres de las ocho bandas de EQ de salida del Tank Pro), gestión de escenas compartidas y setlists, perfiles de salida, asignación de controladores y expresión, afinador polifónico en vivo, importación NAM/A2-Lite/CAB de M-EFCS, respaldo y recuperación completos de la memoria flash, y carga de firmware.</p>
       </div>
     </section>
     <section id="status">

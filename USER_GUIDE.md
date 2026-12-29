@@ -111,6 +111,82 @@ O aplicativo possui **7 abas principais** (**Rig**, **Shows**, **Tones**, **Drum
 - **Toque curto no botão de efeito (já selecionado):** Alterna (gira) entre as **páginas de menu/parâmetros** do efeito.
 - **Pressionar e segurar o botão de efeito:** Abre o **menu de seleção** de modelos daquele efeito.
 
+### Novas funções no pedal
+
+Estes passos são para o próprio pedal. Cada título diz para qual pedal ele vale.
+
+#### Tela de EQ (Tank Pro)
+1. Abra **Settings → Output EQ**.
+2. Gire PARA para andar pelos pontos: LOW CUT, bandas 1 a 8, HIGH CUT e depois OUTPUT. Ou pressione uma tecla de efeito para ir direto a um ponto: WAH é o corte de graves, as oito teclas seguintes são as bandas, e REV é o corte de agudos.
+3. K1 muda o ganho, K2 a frequência e K3 o Q (largura) da banda escolhida. Um corte tem só a frequência.
+4. Pressione PARA para ligar ou desligar o EQ.
+5. Segure uma tecla de efeito para devolver o ponto ao padrão.
+6. Pressione **HOME** para sair.
+
+#### Tela de EQ (Pocket Amp)
+1. Abra **Settings → Output EQ**.
+2. Pressione PARA para ir ao próximo ponto. Segure PARA para voltar.
+3. Pressione a tecla abaixo de um valor para escolhê-lo, depois gire PARA para mudá-lo.
+4. Segure a tecla abaixo de um valor para devolvê-lo ao padrão.
+5. A quarta tecla liga ou desliga o EQ.
+6. Pressione **HOME** para sair.
+
+#### Preset EQ (Tank Pro)
+1. Abra a página de EQ. Na tela Play, a tecla EQ abre o Preset EQ quando a cadeia não tem efeito de EQ. Caso contrário, abra **Settings → Output EQ**.
+2. Segure PARA para alternar entre o Preset EQ e o Global EQ.
+3. Ajuste a curva como na tela de EQ.
+4. Salve o preset para manter o Preset EQ com ele.
+5. O Preset EQ atua só na guitarra, antes da bateria e do looper.
+
+#### Medidor LUFS (Tank Pro)
+1. Abra a página de EQ com **Settings → Output EQ**.
+2. Leia o número no topo. É a sonoridade em LUFS do que sai do pedal, sem contar o knob de volume.
+3. A leitura fica quando você para de tocar. Ela recomeça com outro preset ou cena.
+4. Bateria ou loop que estejam tocando pausam enquanto a página está aberta, e voltam quando você sai.
+
+#### Bloco Graphic EQ (Tank Pro)
+1. Em **Slot Edit**, em um slot vazio, pressione **EQ**, gire PARA até **Graphic EQ** e pressione PARA.
+2. Cada toque curto em **EQ** no bloco vai para a próxima das suas quatro páginas de knobs.
+3. Segure **EQ** no bloco para abrir a página gráfica.
+4. Pressione uma tecla de efeito, ou gire PARA, para escolher uma banda. Segure uma tecla de efeito para deixar essa banda plana.
+5. K1 ajusta o ganho da banda. K2 ajusta o nível. K3 escolhe 10 bandas, Guitar 6 ou Bass 7.
+6. Pressione PARA para ligar ou desligar o bloco.
+7. Pressione **HOME** para voltar, e **SAVE** para salvar o preset.
+
+#### Level match (Tank Pro)
+1. Abra **Settings → Level match**.
+2. Pressione PARA para gravar. Toque os acordes abertos de mi, dó, sol e ré com a força de sempre. A gravação para depois de 5 segundos.
+3. Escolha o alvo com K1, ou carregue um preset de que você gosta e escolha **This preset is the target**.
+4. Pressione PARA em **Match this preset** ou em **Match all presets**. Segure PARA em qualquer um dos dois para voltar a 0 dB.
+5. **Match all presets** mostra a lista das mudanças. PARA salva todas. HOME pergunta se você quer salvar ou descartar.
+6. Se você sair com uma mudança não salva, o pedal pergunta **Save the new level?**. PARA salva. HOME não salva.
+
+#### Saved blocks (Tank Pro)
+1. Em **Slot Edit**, segure o footswitch A sobre um bloco para salvá-lo, sozinho ou com os blocos seguintes.
+2. Dê um nome ao bloco. PARA escolhe a letra, K1 posiciona, SAVE confirma e HOME volta.
+3. Para usar um bloco salvo, segure o footswitch A em um slot vazio para ver seus blocos salvos.
+
+#### Saved blocks (Pocket Amp)
+1. No editor de efeito, segure **VOL+** em um bloco para abrir **Saved blocks**.
+2. **Save from here** guarda esse bloco, ou ele e quantos blocos seguintes você escolher.
+3. **Put in** coloca um bloco salvo a partir do slot escolhido. Os blocos de trás andam para a frente.
+4. **Delete** apaga um bloco salvo, depois de perguntar mais uma vez.
+5. Em um slot vazio, os blocos salvos também aparecem na lista de tipos de efeito.
+
+#### Footswitches por preset (Tank Pro)
+1. Abra **CTRL SWITCHES**. Pressione PARA para mudar o modo até aparecer **THIS PRESET**, logo depois de Stomp.
+2. Gire PARA para selecionar um switch. Gire K1 para escolher a ação dele.
+3. Pressione **SAVE** para devolver esse switch à ação do Stomp. Salve o preset para manter as mudanças.
+4. Para um switch momentary, escolha Effect 1 a 4 com K1. Depois segure esse footswitch nesta página para alternar entre Toggle e Momentary.
+5. Para expressão virtual, escolha Exp FX 1 a 4 com K1. Segure PARA para abrir a Virtual Expression. Gire PARA para escolher uma opção e K1 para mudá-la. Pressione **HOME** para voltar.
+
+#### Switches MIDI por preset (Tank Pro e Pocket Amp)
+1. Abra **Settings → MIDI**.
+2. Vá a uma das linhas **Learn**, pressione PARA, mexa o controle no seu dispositivo MIDI e escolha a ação.
+3. Vá a um dos quatro primeiros controles aprendidos e segure PARA. Escolha a ação dele para este preset. A linha mostra THIS PRESET.
+4. Segure PARA nele de novo para desfazer.
+5. Salve o preset.
+
 ### Usar, capturar e gerenciar Cenas (Scenes)
 1. Na aba **Rig**, clique na cena desejada na barra superior (ou pressione **`Alt+1`–`Alt+8`**).
 2. Clique no menu **`⋯`** da cena para:
@@ -288,6 +364,82 @@ The app has **7 main tabs** (**Rig**, **Shows**, **Tones**, **Drums**, **Control
 - **Single press on an effect button (not selected):** Moves the cursor to that effect.
 - **Single press on an effect button (already selected):** Rotates through that effect's **menu/parameter pages**.
 - **Press and hold an effect button:** Opens the **model selection menu** for that effect.
+
+### New functions on the pedal
+
+These steps are for the pedal itself. Each heading says which pedal it is for.
+
+#### EQ screen (Tank Pro)
+1. Open **Settings → Output EQ**.
+2. Turn PARA to move along the points: LOW CUT, bands 1 to 8, HIGH CUT, then OUTPUT. Or press an effect key to jump to a point: WAH is the low cut, the next eight keys are the bands, and REV is the high cut.
+3. K1 changes the gain, K2 the frequency and K3 the Q (width) of the chosen band. A cut has only a frequency.
+4. Press PARA to turn the EQ on or off.
+5. Hold an effect key to set its point back.
+6. Press **HOME** to leave.
+
+#### EQ screen (Pocket Amp)
+1. Open **Settings → Output EQ**.
+2. Press PARA to go to the next point. Hold PARA to go back.
+3. Press the key below a value to pick it, then turn PARA to change it.
+4. Hold the key below a value to set it back.
+5. The fourth key turns the EQ on or off.
+6. Press **HOME** to leave.
+
+#### Preset EQ (Tank Pro)
+1. Open the EQ page. From Play, the EQ key opens the Preset EQ when the chain has no EQ effect. Otherwise open **Settings → Output EQ**.
+2. Hold PARA to switch between the Preset EQ and the Global EQ.
+3. Shape the curve as on the EQ screen.
+4. Save the preset to keep the Preset EQ with it.
+5. The Preset EQ works on the guitar only, before the drums and the looper.
+
+#### LUFS meter (Tank Pro)
+1. Open the EQ page with **Settings → Output EQ**.
+2. Read the number at the top. It is the loudness in LUFS of what leaves the pedal, with the volume knob left out.
+3. The reading stays when you stop playing. It starts again with another preset or scene.
+4. Drums or a loop that are playing pause while the page is open, and go on when you leave.
+
+#### Graphic EQ block (Tank Pro)
+1. In **Slot Edit**, on an empty slot, press **EQ**, turn PARA to **Graphic EQ**, and press PARA.
+2. Each short press of **EQ** on the block goes to the next of its four knob pages.
+3. Hold **EQ** on the block to open the graphic page.
+4. Press an effect key, or turn PARA, to pick a band. Hold an effect key to set that band flat.
+5. K1 sets the band's gain. K2 sets the level. K3 chooses 10 bands, Guitar 6 or Bass 7.
+6. Press PARA to turn the block on or off.
+7. Press **HOME** to go back, and **SAVE** to save the preset.
+
+#### Level match (Tank Pro)
+1. Open **Settings → Level match**.
+2. Press PARA to record. Strum open E, C, G and D chords as hard as you play. It stops after 5 seconds.
+3. Set the target with K1, or load a preset you like and choose **This preset is the target**.
+4. Press PARA on **Match this preset** or **Match all presets**. Hold PARA on either one to go back to 0 dB.
+5. **Match all presets** shows a list of the changes. PARA saves them all. HOME asks whether to save or discard them.
+6. If you leave with a change you have not saved, the pedal asks **Save the new level?** PARA saves it. HOME does not save it.
+
+#### Saved blocks (Tank Pro)
+1. In **Slot Edit**, hold footswitch A on a block to save it, alone or with the blocks after it.
+2. Name the block. PARA picks a letter, K1 places it, SAVE confirms, and HOME goes back.
+3. To use a saved block, hold footswitch A on an empty slot to see your saved blocks.
+
+#### Saved blocks (Pocket Amp)
+1. In the effect editor, hold **VOL+** on a block to open **Saved blocks**.
+2. **Save from here** keeps that block, or that block and as many after it as you pick.
+3. **Put in** places a saved block from the chosen slot on. The blocks behind it move up.
+4. **Delete** removes a saved block, after asking once more.
+5. In an empty slot, saved blocks are also in the list of effect types.
+
+#### Footswitches per preset (Tank Pro)
+1. Open **CTRL SWITCHES**. Press PARA to change the mode until **THIS PRESET** appears, right after Stomp.
+2. Turn PARA to select a switch. Turn K1 to choose its action.
+3. Press **SAVE** to return that switch to its Stomp action. Save the preset to keep your changes.
+4. For a momentary switch, choose Effect 1 to 4 with K1. Then hold that footswitch on this page to switch between Toggle and Momentary.
+5. For virtual expression, choose Exp FX 1 to 4 with K1. Hold PARA to open Virtual Expression. Turn PARA to pick a setting and K1 to change it. Press **HOME** to go back.
+
+#### MIDI switches per preset (Tank Pro and Pocket Amp)
+1. Open **Settings → MIDI**.
+2. Go to one of the **Learn** rows, press PARA, move the control on your MIDI device, then choose its action.
+3. Go to one of the first four learned controls and hold PARA. Choose its action for this preset. The row shows THIS PRESET.
+4. Hold PARA on it again to undo.
+5. Save the preset.
 
 ### Use, capture, and manage Scenes
 1. On the **Rig** screen, click a scene in the top strip (or press **`Alt+1`–`Alt+8`**).

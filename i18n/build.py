@@ -54,7 +54,7 @@ for lang, col in LANGS.items():
         html = re.sub(r'((?:src|href|poster)=")(assets/|styles\.css|app\.js|lumen-tank-pro)', r'\1../\2', html)
         html = html.replace('<html lang="en">', f'<html lang="{CODES[lang]}">')
         html = html.replace(f'property="og:url" content="{SITE}"', f'property="og:url" content="{SITE}{lang}/"')
-        html = html.replace('<script src="../app.js">', '<script src="strings.js"></script>\n  <script src="../app.js">')
+        html = re.sub(r'<script src="../app.js(\?v=\d+)?">', r'<script src="strings.js\1"></script>\n  <script src="../app.js\1">', html)
         # Language menu
         html = html.replace('<span>EN</span>', f'<span>{lang.upper()}</span>').replace(' aria-current="true"', '')
         tail = '' if name == 'index.html' else name
