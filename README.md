@@ -7,8 +7,9 @@
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N31KG5RV)
 
-International - Right now I only have the Tank Pro, contribute if you can to bring Lumen OS to Mvave MK300 and other devices https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N31KG5RV
-BR - Contribua para trazer o Lumen OS para MK300 Chave Pix: c1ce767e-48f0-4091-b555-2d6659931c24
+International - Right now I only have the Tank Pro, contribute if you can to bring Lumen OS to Mvave MK300 and other devices https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N31KG5RV)
+
+BR - Contribua para trazer o Lumen OS para MK300 e outros dispositivos Chave Pix: c1ce767e-48f0-4091-b555-2d6659931c24
 
 [GitHub releases](https://github.com/28spawn/lumen-tank-pro/releases) · [Watch the R11 tour](https://28spawn.github.io/lumen-tank-pro/#video)
 
