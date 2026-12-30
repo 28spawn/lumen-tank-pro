@@ -15,6 +15,20 @@ BR - Contribua para trazer o Lumen OS para MK300 e outros dispositivos Chave Pix
 
 ![Lumen starting up, footswitch modes, Global EQ, Level match, drums and Companion](assets/lumen-tank-pro-overview.gif)
 
+## Supported devices
+
+| Device | Status |
+|---|---|
+| **M-VAVE Tank Pro** | Supported |
+| **M-VAVE Pocket Amp** | Supported |
+| Rebrands of these pedals, such as LEKATO | **Untested, not supported** |
+
+> [!WARNING]
+> **Only M-VAVE devices are supported.** The same pedal sold under another brand can have a different memory layout inside, even if it looks identical. Flashing Lumen on it without contacting the developer first might brick the device or leave it unusable. If you have a rebrand, ask on [Discord](https://discord.gg/tKxYQUXwnv) before you flash anything.
+
+> [!WARNING]
+> **PT - Apenas dispositivos M-VAVE são suportados.** O mesmo pedal vendido por outra marca (como LEKATO) não foi testado e pode ter a memória organizada de outra forma, mesmo que pareça idêntico. Instalar o Lumen nele sem falar antes com o desenvolvedor pode danificar o aparelho ou deixá-lo inutilizável. Se o seu é de outra marca, pergunte no [Discord](https://discord.gg/tKxYQUXwnv) antes de instalar.
+
 ## Highlights
 
 - **Studio-Grade Amp & Cab Engine** — High-quality **AM5 with full FIR**, **NAM A2-Lite**, **Dual GRU**, and **up to 4096-tap stereo cabinet IRs** at 48 kHz.
