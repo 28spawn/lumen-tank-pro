@@ -454,10 +454,6 @@ USB audio supports stereo 24-bit PCM at 48 kHz in both directions. Capture a dry
 El audio USB admite PCM estéreo de 24 bits a 48 kHz en ambos sentidos. Captura la DI limpia en un canal y la señal procesada en el otro, escucha el audio de la computadora o envíalo por el rig para hacer re-amp.
 O áudio USB aceita PCM estéreo de 24 bits em 48 kHz nos dois sentidos. Capture a DI limpa em um canal e o sinal processado no outro, monitore o áudio do computador ou passe-o pelo rig para fazer re-amp.
 
-USB MIDI handles notes and controller traffic alongside audio. The mapped TRS MIDI connection is an input; outgoing footswitch and show-event MIDI is sent over USB.
-El MIDI por USB lleva notas y controladores junto con el audio. La conexión MIDI TRS es una entrada; el MIDI de salida de los footswitches y del show se envía por USB.
-O MIDI via USB transporta notas e controladores junto com o áudio. A conexão MIDI TRS é uma entrada; o MIDI de saída dos footswitches e do show é enviado via USB.
-
 Companion App
 App Companion
 App Companion
@@ -1097,6 +1093,270 @@ Instalar o Lumen em um pedal de outra marca sem falar antes com o desenvolvedor 
 Ask on Discord before you flash anything
 Pregunta en Discord antes de instalar nada
 Pergunte no Discord antes de instalar qualquer coisa
+
+Message
+Mensaje
+Mensagem
+
+Value
+Valor
+Valor
+
+What it does
+Qué hace
+O que faz
+
+In and out
+Entrada y salida
+Entrada e saída
+
+Connections
+Conexiones
+Conexões
+
+Connection
+Conexión
+Conexão
+
+TRS MIDI jack
+Entrada MIDI TRS
+Conector MIDI TRS
+
+In only
+Solo entrada
+Só entrada
+
+None
+No tiene
+Não tem
+
+The pedal listens on all channels until you choose one on the MIDI page, which is in Settings. On Tank Pro it is in the Switches / MIDI group.
+El pedal escucha en todos los canales hasta que elijas uno en la página MIDI, dentro de Settings. En el Tank Pro está en el grupo Switches / MIDI.
+O pedal escuta em todos os canais até você escolher um na página MIDI, dentro de Settings. No Tank Pro ela fica no grupo Switches / MIDI.
+
+Works right away
+Funciona de inmediato
+Funciona de imediato
+
+Loads a preset. On Tank Pro, 0 is 01A and 63 is 16D.
+Carga un preset. En el Tank Pro, 0 es 01A y 63 es 16D.
+Carrega um preset. No Tank Pro, 0 é 01A e 63 é 16D.
+
+Preset volume, 0 to 100%
+Volumen del preset, 0 a 100%
+Volume do preset, 0 a 100%
+
+Master volume, 0 to 100%
+Volumen general, 0 a 100%
+Volume geral, 0 a 100%
+
+64–127 on, 0–63 off
+64–127 encendido, 0–63 apagado
+64–127 ligado, 0–63 desligado
+
+Turns the block in slot 1 to 12 on or off. Pocket Amp has 10 slots: CC 20 to 29.
+Enciende o apaga el bloque de la posición 1 a 12. El Pocket Amp tiene 10 posiciones: CC 20 a 29.
+Liga ou desliga o bloco da posição 1 a 12. O Pocket Amp tem 10 posições: CC 20 a 29.
+
+64–127 start, 0–63 stop
+64–127 iniciar, 0–63 parar
+64–127 iniciar, 0–63 parar
+
+Scene A, B, C or D
+Escena A, B, C o D
+Cena A, B, C ou D
+
+Some controllers count programs from 1. If you always land one preset too far, lower the number by one.
+Algunos controladores cuentan los programas desde 1. Si siempre llegas un preset más adelante, baja el número en uno.
+Alguns controladores contam os programas a partir de 1. Se você sempre cai um preset adiante, diminua o número em um.
+
+When the expression pedal is turned on in Companion for Tank Pro, CC 1 and CC 11 move it instead, and CC 11 no longer changes the master volume.
+Cuando el pedal de expresión está activado en Companion para el Tank Pro, CC 1 y CC 11 lo mueven, y CC 11 deja de cambiar el volumen general.
+Quando o pedal de expressão está ligado no Companion para o Tank Pro, CC 1 e CC 11 o movem, e CC 11 deixa de mudar o volume geral.
+
+If changing the preset or scene would end your loop, the pedal asks first. Send the same message again after 0.4 to 10 seconds to confirm.
+Si cambiar de preset o escena fuera a terminar tu loop, el pedal pregunta antes. Envía el mismo mensaje otra vez entre 0,4 y 10 segundos después para confirmar.
+Se mudar de preset ou cena for encerrar seu loop, o pedal pergunta antes. Envie a mesma mensagem de novo entre 0,4 e 10 segundos depois para confirmar.
+
+Each value of 64 or more
+Cada valor de 64 o más
+Cada valor de 64 ou mais
+
+MIDI Learn: 12 controls of your choice
+MIDI Learn: 12 controles a tu elección
+MIDI Learn: 12 controles à sua escolha
+
+Open the MIDI page, choose Learn 1 to 12, press PARA and move a control on your MIDI device. Then choose what it does, with K1 on Tank Pro. A learned CC replaces the fixed one above.
+Abre la página MIDI, elige Learn 1 a 12, pulsa PARA y mueve un control de tu equipo MIDI. Después elige qué hace, con K1 en el Tank Pro. Un CC aprendido reemplaza al fijo de arriba.
+Abra a página MIDI, escolha Learn 1 a 12, pressione PARA e mova um controle do seu equipamento MIDI. Depois escolha o que ele faz, com K1 no Tank Pro. Um CC aprendido substitui o fixo acima.
+
+It can control
+Puede controlar
+Pode controlar
+
+How it reacts
+Cómo responde
+Como responde
+
+Master volume, preset volume
+Volumen general, volumen del preset
+Volume geral, volume do preset
+
+0–127 is 0 to 100%
+0–127 es 0 a 100%
+0–127 é 0 a 100%
+
+Any knob of an effect
+Cualquier knob de un efecto
+Qualquer knob de um efeito
+
+Tempo
+Tempo
+Andamento
+
+0–127 is 40 to 240 BPM
+0–127 es 40 a 240 BPM
+0–127 é 40 a 240 BPM
+
+An effect on or off
+Un efecto encendido o apagado
+Um efeito ligado ou desligado
+
+Preset, bank and volume, one step up or down
+Preset, banco y volumen, un paso arriba o abajo
+Preset, banco e volume, um passo acima ou abaixo
+
+Scene A, B, C, D or the next one
+Escena A, B, C, D o la siguiente
+Cena A, B, C, D ou a próxima
+
+Bypass, tap tempo
+Bypass, tap tempo
+Bypass, tap tempo
+
+Drums: play and fill
+Batería: tocar y fill
+Bateria: tocar e virada
+
+Looper: record, play, stop, undo, clear
+Looper: grabar, tocar, parar, deshacer, borrar
+Looper: gravar, tocar, parar, desfazer, apagar
+
+Tuner, modes and pages
+Afinador, modos y páginas
+Afinador, modos e páginas
+
+Momentary effects and virtual expression
+Efectos Momentary y expresión virtual
+Efeitos Momentary e expressão virtual
+
+Active from 64 until a value below 64
+Activo desde 64 hasta un valor menor que 64
+Ativo a partir de 64 até um valor menor que 64
+
+For everything that reacts at 64 or more, use a momentary switch that sends 127 when pressed and 0 when released.
+Para todo lo que responde a 64 o más, usa un switch momentáneo que envíe 127 al pisar y 0 al soltar.
+Para tudo o que responde a 64 ou mais, use um switch momentâneo que envie 127 ao pisar e 0 ao soltar.
+
+On Tank Pro, the Controls tab in Companion can link more CCs: 8 for all presets and 8 for each preset.
+En el Tank Pro, la pestaña Controls de Companion puede asignar más CC: 8 para todos los presets y 8 para cada preset.
+No Tank Pro, a aba Controls do Companion pode atribuir mais CCs: 8 para todos os presets e 8 para cada preset.
+
+MIDI clock
+Reloj MIDI
+Clock MIDI
+
+Clock setting
+Ajuste de Clock
+Ajuste de Clock
+
+What happens
+Qué ocurre
+O que acontece
+
+Own (default)
+Own (inicial)
+Own (padrão)
+
+Incoming clock is ignored and none is sent.
+El reloj que llega se ignora y no se envía ninguno.
+O clock recebido é ignorado e nenhum é enviado.
+
+The tempo follows the incoming clock, 40 to 240 BPM. Start and Continue start the drums, and Stop stops them.
+El tempo sigue el reloj que llega, de 40 a 240 BPM. Start y Continue inician la batería y Stop la detiene.
+O andamento segue o clock recebido, de 40 a 240 BPM. Start e Continue iniciam a bateria e Stop a para.
+
+The pedal sends clock at its own tempo, plus Start and Stop with the drums.
+El pedal envía reloj a su propio tempo, además de Start y Stop con la batería.
+O pedal envia clock no próprio andamento, além de Start e Stop com a bateria.
+
+What the pedal sends
+Qué envía el pedal
+O que o pedal envia
+
+When
+Cuándo
+Quando
+
+The preset changes, with Send presets on
+Cambia el preset, con Send presets activado
+O preset muda, com Send presets ligado
+
+The scene changes, with Send presets on
+Cambia la escena, con Send presets activado
+A cena muda, com Send presets ligado
+
+CC 81, value 0 to 3
+CC 81, valor 0 a 3
+CC 81, valor 0 a 3
+
+You press a switch set to MIDI 1, 2, 3 or 4
+Pisas un switch con MIDI 1, 2, 3 o 4
+Você pisa em um switch com MIDI 1, 2, 3 ou 4
+
+CC 102, 103, 104 or 105, until you change the number
+CC 102, 103, 104 o 105, hasta que cambies el número
+CC 102, 103, 104 ou 105, até você mudar o número
+
+Send presets is off until you turn it on. MIDI 1 to 4 can work as Toggle, Tap or Momentary, or send a Program Change.
+Send presets está desactivado hasta que lo actives. MIDI 1 a 4 pueden funcionar como Toggle, Tap o Momentary, o enviar un Program Change.
+Send presets fica desligado até você ligar. MIDI 1 a 4 podem funcionar como Toggle, Tap ou Momentary, ou enviar um Program Change.
+
+Notes, pitch bend, aftertouch and Bank Select do nothing.
+Las notas, pitch bend, aftertouch y Bank Select no hacen nada.
+Notas, pitch bend, aftertouch e Bank Select não fazem nada.
+
+Full table on GitHub
+Tabla completa en GitHub
+Tabela completa no GitHub
+
+MIDI table · Lumen OS
+Tabla MIDI · Lumen OS
+Tabela MIDI · Lumen OS
+
+Every MIDI message the M-VAVE Tank Pro and Pocket Amp understand and send with Lumen OS: presets, scenes, effects, volume, looper, drums and clock.
+Todos los mensajes MIDI que el M-VAVE Tank Pro y el Pocket Amp entienden y envían con Lumen OS: presets, escenas, efectos, volumen, looper, batería y reloj.
+Todas as mensagens MIDI que o M-VAVE Tank Pro e o Pocket Amp entendem e enviam com o Lumen OS: presets, cenas, efeitos, volume, looper, bateria e clock.
+
+What every MIDI message does
+Qué hace cada mensaje MIDI
+O que cada mensagem MIDI faz
+
+For Tank Pro and Pocket Amp with Lumen v0.2.3.
+Para Tank Pro y Pocket Amp con Lumen v0.2.3.
+Para Tank Pro e Pocket Amp com Lumen v0.2.3.
+
+MIDI table
+Tabla MIDI
+Tabela MIDI
+
+Presets, scenes, blocks, volume and drums answer to MIDI as soon as you connect. USB MIDI works in both directions alongside audio, and the TRS MIDI jack is an input.
+Los presets, las escenas, los bloques, el volumen y la batería responden a MIDI apenas conectas. El MIDI por USB funciona en ambas direcciones junto con el audio, y la conexión MIDI TRS es una entrada.
+Presets, cenas, blocos, volume e bateria respondem a MIDI assim que você conecta. O MIDI via USB funciona nas duas direções junto com o áudio, e a conexão MIDI TRS é uma entrada.
+
+See the MIDI table
+Ver la tabla MIDI
+Ver a tabela MIDI
 
 # app.js
 Home

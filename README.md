@@ -43,6 +43,8 @@ BR - Contribua para trazer o Lumen OS para MK300 e outros dispositivos Chave Pix
 - **[Installation & Usage Guide (PT / EN)](USER_GUIDE.md)** — Step-by-step instructions for backing up, flashing Lumen firmware, restoring stock v40, and using every feature in Lumen Companion.
 - **[New functions on the pedal (EN)](USER_GUIDE.md#new-functions-on-the-pedal)** — Step by step: EQ screen, Preset EQ, LUFS meter, Graphic EQ block, Level match, Saved blocks, footswitches and MIDI switches per preset.
 - **[Novas funções no pedal (PT)](USER_GUIDE.md#novas-funções-no-pedal)** — Passo a passo das mesmas funções.
+- **[MIDI table](MIDI.md)** — Every MIDI message Tank Pro and Pocket Amp understand and send: presets, scenes, effects, looper, drums, clock and MIDI Learn. Also on the [website](https://28spawn.github.io/lumen-tank-pro/midi.html).
+- **[Tabela MIDI (PT)](https://28spawn.github.io/lumen-tank-pro/pt/midi.html)** — Todas as mensagens MIDI do Tank Pro e do Pocket Amp.
 
 ## Public Alpha
 

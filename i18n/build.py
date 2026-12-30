@@ -1,6 +1,6 @@
 """Builds the Spanish and Portuguese pages from the English ones.
 
-Edit index.html, features.html or app.js in English, add any new text to
+Edit index.html, features.html, midi.html or app.js in English, add any new text to
 strings.txt (English, Spanish and Portuguese on three lines), then run:
 
     python i18n/build.py
@@ -16,6 +16,7 @@ LANGS = {'es': 1, 'pt': 2}
 CODES = {'es': 'es', 'pt': 'pt-BR'}
 # Names and terms that stay the same in every language.
 SAME = {'Lumen', 'TANK PRO', 'Companion', 'NAM A2-Lite', 'GitHub', 'Discord', 'Ko-fi', '64 presets', '104', '0%', 'Swing',
+        'Tank Pro', 'Pocket Amp', 'USB', 'Bluetooth MIDI', 'Follow', 'Send', 'Program Change', 'Program Change 0–63', '0, 1, 2, 3',
         'English', 'Español', 'Português', 'EN', '12', '8', '4', '64'}
 
 page_part, app_part = (ROOT / 'i18n/strings.txt').read_text(encoding='utf-8').split('# app.js\n')
@@ -33,7 +34,7 @@ missing = []
 for lang, col in LANGS.items():
     out = ROOT / lang
     out.mkdir(exist_ok=True)
-    for name in ('index.html', 'features.html'):
+    for name in ('index.html', 'features.html', 'midi.html'):
         html = (ROOT / name).read_text(encoding='utf-8')
         done = []
         for row in sorted(PAGE + APP, key=lambda r: -len(r[0])):
@@ -47,7 +48,7 @@ for lang, col in LANGS.items():
         left_over = re.findall(r'>([^<\x00]*\w[^<\x00]*)<', re.sub(r'<script.*?</script>', '', html, flags=re.S))
         left_over += re.findall(r'(?:aria-label|alt|content)="([^"\x00]*[a-z] [^"\x00]*)"', html)
         missing += [f'{name}: {t.strip()}' for t in left_over
-                    if t.strip() not in SAME and not re.fullmatch(r'\d+%', t.strip()) and 'width=device' not in t]
+                    if t.strip() not in SAME and not re.fullmatch(r'\d+%|(CC )?\d+(–\d+)?', t.strip()) and 'width=device' not in t]
         html = re.sub('\x00(\\d+)\x00', lambda m: done[int(m[1])], html)
 
         # Shared files sit one folder up; links between pages stay in this language.

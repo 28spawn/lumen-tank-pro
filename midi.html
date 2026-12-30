@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e100f">
+  <title>MIDI table · Lumen OS</title>
+  <meta name="description" content="Every MIDI message the M-VAVE Tank Pro and Pocket Amp understand and send with Lumen OS: presets, scenes, effects, volume, looper, drums and clock.">
+  <link rel="alternate" hreflang="en" href="https://28spawn.github.io/lumen-tank-pro/midi.html">
+  <link rel="alternate" hreflang="es" href="https://28spawn.github.io/lumen-tank-pro/es/midi.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://28spawn.github.io/lumen-tank-pro/pt/midi.html">
+  <link rel="alternate" hreflang="x-default" href="https://28spawn.github.io/lumen-tank-pro/midi.html">
+  <link rel="icon" href="assets/lumen-icon.png" type="image/png" sizes="180x180">
+  <link rel="icon" href="assets/lumen-icon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="assets/lumen-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300..700&display=swap">
+  <link rel="stylesheet" href="styles.css?v=9">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top band">
+    <a class="brand" href="index.html"><img src="assets/lumen-wave.svg" alt="" width="96" height="36">Lumen</a>
+    <nav aria-label="Main"><a href="index.html#new">What’s new</a><a href="index.html#sound">Sound</a><a href="index.html#drums">Drums</a><a href="index.html#companion">Companion</a><a href="index.html#pocket">Pocket Amp</a><a href="index.html#install">Install</a><a href="features.html">Feature guide</a></nav>
+    <details class="lang">
+      <summary aria-label="Language"><span>EN</span></summary>
+      <div><a data-lang="en" href="midi.html" aria-current="true" lang="en">English</a><a data-lang="es" href="es/midi.html" lang="es">Español</a><a data-lang="pt" href="pt/midi.html" lang="pt-BR">Português</a></div>
+    </details>
+    <a class="btn small" href="https://github.com/28spawn/lumen-tank-pro/releases">Download</a>
+  </header>
+
+  <main id="main">
+    <div class="guide-top band">
+      <h1>What every MIDI message does</h1>
+      <p>For Tank Pro and Pocket Amp with Lumen v0.2.3.</p>
+    </div>
+    <div class="guide band">
+    <section id="connections">
+      <h2>Connections</h2>
+      <div>
+        <div class="table"><table>
+          <thead><tr><th scope="col">Connection</th><th scope="col">Tank Pro</th><th scope="col">Pocket Amp</th></tr></thead>
+          <tbody>
+            <tr><td>USB</td><td>In and out</td><td>In and out</td></tr>
+            <tr><td>Bluetooth MIDI</td><td>In and out</td><td>In and out</td></tr>
+            <tr><td>TRS MIDI jack</td><td>In only</td><td>None</td></tr>
+          </tbody>
+        </table></div>
+        <p>The pedal listens on all channels until you choose one on the MIDI page, which is in Settings. On Tank Pro it is in the Switches / MIDI group.</p>
+      </div>
+    </section>
+    <section id="fixed">
+      <h2>Works right away</h2>
+      <div>
+        <div class="table"><table>
+          <thead><tr><th scope="col">Message</th><th scope="col">Value</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+            <tr><td>Program Change</td><td>0–63</td><td>Loads a preset. On Tank Pro, 0 is 01A and 63 is 16D.</td></tr>
+            <tr><td>CC 7</td><td>0–127</td><td>Preset volume, 0 to 100%</td></tr>
+            <tr><td>CC 11</td><td>0–127</td><td>Master volume, 0 to 100%</td></tr>
+            <tr><td>CC 20–31</td><td>64–127 on, 0–63 off</td><td>Turns the block in slot 1 to 12 on or off. Pocket Amp has 10 slots: CC 20 to 29.</td></tr>
+            <tr><td>CC 80</td><td>64–127 start, 0–63 stop</td><td>Drums</td></tr>
+            <tr><td>CC 81</td><td>0, 1, 2, 3</td><td>Scene A, B, C or D</td></tr>
+          </tbody>
+        </table></div>
+        <p>Some controllers count programs from 1. If you always land one preset too far, lower the number by one.</p>
+        <p>When the expression pedal is turned on in Companion for Tank Pro, CC 1 and CC 11 move it instead, and CC 11 no longer changes the master volume.</p>
+        <p>If changing the preset or scene would end your loop, the pedal asks first. Send the same message again after 0.4 to 10 seconds to confirm.</p>
+      </div>
+    </section>
+    <section id="learn">
+      <h2>MIDI Learn: 12 controls of your choice</h2>
+      <div>
+        <p>Open the MIDI page, choose Learn 1 to 12, press PARA and move a control on your MIDI device. Then choose what it does, with K1 on Tank Pro. A learned CC replaces the fixed one above.</p>
+        <div class="table"><table>
+          <thead><tr><th scope="col">It can control</th><th scope="col">How it reacts</th></tr></thead>
+          <tbody>
+            <tr><td>Master volume, preset volume</td><td>0–127 is 0 to 100%</td></tr>
+            <tr><td>Any knob of an effect</td><td>0–127 is 0 to 100%</td></tr>
+            <tr><td>Tempo</td><td>0–127 is 40 to 240 BPM</td></tr>
+            <tr><td>An effect on or off</td><td>64–127 on, 0–63 off</td></tr>
+            <tr><td>Preset, bank and volume, one step up or down</td><td>Each value of 64 or more</td></tr>
+            <tr><td>Scene A, B, C, D or the next one</td><td>Each value of 64 or more</td></tr>
+            <tr><td>Bypass, tap tempo</td><td>Each value of 64 or more</td></tr>
+            <tr><td>Drums: play and fill</td><td>Each value of 64 or more</td></tr>
+            <tr><td>Looper: record, play, stop, undo, clear</td><td>Each value of 64 or more</td></tr>
+            <tr><td>Tuner, modes and pages</td><td>Each value of 64 or more</td></tr>
+            <tr><td>Momentary effects and virtual expression</td><td>Active from 64 until a value below 64</td></tr>
+          </tbody>
+        </table></div>
+        <p>For everything that reacts at 64 or more, use a momentary switch that sends 127 when pressed and 0 when released.</p>
+        <p>On Tank Pro, the Controls tab in Companion can link more CCs: 8 for all presets and 8 for each preset.</p>
+      </div>
+    </section>
+    <section id="clock">
+      <h2>MIDI clock</h2>
+      <div>
+        <div class="table"><table>
+          <thead><tr><th scope="col">Clock setting</th><th scope="col">What happens</th></tr></thead>
+          <tbody>
+            <tr><td>Own (default)</td><td>Incoming clock is ignored and none is sent.</td></tr>
+            <tr><td>Follow</td><td>The tempo follows the incoming clock, 40 to 240 BPM. Start and Continue start the drums, and Stop stops them.</td></tr>
+            <tr><td>Send</td><td>The pedal sends clock at its own tempo, plus Start and Stop with the drums.</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </section>
+    <section id="sends">
+      <h2>What the pedal sends</h2>
+      <div>
+        <div class="table"><table>
+          <thead><tr><th scope="col">When</th><th scope="col">Message</th></tr></thead>
+          <tbody>
+            <tr><td>The preset changes, with Send presets on</td><td>Program Change 0–63</td></tr>
+            <tr><td>The scene changes, with Send presets on</td><td>CC 81, value 0 to 3</td></tr>
+            <tr><td>You press a switch set to MIDI 1, 2, 3 or 4</td><td>CC 102, 103, 104 or 105, until you change the number</td></tr>
+          </tbody>
+        </table></div>
+        <p>Send presets is off until you turn it on. MIDI 1 to 4 can work as Toggle, Tap or Momentary, or send a Program Change.</p>
+        <p>Notes, pitch bend, aftertouch and Bank Select do nothing.</p>
+        <p class="row"><a class="btn" href="https://github.com/28spawn/lumen-tank-pro/blob/main/MIDI.md">Full table on GitHub</a></p>
+      </div>
+    </section>
+    </div>
+  </main>
+
+  <footer class="band foot">
+    <nav aria-label="Footer"><a href="https://github.com/28spawn/lumen-tank-pro/releases">Releases</a><a href="features.html">Feature guide</a><a href="midi.html">MIDI table</a><a href="https://github.com/28spawn/lumen-tank-pro">GitHub</a><a href="https://discord.gg/tKxYQUXwnv">Discord</a><a href="https://ko-fi.com/N4N31KG5RV">Ko-fi</a><a href="https://28spawn.github.io/lumen/">Lumen for NanoCore</a></nav>
+    <small>Independent Lumen OS project for the M-VAVE Tank Pro platform. M-VAVE and Tank Pro identify the target hardware; no endorsement is implied. Free for personal, noncommercial use under the <a href="https://github.com/28spawn/lumen-tank-pro/blob/main/LICENSE.md">PolyForm Strict License</a>.</small>
+  </footer>
+</body>
+</html>
