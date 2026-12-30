@@ -1074,6 +1074,30 @@ On Tank Pro, the Graphic EQ block sits in the EQ group of any chain. It has 10 b
 En el Tank Pro, el bloque Graphic EQ está en el grupo EQ de cualquier cadena. Tiene 10 bandas, o el Guitar 6 y el Bass 7 del pedal original. Mantén EQ en el bloque para ver la curva y ajustarla: cada tecla de efecto elige una banda, y K1 ajusta su ganancia.
 No Tank Pro, o bloco Graphic EQ fica no grupo EQ de qualquer cadeia. Ele tem 10 bandas, ou o Guitar 6 e o Bass 7 do pedal original. Segure EQ no bloco para ver a curva e ajustá-la: cada tecla de efeito escolhe uma banda, e K1 ajusta o ganho dela.
 
+For M-VAVE pedals only. 
+Solo para pedales M-VAVE. 
+Só para pedais M-VAVE. 
+
+Other brands: read this first
+Otras marcas: lee esto primero
+Outras marcas: leia isto primeiro
+
+Only M-VAVE pedals are supported
+Solo se admiten pedales M-VAVE
+Apenas pedais M-VAVE são suportados
+
+That means the M-VAVE Tank Pro and Pocket Amp. The same pedal sold under another brand, such as LEKATO, is untested and can have a different memory layout inside, even if it looks identical.
+Es decir, el Tank Pro y el Pocket Amp de M-VAVE. El mismo pedal vendido por otra marca, como LEKATO, no se ha probado y puede tener la memoria organizada de otra forma, aunque parezca idéntico.
+Ou seja, o Tank Pro e o Pocket Amp da M-VAVE. O mesmo pedal vendido por outra marca, como LEKATO, não foi testado e pode ter a memória organizada de outra forma, mesmo que pareça idêntico.
+
+Flashing a rebrand without contacting the developer first might brick it or leave it unusable.
+Instalar Lumen en un pedal de otra marca sin contactar antes con el desarrollador puede dañarlo o dejarlo inutilizable.
+Instalar o Lumen em um pedal de outra marca sem falar antes com o desenvolvedor pode danificá-lo ou deixá-lo inutilizável.
+
+Ask on Discord before you flash anything
+Pregunta en Discord antes de instalar nada
+Pergunte no Discord antes de instalar qualquer coisa
+
 # app.js
 Home
 Inicio
